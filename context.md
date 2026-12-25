@@ -3,14 +3,15 @@
 The single source of rules for people and agents. When a rule changes, it changes here.
 
 ## Scope
-Congenital sensorineural hearing loss (SNHL): clinical research, genetics, diagnostics, and algorithms that make speech easier to understand.
+Congenital sensorineural hearing loss (SNHL) at every age, from newborns to adults who have lived with it since birth: clinical research, genetics, diagnostics, and algorithms that make speech easier to understand.
 
 This repository collects information about research. It is not medical advice.
 
 ## Included
-- Congenital or hereditary SNHL: therapy, genetics, screening, diagnostics, cochlear implantation in children.
+- Congenital or hereditary SNHL: therapy, genetics, screening, diagnostics, hearing aids and cochlear implants, in children and adults.
+- Hearing device studies in mixed groups, if people with congenital or prelingual loss are included or the cause is not reported.
 - Congenital cytomegalovirus (CMV) infection, where hearing is concerned.
-- Speech processing algorithms tested with hearing-impaired listeners, tested on simulated hearing loss, or built for hearing devices.
+- Speech processing algorithms for any type of hearing loss: tested with hearing-impaired listeners, tested on simulated hearing loss, or built for hearing devices.
 
 ## Excluded
 Use one of these reasons:
