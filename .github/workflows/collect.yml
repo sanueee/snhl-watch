@@ -1,0 +1,21 @@
+name: collect
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: collect
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/collect.py
+        env:
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data trials_tracker.md
+          git diff --cached --quiet || { git commit -m "update metadata"; git push; }

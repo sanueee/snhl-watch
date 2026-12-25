@@ -1,0 +1,32 @@
+{
+  "ctgov": [
+    {"id": "ct-gene-therapy", "week": 1, "why": "Gene therapy for hearing loss",
+     "params": {"query.cond": "hearing loss OR deafness", "query.intr": "gene therapy OR AAV OR otoferlin OR OTOF OR GJB2"}},
+    {"id": "ct-congenital", "week": 1, "why": "Core topic: congenital hearing loss, any intervention",
+     "params": {"query.cond": "congenital hearing loss OR congenital deafness OR congenital sensorineural hearing loss"}},
+    {"id": "ct-diagnostics", "week": 2, "why": "Screening and diagnostics in children",
+     "params": {"query.cond": "hearing loss", "query.term": "newborn hearing screening OR genetic testing OR auditory brainstem response OR otoacoustic emissions", "filter.advanced": "AREA[StdAge]CHILD"}},
+    {"id": "ct-cmv", "week": 2, "why": "Congenital CMV: a non-genetic cause, needed for differential diagnosis",
+     "params": {"query.cond": "congenital cytomegalovirus", "query.term": "hearing"}},
+    {"id": "ct-ci-pediatric", "week": 3, "why": "Cochlear implantation in children",
+     "params": {"query.cond": "sensorineural hearing loss OR deafness", "query.intr": "cochlear implant", "filter.advanced": "AREA[StdAge]CHILD"}},
+    {"id": "ct-dsp-ml", "week": 3, "why": "Signal processing and ML in hearing devices",
+     "params": {"query.cond": "hearing loss", "query.intr": "speech enhancement OR noise reduction OR signal processing OR deep learning OR machine learning"}}
+  ],
+  "pubmed": [
+    {"id": "pm-gene-therapy", "week": 1, "why": "Gene therapy: preclinical and clinical",
+     "term": "(\"Hearing Loss, Sensorineural\"[Mesh] OR \"hearing loss\"[tiab] OR deafness[tiab]) AND (\"Genetic Therapy\"[Mesh] OR \"gene therapy\"[tiab] OR \"gene editing\"[tiab] OR \"adeno-associated\"[tiab])"},
+    {"id": "pm-genetics", "week": 2, "why": "Genes, variants, inheritance",
+     "term": "(\"hearing loss\"[tiab] OR deafness[tiab]) AND (congenital[tiab] OR hereditary[tiab] OR nonsyndromic[tiab] OR \"non-syndromic\"[tiab]) AND (variant*[tiab] OR mutation*[tiab] OR genotype*[tiab])"},
+    {"id": "pm-diagnostics", "week": 2, "why": "Newborn screening, ABR, OAE, genetic testing",
+     "term": "(\"hearing loss\"[tiab] OR deafness[tiab]) AND (newborn*[tiab] OR neonat*[tiab] OR infant*[tiab]) AND (screening[tiab] OR \"auditory brainstem response\"[tiab] OR \"otoacoustic emissions\"[tiab] OR \"genetic testing\"[tiab])"},
+    {"id": "pm-cmv", "week": 2, "why": "Congenital CMV and hearing",
+     "term": "(\"congenital cytomegalovirus\"[tiab] OR \"congenital CMV\"[tiab]) AND hearing[tiab]"},
+    {"id": "pm-dsp-ml", "week": 3, "why": "Speech enhancement for people with hearing loss",
+     "term": "(\"speech enhancement\"[tiab] OR \"noise reduction\"[tiab] OR \"speech intelligibility\"[tiab] OR \"speech-in-noise\"[tiab]) AND (\"deep learning\"[tiab] OR \"machine learning\"[tiab] OR \"neural network*\"[tiab]) AND (\"hearing loss\"[tiab] OR \"hearing aid*\"[tiab] OR \"cochlear implant*\"[tiab])"},
+    {"id": "pm-reviews", "week": 4, "why": "Systematic reviews and clinical guidelines",
+     "term": "(\"Hearing Loss, Sensorineural\"[Mesh] OR \"sensorineural hearing loss\"[tiab]) AND (congenital[tiab] OR child*[tiab] OR infant*[tiab]) AND (systematic[sb] OR \"Practice Guideline\"[pt])"},
+    {"id": "pm-retractions", "week": 4, "why": "Retraction notices on the topic",
+     "term": "(\"hearing loss\"[tiab] OR deafness[tiab] OR cochlea*[tiab]) AND \"Retraction of Publication\"[pt]"}
+  ]
+}
