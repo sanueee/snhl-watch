@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "17 5 * * 1"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [queries.json, "scripts/collect.py", ".github/workflows/collect.yml"]
 permissions:
   contents: write
 concurrency: collect
