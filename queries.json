@@ -29,6 +29,6 @@
     {"id": "pm-reviews", "week": 4, "why": "Systematic reviews and clinical guidelines",
      "term": "(\"Hearing Loss, Sensorineural\"[Mesh] OR \"sensorineural hearing loss\"[tiab]) AND (systematic[sb] OR \"Practice Guideline\"[pt])"},
     {"id": "pm-retractions", "week": 4, "why": "Retraction notices on the topic",
-     "term": "(\"hearing loss\"[tiab] OR deafness[tiab] OR cochlea*[tiab]) AND \"Retraction of Publication\"[pt]"}
+     "term": "(\"hearing loss\"[tiab] OR deafness[tiab] OR cochlea*[tiab]) AND (hasretractionof OR \"Retraction Notice\"[pt])"}
   ]
 }

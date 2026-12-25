@@ -222,6 +222,21 @@
    "Journal Article"
   ]
  },
+ "42987271": {
+  "doi": "10.1080/21655979.2026.2745463",
+  "flag": "",
+  "journal": "Bioengineered",
+  "month": "2026-11",
+  "pmcid": "PMC13757689",
+  "queries": [
+   "pm-retractions"
+  ],
+  "title": "Statement of Retraction: Long noncoding RNA Gm44593 attenuates oxidative stress from age-related hearing loss by regulating miR-29b/WNK1.",
+  "types": [
+   "Journal Article",
+   "Retraction Notice"
+  ]
+ },
  "42990584": {
   "doi": "10.64898/2026.10.28.762556",
   "flag": "",

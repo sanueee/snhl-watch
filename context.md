@@ -15,7 +15,7 @@ This repository collects information about research. It is not medical advice.
 
 ## Excluded
 Use one of these reasons:
-- `off topic`: age-related, noise-induced, sudden or ototoxic hearing loss with no link to congenital loss; conductive hearing loss; tinnitus.
+- `off topic`: age-related, noise-induced, sudden or ototoxic hearing loss with no link to congenital loss; conductive hearing loss; tinnitus; a syndrome or a disease of another organ where hearing is only mentioned.
 - `no DOI`
 - `no data`: a letter, comment or correction without new results.
 - `duplicate`: a preprint whose published version is also in the data.
