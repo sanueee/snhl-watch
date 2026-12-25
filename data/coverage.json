@@ -1,0 +1,169 @@
+{
+ "cited_by_2_held_out": {
+  "found": 584,
+  "works": 978
+ },
+ "cited_by_3_held_out": {
+  "found": 301,
+  "works": 354
+ },
+ "date": "2026-12-25",
+ "library": 2203,
+ "missing": [
+  "10888620",
+  "11120752",
+  "12107438",
+  "12136232",
+  "12810586",
+  "14527306",
+  "15127310",
+  "15286153",
+  "15843406",
+  "16301217",
+  "16384744",
+  "16434480",
+  "16545802",
+  "16648263",
+  "16775142",
+  "17591967",
+  "18199787",
+  "18300702",
+  "18508562",
+  "19414487",
+  "20655117",
+  "20837532",
+  "20959580",
+  "21375790",
+  "21536686",
+  "21822269",
+  "21831920",
+  "23029493",
+  "23288698",
+  "24131517",
+  "24465223",
+  "24596404",
+  "24702843",
+  "26180195",
+  "26883806",
+  "26984434",
+  "27110679",
+  "27346874",
+  "27377351",
+  "27440999",
+  "27683224",
+  "29149633",
+  "29203800",
+  "29208294",
+  "29272992",
+  "29373759",
+  "29768731",
+  "30179592",
+  "30278868",
+  "32134478",
+  "34642043",
+  "35806868",
+  "36442957"
+ ],
+ "reviews_held_out": 102,
+ "reviews_used": 411,
+ "topics": {
+  "balance": {
+   "library": 230,
+   "test": {
+    "found": 54,
+    "works": 75
+   }
+  },
+  "causes": {
+   "library": 214,
+   "test": {
+    "found": 70,
+    "works": 118
+   }
+  },
+  "cochlear implants, adults deaf from childhood": {
+   "library": 25,
+   "test": {
+    "found": 11,
+    "works": 24
+   }
+  },
+  "cochlear implants, children": {
+   "library": 260,
+   "test": {
+    "found": 42,
+    "works": 103
+   }
+  },
+  "congenital CMV": {
+   "library": 423,
+   "test": {
+    "found": 156,
+    "works": 247
+   }
+  },
+  "daily life": {
+   "library": 117,
+   "test": {
+    "found": 16,
+    "works": 64
+   }
+  },
+  "diagnostics": {
+   "library": 176,
+   "test": {
+    "found": 8,
+    "works": 10
+   }
+  },
+  "gene therapy": {
+   "library": 635,
+   "test": {
+    "found": 233,
+    "works": 324
+   }
+  },
+  "genetics": {
+   "library": 766,
+   "test": {
+    "found": 191,
+    "works": 292
+   }
+  },
+  "hearing aids": {
+   "library": 46,
+   "test": {
+    "found": 26,
+    "works": 31
+   }
+  },
+  "language": {
+   "library": 87,
+   "test": {
+    "found": 18,
+    "works": 30
+   }
+  },
+  "regeneration": {
+   "library": 490,
+   "test": {
+    "found": 170,
+    "works": 260
+   }
+  },
+  "screening": {
+   "library": 171,
+   "test": {
+    "found": 55,
+    "works": 82
+   }
+  },
+  "speech technology": {
+   "library": 95,
+   "test": {
+    "found": 12,
+    "works": 20
+   }
+  }
+ }
+}

@@ -1,0 +1,634 @@
+[
+ {
+  "page": "causes-and-genetics",
+  "claim": "About 2 in 1000 newborns have permanent hearing loss; estimates range from 1 to 6 per 1000 between studies. Loss of 40 dB or less is not counted.",
+  "source": "32011197",
+  "url": "https://doi.org/10.1080/14992027.2020.1716087",
+  "quote": "the overall prevalence was 2.21 per 1000",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "In developed countries, genes probably explain most cases of congenital hearing loss.",
+  "source": "28079113",
+  "url": "https://doi.org/10.1038/nrdp.2016.94",
+  "quote": "Genetic causes probably account for the majority of cases in developed countries",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "More than 120 genes are linked to hearing loss that comes without other symptoms.",
+  "source": "35044523",
+  "url": "https://doi.org/10.1007/s00439-021-02425-6",
+  "quote": "genetically heterogeneous, so that over 120 genes are currently known to be involved",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "Variants in one gene, GJB2 (connexin 26), are common around the world.",
+  "source": "23900770",
+  "url": "https://doi.org/10.1002/lary.24332",
+  "quote": "GJB2 mutations are highly prevalent around the world.",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "GJB2 hearing loss is not always stable: progression, asymmetry or changes on scans were seen in 14-19% of people.",
+  "source": "23900770",
+  "url": "https://doi.org/10.1002/lary.24332",
+  "quote": "Progression, asymmetry, and imaging abnormalities were present in 14% to 19% of individuals with GJB2-associated hearing loss",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "The exact variant matters. In GJB2, variants that cut the protein short cause more severe loss than those that only change it.",
+  "source": "16380907",
+  "url": "https://doi.org/10.1086/497996",
+  "quote": "The degree of HI associated with biallelic truncating mutations was significantly more severe",
+  "evidence": "observational"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "A broad genetic test found the cause in 39% of 1119 patients. A negative result therefore does not rule out a genetic cause.",
+  "source": "26969326",
+  "url": "https://doi.org/10.1007/s00439-016-1648-8",
+  "quote": "identification of the underlying genetic cause for hearing loss in 440 patients (39%)",
+  "evidence": "observational"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "The chance of an answer is highest when the loss is congenital and symmetric, or when relatives have hearing loss too.",
+  "source": "26969326",
+  "url": "https://doi.org/10.1007/s00439-016-1648-8",
+  "quote": "highest for patients with a positive family history of hearing loss or when the loss was congenital and symmetric",
+  "evidence": "observational"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "Knowing the cause can change care, improve the forecast and show the risk for relatives.",
+  "source": "35802133",
+  "url": "https://doi.org/10.1016/j.gim.2022.03.018",
+  "quote": "identifying the etiology of hearing loss may affect clinical management, improve prognostic accuracy, and refine genetic counseling",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "Some genes affect more than hearing. Usher syndrome combines hearing and vision loss, sometimes with balance problems.",
+  "source": "35076463",
+  "url": "https://doi.org/10.3390/audiolres12010005",
+  "quote": "the most common genetic condition responsible for combined loss of hearing and vision",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "causes-and-genetics",
+  "claim": "People with certain MT-RNR1 variants should avoid aminoglycoside antibiotics unless there is no safe alternative for a severe infection: these drugs can cause permanent hearing loss.",
+  "source": "34032273",
+  "url": "https://doi.org/10.1002/cpt.2309",
+  "quote": "Use of aminoglycosides should be avoided in individuals with an MT-RNR1 variant associated with an increased risk of aminoglycoside-induced hearing loss",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "About 0.6% of newborns in developed countries have congenital CMV, and about 13% of them will have hearing loss.",
+  "source": "25349318",
+  "url": "https://doi.org/10.1542/peds.2014-1173",
+  "quote": "Among these newborns 12.6% (95% confidence interval, 10.2-16.5) will experience hearing loss",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "Hearing loss from CMV can appear late, fluctuate and get worse.",
+  "source": "25349318",
+  "url": "https://doi.org/10.1542/peds.2014-1173",
+  "quote": "Hearing loss can have a delayed onset, and it is unstable, with fluctuations and progression",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "In children without symptoms at birth, hearing loss kept appearing or worsening through adolescence. After age 5, new hearing loss was not clearly more common than in uninfected children, but the study was too small to be sure. Children who already had early loss in one ear were at higher risk of later loss.",
+  "source": "28209771",
+  "url": "https://doi.org/10.1542/peds.2016-2610",
+  "quote": "the risk of developing SNHL after age 5 years among case-patients was not different than in uninfected children",
+  "evidence": "observational"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "In babies with symptoms, six months of the antiviral valganciclovir was no better for hearing than six weeks at the 6-month check, the main goal of the trial. Hearing and development were modestly better at 1-2 years.",
+  "source": "25738669",
+  "url": "https://doi.org/10.1056/nejmoa1404599",
+  "quote": "did not improve hearing in the short term but appeared to improve hearing and developmental outcomes modestly in the longer term",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "The drug has side effects: a serious drop in white blood cells occurred in about one in five babies during the first six weeks.",
+  "source": "25738669",
+  "url": "https://doi.org/10.1056/nejmoa1404599",
+  "quote": "Grade 3 or 4 neutropenia occurred in 19% of the participants during the first 6 weeks",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "In babies with hearing loss but no other obvious signs, those treated for six weeks lost less hearing by about age 1.5-2. The study was small (37 babies) and not randomized.",
+  "source": "38336204",
+  "url": "https://doi.org/10.1016/j.jpeds.2024.113945",
+  "quote": "had less hearing deterioration at 18 through 22 months of age than control subjects",
+  "evidence": "observational"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "Short treatment may not be enough. Most children with symptoms and early hearing loss eventually reached a severe level, with or without six weeks of ganciclovir.",
+  "source": "34718680",
+  "url": "https://doi.org/10.1093/jpids/piab095",
+  "quote": "eventually developed hearing loss severe enough to have been potential candidates for cochlear implantation",
+  "evidence": "observational"
+ },
+ {
+  "page": "congenital-cmv",
+  "claim": "Screening every newborn using the blood spot that is already collected is feasible and finds children who would otherwise be missed. It found fewer cases than expected: 0.13% of babies screened positive.",
+  "source": "39836409",
+  "url": "https://doi.org/10.1001/jamapediatrics.2024.5562",
+  "quote": "identified many children who would otherwise not have been diagnosed and who would benefit from ongoing audiologic surveillance",
+  "evidence": "observational"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "Newborn screening finds hearing loss earlier and may improve development, but the certainty of the evidence on development is low.",
+  "source": "36259421",
+  "url": "https://doi.org/10.7189/jogh.12.12006",
+  "quote": "UNHS programs result in earlier identification of PBHL and may improve neurodevelopment",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "Children born where newborns were screened had better development and quality of life at age 3-5 than children born where screening came later.",
+  "source": "20959580",
+  "url": "https://doi.org/10.1001/jama.2010.1501",
+  "quote": "a newborn hearing screening program was associated with better developmental outcomes at age 3 to 5 years",
+  "evidence": "observational"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "Children whose loss was found by 6 months of age had better language than those found later.",
+  "source": "9794949",
+  "url": "https://doi.org/10.1542/peds.102.5.1161",
+  "quote": "Significantly better language development was associated with early identification of hearing loss and early intervention",
+  "evidence": "observational"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "In one study, starting support by 6 months was the only part of the screening guidelines that by itself predicted better spoken language.",
+  "source": "36072546",
+  "url": "https://doi.org/10.1177/10538151211025210",
+  "quote": "Entering early intervention by six months of age was the only unique predictor of spoken language outcomes",
+  "evidence": "observational"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "A passed newborn test is not a guarantee. With a common two-step protocol, about 23% of babies with permanent loss at 9 months would have passed, mostly those with mild loss.",
+  "source": "16140706",
+  "url": "https://doi.org/10.1542/peds.2004-1688",
+  "quote": "approximately 23% of those with PHL at approximately 9 months of age would have passed the A-ABR",
+  "evidence": "observational"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "Hearing should therefore be checked again during childhood.",
+  "source": "37635686",
+  "url": "https://doi.org/10.1542/peds.2023-063288",
+  "quote": "Ongoing surveillance for changes in hearing thresholds after infancy is also important",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "In some people the ear picks up sound but the signal to the brain is distorted (auditory neuropathy or synaptopathy).",
+  "source": "26891769",
+  "url": "https://doi.org/10.1038/nrneurol.2016.10",
+  "quote": "leads to hearing impairment termed 'auditory synaptopathy'",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "screening-and-diagnosis",
+  "claim": "Variants in the OTOF gene are a major cause of this kind of congenital loss.",
+  "source": "43235302",
+  "url": "https://doi.org/10.1177/10430342261513665",
+  "quote": "Pathogenic variants in OTOF are a major cause of congenital auditory synaptopathy",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "Hearing got worse in at least one ear in almost half of 330 children followed after diagnosis.",
+  "source": "27556364",
+  "url": "https://doi.org/10.1097/aud.0000000000000325",
+  "quote": "158 (47.9%) children had some deterioration",
+  "evidence": "observational"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "Most of the usual risk factors, such as family history or intensive care after birth, did not predict who would get worse, so regular checks matter for everyone.",
+  "source": "27556364",
+  "url": "https://doi.org/10.1097/aud.0000000000000325",
+  "quote": "close postneonatal monitoring of hearing following early hearing loss identification is essential",
+  "evidence": "observational"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "Genes help with the forecast. Loss was progressive with variants in MYO6, OTOA, SLC26A4 and TMPRSS3 and with severe GJB2 variants, by more than 10 dB per decade.",
+  "source": "36633841",
+  "url": "https://doi.org/10.1001/jamaoto.2022.4463",
+  "quote": "hearing loss was progressive, with losses of more than 10 dB per decade",
+  "evidence": "observational"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "Balance organs work differently in children with sensorineural hearing loss than in hearing children.",
+  "source": "28264605",
+  "url": "https://doi.org/10.1080/14992027.2017.1281444",
+  "quote": "vestibular function differs significantly between children with hearing loss and normal hearing",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "In a large infant screening program, 14% of babies with hearing loss had abnormal balance results; with severe to profound loss it was 21%.",
+  "source": "35698886",
+  "url": "https://doi.org/10.1542/peds.2021-055340",
+  "quote": "infants with unilateral or bilateral severe to profound sensorineural hearing loss (20.8%, 32 of 154)",
+  "evidence": "observational"
+ },
+ {
+  "page": "progression-and-balance",
+  "claim": "Signs that call for a balance check: loss above 66 dB, sitting after about 7 months walking after about 14 months, or parents worried about movement skills. Not having these signs does not rule out a balance problem.",
+  "source": "29482202",
+  "url": "https://doi.org/10.1044/2017_aja-17-0058",
+  "quote": "those who sit later than 7.25 months or walk later than 14.5 months",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "Children with mild to severe loss who got hearing aids early had better early language than those who got them later. Those fitted late still improved the longer they used them.",
+  "source": "26731161",
+  "url": "https://doi.org/10.1097/aud.0000000000000219",
+  "quote": "Children fit early with hearing aids had better early language achievement than children fit later",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "Even with mild loss, wearing time matters: full-time users had better vocabulary and grammar than non-users. There was no difference in pronunciation or in understanding speech.",
+  "source": "26151927",
+  "url": "https://doi.org/10.1044/2015_jslhr-h-15-0043",
+  "quote": "Full-time HA users demonstrated significantly higher scores on vocabulary and grammar measures compared with nonusers",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "Two standard fitting formulas, NAL and DSL, gave similar speech and language results in children. Parents rated everyday listening somewhat higher with DSL.",
+  "source": "28971727",
+  "url": "https://doi.org/10.1080/14992027.2017.1380851",
+  "quote": "no significant differences in speech and language abilities",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "Careful adjustment is worth it. Bringing hearing aids closer to the target settings improved speech understanding.",
+  "source": "34859745",
+  "url": "https://doi.org/10.1080/14992027.2021.2005832",
+  "quote": "resulted in improved speech perception scores and parent-reported hearing performance",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "In noise and echo, a remote microphone near the speaker, added to hearing aids, helped children more than hearing aids alone.",
+  "source": "36577441",
+  "url": "https://doi.org/10.1055/s-0042-1755319",
+  "quote": "Children who were hard of hearing had poorer speech recognition for HAs alone than for HAs plus RM",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-aids",
+  "claim": "In adults with mild to moderate loss, hearing aids improve listening and quality of life. This evidence comes from older adults (average age 69 to 83), not people deaf from birth.",
+  "source": "28944461",
+  "url": "https://doi.org/10.1002/14651858.cd012023.pub2",
+  "quote": "hearing aids are effective at improving hearing-specific health-related quality of life, general health-related quality of life and listening ability",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "**Children.** After implantation, young children learned spoken language faster than their earlier results predicted. On average they had still not caught up with hearing children after three years.",
+  "source": "20407059",
+  "url": "https://doi.org/10.1001/jama.2010.451",
+  "quote": "associated with better spoken language learning than would be predicted from their preimplantation scores",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Earlier implantation was linked to better results: children implanted before 12 months had the best language results.",
+  "source": "26756160",
+  "url": "https://doi.org/10.1097/mao.0000000000000915",
+  "quote": "Results support provision of cochlear implants younger than 12 months of age for children with severe to profound hearing loss",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "A likely reason is a sensitive period. Brain responses to sound suggest that the hearing brain is most adaptable until about 3.5 years, and much less so after about 7.",
+  "source": "12476090",
+  "url": "https://doi.org/10.1097/00003446-200212000-00004",
+  "quote": "there is a sensitive period of about 3.5 yr during which the human central auditory system remains maximally plastic",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "The genetic cause affects the result.",
+  "source": "36633841",
+  "url": "https://doi.org/10.1001/jamaoto.2022.4463",
+  "quote": "the degree of success varied substantially by genotype",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Children who are deaf in one ear also benefit, more so when the deafness was short.",
+  "source": "33151295",
+  "url": "https://doi.org/10.1001/jamaoto.2020.3852",
+  "quote": "shorter duration of deafness may lead to better outcomes",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "**Adults deaf since early childhood.** On average they understand less speech with an implant than people who lost hearing later.",
+  "source": "14587565",
+  "url": "https://doi.org/10.2310/7070.2003.41601",
+  "quote": "open-set speech recognition in prelingually and perilingually deafened adults is inferior to that achieved in postlingually deafened adults",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Speech understanding and quality of life still improved in a study of eight people.",
+  "source": "17767086",
+  "url": "https://doi.org/10.1097/mlg.0b013e31812f56a6",
+  "quote": "speech perception and quality of life do improve in prelingually deafened adults",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Results vary widely: in one group almost half had little (27%) or no (21%) benefit in daily communication.",
+  "source": "29794686",
+  "url": "https://doi.org/10.1097/mao.0000000000001828",
+  "quote": "Almost half of the population experienced only little (27%) or no benefit (21%) of their implants in daily communication",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "The best signs before surgery are remaining hearing and speech understanding with hearing aids.",
+  "source": "29794686",
+  "url": "https://doi.org/10.1097/mao.0000000000001828",
+  "quote": "dependent on their preoperative speech perception and residual hearing",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Clear speech of one's own is another good sign.",
+  "source": "26928004",
+  "url": "https://doi.org/10.1097/aud.0000000000000286",
+  "quote": "is a valid predictor of postimplant speech perception",
+  "evidence": "observational"
+ },
+ {
+  "page": "cochlear-implants",
+  "claim": "Progressive loss and higher education were also linked to better results.",
+  "source": "34028463",
+  "url": "https://doi.org/10.14639/0392-100x-n1146",
+  "quote": "better pre-operative speech perception scores, progressive HL and higher level of education",
+  "evidence": "observational"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "**OTOF, human trials.** In an early trial, five of six children gained hearing, though not to a normal level.",
+  "source": "38280389",
+  "url": "https://doi.org/10.1016/s0140-6736(23)02874-x",
+  "quote": "Five children had hearing recovery",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "Treating both ears improved hearing in both, to a varying and incomplete degree, and helped all five children tell where sounds come from.",
+  "source": "38839897",
+  "url": "https://doi.org/10.1038/s41591-024-03023-5",
+  "quote": "The speech perception and the capability of sound source localization were restored in all five patients",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "In the trial behind the approved product, 9 of 12 participants reached the main goal (hearing sounds of 70 dB or quieter, a level at which an implant can generally be avoided) and 3 reached normal hearing.",
+  "source": "41085057",
+  "url": "https://doi.org/10.1056/nejmoa2400521",
+  "quote": "normalizing hearing sensitivity in 3 of 12 treated patients",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "Age may matter, and not simply 'the younger the better': in a trial of ten people aged 1.5 to 24, results were best at 5-8 years. The treatment was well tolerated at all ages over 6-12 months.",
+  "source": "40603731",
+  "url": "https://doi.org/10.1038/s41591-025-03773-w",
+  "quote": "An age-dependent therapeutic effect was observed, with optimal outcomes in 5- to 8-year-olds",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "The second ear can be treated later, despite antibodies from the first dose. This was shown in four patients.",
+  "source": "42362868",
+  "url": "https://doi.org/10.1038/s41591-026-04505-4",
+  "quote": "These data provide preliminary insights on the safety and efficacy of re-administration of AAV1-hOTOF gene therapy",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "**GJB2, the more common gene, is harder.** In adult mice, one gene therapy did not improve hearing and sometimes made it worse.",
+  "source": "34729379",
+  "url": "https://doi.org/10.1016/j.omtm.2021.09.009",
+  "quote": "did not demonstrate threshold improvement and in some animals exacerbated hearing loss and resulted in hair cell loss",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "**Gene editing** can switch off a harmful gene copy. In newborn mice it reduced progressive hearing loss.",
+  "source": "29258297",
+  "url": "https://doi.org/10.1038/nature25164",
+  "quote": "substantially reduced progressive hearing loss",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "**Regrowing hair cells has not worked in people so far.** The drug LY3056480 was safe but did not improve hearing.",
+  "source": "38429256",
+  "url": "https://doi.org/10.1038/s41467-024-45784-0",
+  "quote": "Intratympanic delivery of LY3056480 is safe and well-tolerated; the trial's primary endpoint was not met",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "FX-322 looked promising in a first small study of adults whose loss came from noise or began suddenly, not people deaf from birth.",
+  "source": "33617194",
+  "url": "https://doi.org/10.1097/mao.0000000000003120",
+  "quote": "enhances speech recognition performance in multiple subjects with stable chronic hearing loss",
+  "evidence": "early human trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "Two larger placebo-controlled trials did not confirm it. In the first (95 adults), 18.8% clearly improved on a word recognition test with the drug and 41.2% with placebo.",
+  "source": "NCT04120116",
+  "url": "https://clinicaltrials.gov/study/NCT04120116",
+  "quote": "FX-322 Pooled: 18.8 | Group 4: Placebo Four Doses: 41.2",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "gene-therapy-and-regeneration",
+  "claim": "In the second (142 adults with acquired hearing loss), 14.7% clearly improved on the same test with the drug and 11.1% with placebo, a difference that may be due to chance.",
+  "source": "NCT05086276",
+  "url": "https://clinicaltrials.gov/study/NCT05086276",
+  "quote": "FX-322: 14.7 | Placebo: 11.1",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "**Classic noise reduction** makes listening more comfortable but does not consistently improve understanding.",
+  "source": "31502900",
+  "url": "https://doi.org/10.1080/17483107.2019.1642394",
+  "quote": "did not reveal a consistent improvement in speech intelligibility with DNR in adult population",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "**Directional microphones** have some real-world support, though the studies are weak.",
+  "source": "16295234",
+  "url": "https://doi.org/10.3766/jaaa.16.7.7",
+  "quote": "the evidence (albeit weak) supports effectiveness",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "**Deep learning** is different: in laboratory tests it greatly improved understanding for listeners with hearing loss, by 51 percentage points on average.",
+  "source": "37133814",
+  "url": "https://doi.org/10.1121/10.0019341",
+  "quote": "Significant intelligibility benefit was observed in every condition, which averaged 51% points across conditions for HI listeners",
+  "evidence": "observational"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "In another study it brought hearing aid users to the level of people with normal hearing. It ran on a laptop, not in a hearing aid.",
+  "source": "36792797",
+  "url": "https://doi.org/10.1038/s41598-023-29871-8",
+  "quote": "restores speech intelligibility for hearing aid users to the level of control subjects with normal hearing",
+  "evidence": "observational"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "Cochlear implant users also benefit, although less when the system has not heard the speaker before.",
+  "source": "27913315",
+  "url": "https://doi.org/10.1016/j.heares.2016.11.012",
+  "quote": "for the speaker-independent algorithm in 2 out of 3 noise types",
+  "evidence": "observational"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "Combining methods does not always help: adding a noise-removal step to directional microphones made understanding worse.",
+  "source": "34985356",
+  "url": "https://doi.org/10.1177/23312165211068629",
+  "quote": "Performance with additional mask-informed enhancement was poorer than with beamforming alone",
+  "evidence": "observational"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "Models can be made about 12 times smaller to fit hearing aid chips without a noticeable loss of quality.",
+  "source": "arXiv:2005.11138",
+  "url": "https://doi.org/10.48550/arXiv.2005.11138",
+  "quote": "reduction in model size and operations of 11.9$\\times$ and 2.9$\\times$",
+  "evidence": "measurements, no patients"
+ },
+ {
+  "page": "speech-technology",
+  "claim": "Success in simulation may not carry over: in an open challenge, results on real recordings were much poorer.",
+  "source": "arXiv:2311.14490",
+  "url": "https://doi.org/10.48550/arXiv.2311.14490",
+  "quote": "the performance on the measured evaluation set was much poorer",
+  "evidence": "measurements, no patients"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Early access to language, spoken or signed, goes together with better development.** In a small study, deaf children who signed from birth had age-appropriate self-control, according to their parents.",
+  "source": "27624307",
+  "url": "https://doi.org/10.1093/deafed/enw054",
+  "quote": "scores among the Deaf native signers (n = 42) were age-appropriate",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "Children of hearing parents can also reach age-level vocabulary when they see sign language from the first 6 months.",
+  "source": "33482219",
+  "url": "https://doi.org/10.1016/j.jpeds.2021.01.029",
+  "quote": "had age-expected receptive and expressive vocabulary growth",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "The authors of one commentary found no evidence that sign language harms the development of speech.",
+  "source": "28185206",
+  "url": "https://doi.org/10.1007/s10995-017-2287-y",
+  "quote": "there is no empirical evidence for the harm of sign language exposure but there is some evidence for its benefits",
+  "evidence": "commentary"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Loss in one ear matters too:** 22-35% of these children repeated a school year.",
+  "source": "15148171",
+  "url": "https://doi.org/10.1001/archotol.130.5.524",
+  "quote": "a 22% to 35% rate of repeating at least one grade",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Education.** In Norway, adults (born 1941-1979) who had hearing loss as children, even mild, completed higher education less often.",
+  "source": "30946138",
+  "url": "https://doi.org/10.1097/aud.0000000000000716",
+  "quote": "the achievement gap between people without hearing loss and those with hearing loss remains",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Work.** In the US, people aged 18-44 with hearing loss were in the labor force (working or looking for work) at 86% of the rate of hearing people and earned 78% of their wages. The cause of the loss was not recorded.",
+  "source": "32332454",
+  "url": "https://doi.org/10.1097/mao.0000000000002683",
+  "quote": "45 to 64, and 65+ years old earned 78, 73, and 72% of the wages",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "Among deaf and hard-of-hearing adults, more education went together with having a job.",
+  "source": "31063190",
+  "url": "https://doi.org/10.1093/deafed/enz018",
+  "quote": "higher level of educational attainment, and no additional disabilities were associated with having a job",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Tiredness from listening is real** and can affect body, mind and social life. Hearing aids can both ease it and add to it.",
+  "source": "33106063",
+  "url": "https://doi.org/10.1080/14992027.2020.1834631",
+  "quote": "The use of amplification had both positive and negative effects on listening-related fatigue",
+  "evidence": "observational"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Mental health** problems are more common in deaf people, and care is harder to reach. Early communication with family and friends is considered important.",
+  "source": "22423884",
+  "url": "https://doi.org/10.1016/s0140-6736(11)61143-4",
+  "quote": "early access to effective communication with family members and peers is desirable",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "living-with-hearing-loss",
+  "claim": "**Tinnitus** (hearing sound that is not there) may depend on having heard before: none of 20 people born deaf in one ear had it in that ear.",
+  "source": "28826043",
+  "url": "https://doi.org/10.1016/j.heares.2017.08.002",
+  "quote": "None of the 20 subjects with congenital SSD perceived tinnitus on the affected side",
+  "evidence": "observational"
+ }
+]

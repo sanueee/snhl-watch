@@ -3,7 +3,7 @@
 Source: ClinicalTrials.gov. `scripts/collect.py` generates everything between the markers; do not edit it by hand.
 
 <!-- auto:begin -->
-Updated: 2026-12-25. Studies: 732.
+Updated: 2026-12-25. Studies: 798.
 
 ### Recent changes
 
@@ -40,6 +40,7 @@ No changes yet.
 | [NCT05870527](https://clinicaltrials.gov/study/NCT05870527) | Pupillary Dilation During Post-Auricular Vagal Nerve Stimulation | no phase | ENROLLING_BY_INVITATION | NYU Langone Health | 2026-12-03 |
 | [NCT07970690](https://clinicaltrials.gov/study/NCT07970690) | Improving Cochlear Implant Programming for Adults With a Nexa Cochlear Implant | no phase | NOT_YET_RECRUITING | Cochlear | 2026-12-02 |
 | [NCT06422065](https://clinicaltrials.gov/study/NCT06422065) | A Study to Investigate New Noise Reduction Strategy in Hearing Aids | no phase | COMPLETED | Sonova AG | 2026-12-02 |
+| [NCT07967843](https://clinicaltrials.gov/study/NCT07967843) | Safety, Feasibility, and Preliminary Efficacy of a Topical Chinese Herbal Medicine as an Adjunctive Therapy for Sudden Sensorineural Hearing Loss | early phase 1 | NOT_YET_RECRUITING | China Medical University Hospital | 2026-12-01 |
 | [NCT04501081](https://clinicaltrials.gov/study/NCT04501081) | Natural History of Autosomal Dominant Hearing Loss | no phase | RECRUITING | National Institute on Deafness and Other Communication Disorders (NIDCD) | 2026-11-27 |
 | [NCT07956624](https://clinicaltrials.gov/study/NCT07956624) | Assessment of Hearing Health in Healthcare Workers: Impact of Noise Exposure in Hospital Departments Hearing Health and Noise Exposure in Hospital Staff | no phase | NOT_YET_RECRUITING | University Hospital, Toulouse | 2026-11-24 |
 | [NCT06680934](https://clinicaltrials.gov/study/NCT06680934) | CABP2 Patient Registry and Natural History Study | no phase | RECRUITING | University Medical Center Goettingen | 2026-11-24 |
@@ -71,7 +72,10 @@ No changes yet.
 | [NCT07503613](https://clinicaltrials.gov/study/NCT07503613) | Long Term Follow-up Study of AAVAnc80-antiVEGF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-11-04 |
 | [NCT06696456](https://clinicaltrials.gov/study/NCT06696456) | Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-11-04 |
 | [NCT06517888](https://clinicaltrials.gov/study/NCT06517888) | Anti-VEGF Gene Therapy Trial for Vestibular Schwannoma | phase 1/2 | RECRUITING | Eli Lilly and Company | 2026-11-04 |
+| [NCT05776459](https://clinicaltrials.gov/study/NCT05776459) | Efficacy and Safety of AC102 Compared to Steroids in Adults With Idiopathic Sudden Sensorineural Hearing Loss (ISSNHL) | phase 2 | COMPLETED | AudioCure Pharma GmbH | 2026-11-04 |
+| [NCT06249919](https://clinicaltrials.gov/study/NCT06249919) | A Phase 1b/2a, Study Evaluating the Safety, PK/PD and Efficacy of NS101 in Healthy Volunteers and SSNHL Patients | phase 1/2 | COMPLETED | Neuracle Science Co., LTD. | 2026-11-02 |
 | [NCT05810220](https://clinicaltrials.gov/study/NCT05810220) | Investigating Auditory Processing in the Users of Auditory Brainstem and Cochlear Implants | no phase | RECRUITING | NYU Langone Health | 2026-10-29 |
+| [NCT04826237](https://clinicaltrials.gov/study/NCT04826237) | Oral Statins and Protection From Hearing Loss | phase 4 | TERMINATED | Northwestern University | 2026-10-29 |
 | [NCT01793168](https://clinicaltrials.gov/study/NCT01793168) | Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford | no phase | RECRUITING | Sanford Health | 2026-10-28 |
 | [NCT05365646](https://clinicaltrials.gov/study/NCT05365646) | Fall Risk Assessment and Speech Intelligibility Enhancement Using In-ear Device | no phase | RECRUITING | Stanford University | 2026-10-27 |
 | [NCT07895004](https://clinicaltrials.gov/study/NCT07895004) | Comparing an AI-driven Hearing Test With the Standard Hearing Test in Adults With Hearing Loss and Tinnitus | no phase | ENROLLING_BY_INVITATION | University College, London | 2026-10-26 |
@@ -80,12 +84,15 @@ No changes yet.
 | [NCT06867380](https://clinicaltrials.gov/study/NCT06867380) | An Investigation to Evaluate Sound Coding Enhancements in Adult Cochlear Implant Recipients | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-10-23 |
 | [NCT07338864](https://clinicaltrials.gov/study/NCT07338864) | A Study to Evaluate Clinical Benefit, Performance and Safety of Cochlear Implants in Adults | no phase | NOT_YET_RECRUITING | Cochlear | 2026-10-22 |
 | [NCT06930170](https://clinicaltrials.gov/study/NCT06930170) | Evaluation of Cochlear Implantation in Unilateral or Asymmetric Hearing Loss in Children. | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-10-22 |
+| [NCT06467526](https://clinicaltrials.gov/study/NCT06467526) | Efficacy and Safety of Hydroxychloroquine in the Treatment of Sudden Sensorineural Hearing Loss | phase 2 | RECRUITING | Chang Gung Memorial Hospital | 2026-10-22 |
 | [NCT06098482](https://clinicaltrials.gov/study/NCT06098482) | An Investigation to Validate Speech Perception Assessment for Adult Cochlear Recipients Using a Mobile Research App | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-10-22 |
 | [NCT03707691](https://clinicaltrials.gov/study/NCT03707691) | Pitch Perception and Memory: Deficits and Training | no phase | RECRUITING | Hospices Civils de Lyon | 2026-10-22 |
 | [NCT06929468](https://clinicaltrials.gov/study/NCT06929468) | Cisplatin-induced Cochlear and Vestibular Damage in Head and Neck Cancer | no phase | RECRUITING | Simon Jäger | 2026-10-20 |
 | [NCT04707885](https://clinicaltrials.gov/study/NCT04707885) | Clinical Utility of Residual Hearing in the Cochlear Implant Ear | no phase | ACTIVE_NOT_RECRUITING | Ohio State University | 2026-10-20 |
 | [NCT07582198](https://clinicaltrials.gov/study/NCT07582198) | Hearing Outcomes With the Nucleus® 8 Sound Processor and Nucleus® 7 Sound Processor in Adult Veteran and Non-veteran Cochlear Implant Recipients | no phase | COMPLETED | Cochlear | 2026-10-19 |
 | [NCT07879326](https://clinicaltrials.gov/study/NCT07879326) | Towards Implementation of Universal Newborn Hearing Screening in Kenya | no phase | RECRUITING | University of Washington | 2026-10-16 |
+| [NCT07878559](https://clinicaltrials.gov/study/NCT07878559) | Autologous Circulating Extracellular Vesicles for Total-Type Sudden Sensorineural Hearing Loss | phase 3 | NOT_YET_RECRUITING | Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University | 2026-10-16 |
+| [NCT07873281](https://clinicaltrials.gov/study/NCT07873281) | Expanded Access Protocol for SPI-1005 | no phase | TEMPORARILY_NOT_AVAILABLE | Sound Pharmaceuticals, Incorporated | 2026-10-14 |
 | [NCT06451757](https://clinicaltrials.gov/study/NCT06451757) | KHENERFIN Study: A Trial to Evaluate the Efficacy and Safety of Sonlicromanol in Primary Mitochondrial Diseases | phase 3 | RECRUITING | Khondrion BV | 2026-10-14 |
 | [NCT05438264](https://clinicaltrials.gov/study/NCT05438264) | Effect of Donepezil on Speech Recognition in Cochlear Implant Users | early phase 1 | COMPLETED | Vanderbilt University Medical Center | 2026-10-14 |
 | [NCT07683689](https://clinicaltrials.gov/study/NCT07683689) | Improving Cochlear Implant Outcomes Through Modeling and Programming Strategies Based on Human Inner Ear Pathology | no phase | RECRUITING | Massachusetts Eye and Ear Infirmary | 2026-10-09 |
@@ -111,6 +118,7 @@ No changes yet.
 | [NCT06507007](https://clinicaltrials.gov/study/NCT06507007) | Genetic and Epigenetic Background of Inner Ear Dysfunction in Turner Syndrome | no phase | RECRUITING | Gødstrup Hospital | 2026-09-11 |
 | [NCT07139327](https://clinicaltrials.gov/study/NCT07139327) | A Pivotal Study to Evaluate the Efficacy and Safety of a Totally Implantable Cochlear Implant (TICI) System in Adults | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-09-08 |
 | [NCT07796646](https://clinicaltrials.gov/study/NCT07796646) | Study to Evaluate the Long-Term Safety of Ultevursen in Participants With Retinitis Pigmentosa (RP) Due to Mutations in Exon 13 of the USH2A Gene | phase 2 | NOT_YET_RECRUITING | Laboratoires Thea | 2026-09-01 |
+| [NCT06968507](https://clinicaltrials.gov/study/NCT06968507) | Comparison of the Effectiveness of Oral and Intratympanic Corticosteroid Treatments in Patients Diagnosed With Sudden Sensorineural Hearing Loss | phase 4 | RECRUITING | Dr. Lutfi Kirdar Kartal Training and Research Hospital | 2026-09-01 |
 | [NCT06237790](https://clinicaltrials.gov/study/NCT06237790) | Auditory Restoration and Outcomes After Gene Therapy and Cochlear Implantation: a PRospective Cohort Analysis (AURORA) | no phase | RECRUITING | Eye & ENT Hospital of Fudan University | 2026-08-31 |
 | [NCT05250414](https://clinicaltrials.gov/study/NCT05250414) | Single-Sided Deafness in the Medicare Population | no phase | COMPLETED | Med-El Corporation | 2026-08-31 |
 | [NCT04495660](https://clinicaltrials.gov/study/NCT04495660) | Restauration of the Auditory and Cognitive Functions in Cochlear Implanted Deaf Children in fNIRS | no phase | RECRUITING | University Hospital, Toulouse | 2026-08-31 |
@@ -137,6 +145,7 @@ No changes yet.
 | [NCT07690670](https://clinicaltrials.gov/study/NCT07690670) | WhatsApp AI Support vs Paper Support for First-Time Hearing Aid Users | no phase | RECRUITING | University of Pretoria | 2026-07-23 |
 | [NCT06729632](https://clinicaltrials.gov/study/NCT06729632) | Non-Invasive System to Deliver Therapeutic Hypothermia for Protection Against Noise-Induced Hearing Loss | no phase | RECRUITING | Restorear Devices LLC | 2026-07-23 |
 | [NCT06375278](https://clinicaltrials.gov/study/NCT06375278) | Investigation of a Device to Deliver Intra-Operative Therapeutic Hypothermia for Hearing Preservation in Cochlear Implantation | no phase | RECRUITING | Restorear Devices LLC | 2026-07-23 |
+| [NCT07652528](https://clinicaltrials.gov/study/NCT07652528) | CGM-guided Patch Pump vs Basal-Bolus Injection for Steroid-Induced Hyperglycemia in Sudden Sensorineural Hearing Loss: SHIP Trial | no phase | NOT_YET_RECRUITING | Hallym University | 2026-07-22 |
 | [NCT07703800](https://clinicaltrials.gov/study/NCT07703800) | The Effect of Anatomy-based Fitting on the Perception of Speech in Noise and Music in Single-sided Deaf Cochlear Implant Users | no phase | RECRUITING | University Hospital, Antwerp | 2026-07-21 |
 | [NCT02819856](https://clinicaltrials.gov/study/NCT02819856) | SPI-1005 for Prevention and Treatment of Tobramycin Induced Ototoxicity | phase 2 | COMPLETED | Sound Pharmaceuticals, Incorporated | 2026-07-16 |
 | [NCT05215197](https://clinicaltrials.gov/study/NCT05215197) | Intracochlear Platelet-rich Fibrin Application in Cochlear Implantation | no phase | RECRUITING | Pamukkale University | 2026-07-14 |
@@ -171,12 +180,14 @@ No changes yet.
 | [NCT06694428](https://clinicaltrials.gov/study/NCT06694428) | Evaluation of Software for Interpreting Virological Results Indicated for the Diagnosis of Cytomegalovirus (CMV) Infection During Pregnancy and Intended for Health Professionals | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-06-08 |
 | [NCT07625462](https://clinicaltrials.gov/study/NCT07625462) | Hearing and Brain Development Cohort in Children and Adolescents | no phase | RECRUITING | Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University | 2026-06-04 |
 | [NCT06465979](https://clinicaltrials.gov/study/NCT06465979) | Perception of Speech in Context by Listeners With Healthy and Impaired Hearing | no phase | RECRUITING | Marquette University | 2026-06-03 |
+| [NCT02779192](https://clinicaltrials.gov/study/NCT02779192) | A Phase 2b Study of SPI-1005 to Prevent Acute Noise Induced Hearing Loss | phase 2 | WITHDRAWN | Sound Pharmaceuticals, Incorporated | 2026-06-03 |
 | [NCT05402813](https://clinicaltrials.gov/study/NCT05402813) | Natural History in Children up to 16 Years With Mild to Profound Hearing Loss Due to Mutations in GJB2 / OTOF Genes | no phase | RECRUITING | Sensorion | 2026-06-01 |
 | [NCT07612618](https://clinicaltrials.gov/study/NCT07612618) | Prediction of Age-Related Hearing Loss Based on Comprehensive Risk Factors | no phase | NOT_YET_RECRUITING | Chinese PLA General Hospital | 2026-05-29 |
 | [NCT07526428](https://clinicaltrials.gov/study/NCT07526428) | Investigating the DNN Noise Reduction Feature in Phonak Hearing Aids Using Ecological Momentary Assessment | no phase | TERMINATED | Sonova AG | 2026-05-29 |
 | [NCT06642935](https://clinicaltrials.gov/study/NCT06642935) | A Study to Explore Improved Features and a Simplified Treatment Approach for a Totally Implantable Cochlear Implant (TICI) Research System in Adults With Severe Hearing Loss | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-05-29 |
 | [NCT07447427](https://clinicaltrials.gov/study/NCT07447427) | Language Development in Children With Cochlear Implants and Speech-language Therapy Interventions | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-05-28 |
 | [NCT07033130](https://clinicaltrials.gov/study/NCT07033130) | The Performance of Different Sound Paths in Adult NeuroZti CI-users | no phase | TERMINATED | Cochlear | 2026-05-22 |
+| [NCT06437054](https://clinicaltrials.gov/study/NCT06437054) | Verification of the Efficacy/Safety of the Mixed Drug Injectable Delivery Vehicle for Treating Intractable Hearing Loss | phase 1/2 | WITHDRAWN | Seoul National University Hospital | 2026-05-22 |
 | [NCT06894303](https://clinicaltrials.gov/study/NCT06894303) | Evaluation of Remote Programming of Cochlear Implants in Routine Cochlear Implant Follow-up | no phase | RECRUITING | Advanced Bionics AG | 2026-05-20 |
 | [NCT02435940](https://clinicaltrials.gov/study/NCT02435940) | Inherited Retinal Degenerative Disease Registry | no phase | RECRUITING | Foundation Fighting Blindness | 2026-05-19 |
 | [NCT05709223](https://clinicaltrials.gov/study/NCT05709223) | Comparing the Performance of a Categorical Loudness Scaling Based Fitting With a Behavioural Fitting in Adults With a Nucleus Cochlear Implant 3 Months Post-activation | no phase | COMPLETED | Cochlear | 2026-05-15 |
@@ -204,6 +215,7 @@ No changes yet.
 | [NCT06301568](https://clinicaltrials.gov/study/NCT06301568) | Retrospective Analysis of Long-term Speech Performance in Cochlear Implant Recipients Using Electro-acoustic Stimulation | no phase | COMPLETED | Advanced Bionics AG | 2026-04-14 |
 | [NCT05676034](https://clinicaltrials.gov/study/NCT05676034) | AMX0035 in Adult Patients With Wolfram Syndrome | phase 2 | ACTIVE_NOT_RECRUITING | Amylyx Pharmaceuticals Inc. | 2026-04-14 |
 | [NCT06400992](https://clinicaltrials.gov/study/NCT06400992) | Investigation of Sky Automatic Technologies in Pediatrics | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-04-03 |
+| [NCT07505667](https://clinicaltrials.gov/study/NCT07505667) | Yiyuancong for the Treatment of Sudden Sensorineural Hearing Loss | no phase | RECRUITING | Guangdong Provincial People's Hospital | 2026-04-01 |
 | [NCT05808543](https://clinicaltrials.gov/study/NCT05808543) | BEARS Training Package to Maximise Hearing Abilities in Older Children and Teenagers With Bilateral Cochlear Implants | no phase | RECRUITING | Guy's and St Thomas' NHS Foundation Trust | 2026-04-01 |
 | [NCT06691087](https://clinicaltrials.gov/study/NCT06691087) | Sound Perception Study of Hearing-impaired People With Hearing Aids | no phase | RECRUITING | Institut Pasteur | 2026-03-31 |
 | [NCT07500909](https://clinicaltrials.gov/study/NCT07500909) | Study of the Role of Top-down Processes in Neuronal Reorganization and Recovery From Sensory Loss: an Exploratory Behavioral and Electroencephalographic Study in Cochlear-supported Deaf Patients | no phase | NOT_YET_RECRUITING | University Hospital, Toulouse | 2026-03-30 |
@@ -211,6 +223,7 @@ No changes yet.
 | [NCT06734039](https://clinicaltrials.gov/study/NCT06734039) | Impact of Anatomy-Based Cochlear Implant Programming on Early Performance | no phase | ENROLLING_BY_INVITATION | Med-El Corporation | 2026-03-27 |
 | [NCT04928209](https://clinicaltrials.gov/study/NCT04928209) | Teletherapy in Children Who Are Deaf and Hard of Hearing | no phase | COMPLETED | University of California, San Francisco | 2026-03-27 |
 | [NCT02139423](https://clinicaltrials.gov/study/NCT02139423) | Diagnosis of Congenital CMV Infection in Neonates Who Failed Newborn Hearing Screening | no phase | COMPLETED | Assistance Publique - Hôpitaux de Paris | 2026-03-27 |
+| [NCT07404709](https://clinicaltrials.gov/study/NCT07404709) | Study on the Safety and Efficacy of Intratympanic Injection of Small Extracellular Vesicles Derived From Mesenchymal Stem Cells in Severe and Profound Sudden Sensorineural Hearing Loss | phase 1/2 | NOT_YET_RECRUITING | The Affiliated Hospital of Qingdao University | 2026-03-25 |
 | [NCT04610112](https://clinicaltrials.gov/study/NCT04610112) | Safety and Performance of HiRes Ultra/Ultra 3D Cl Mid-Scala Electrodes in Adults With Severe-to-profound Hearing Loss | no phase | COMPLETED | Advanced Bionics AG | 2026-03-25 |
 | [NCT07278947](https://clinicaltrials.gov/study/NCT07278947) | ACT-based Parenting Program for Caregivers of Children With Hearing Loss Post-cochlear: A Pilot Randomised Controlled Trial | no phase | NOT_YET_RECRUITING | Second Xiangya Hospital of Central South University | 2026-03-17 |
 | [NCT07472023](https://clinicaltrials.gov/study/NCT07472023) | Regenerative Medicine and Stem Cell-Based Interventions for Inner Ear Trauma, Tinnitus, and Sensorineural Hearing Loss | early phase 1 | ENROLLING_BY_INVITATION | Truway Health, Inc. | 2026-03-16 |
@@ -250,6 +263,7 @@ No changes yet.
 | [NCT06338670](https://clinicaltrials.gov/study/NCT06338670) | Clinical Performance of the Osia 3 Sound Processor Compared With the Osia 2 Sound Processor in Adult Osia Implant Users | no phase | COMPLETED | Cochlear | 2026-01-21 |
 | [NCT05955469](https://clinicaltrials.gov/study/NCT05955469) | Comparison in New Cochlear Implanted Subjects of a Tonotopy-based Bimodal Fitting and a Conventional Fitting | no phase | RECRUITING | MED-EL Elektromedizinische Geräte GmbH | 2026-01-20 |
 | [NCT05552118](https://clinicaltrials.gov/study/NCT05552118) | Speech Performance and Clinic Efficiency With Remote Care Compared With Standard of Care in Adults With a Cochlear Implant in the First 12 Months Post-activation | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-01-16 |
+| [NCT07113158](https://clinicaltrials.gov/study/NCT07113158) | Effect of Aspirin and Folic Acid for Sudden Sensorineural Hearing Loss | phase 3 | NOT_YET_RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-01-14 |
 | [NCT05898659](https://clinicaltrials.gov/study/NCT05898659) | Comparison in New Cochlear Implanted Subjects of a Tonotopy-based Bimodal Fitting With or Without Synchronization | no phase | RECRUITING | MED-EL Elektromedizinische Geräte GmbH | 2026-01-14 |
 | [NCT03685461](https://clinicaltrials.gov/study/NCT03685461) | AB-Intra- and Post-Operative Measures of Auditory Function | no phase | COMPLETED | Medical College of Wisconsin | 2026-01-14 |
 | [NCT07336966](https://clinicaltrials.gov/study/NCT07336966) | Does Recessive Optic Atrophy Due to WFS1 Exist? | no phase | NOT_YET_RECRUITING | Hôpital Necker-Enfants Malades | 2026-01-13 |
@@ -272,6 +286,7 @@ No changes yet.
 | [NCT02574299](https://clinicaltrials.gov/study/NCT02574299) | Characterization of Auditory Processing Involved in the Encoding of Speech Sounds | no phase | COMPLETED | Hospices Civils de Lyon | 2025-12-19 |
 | [NCT07287774](https://clinicaltrials.gov/study/NCT07287774) | Evaluating a Deep Neural Noise-Reduction Algorithm for Hearing Aids | no phase | RECRUITING | Purdue University | 2025-12-17 |
 | [NCT06298396](https://clinicaltrials.gov/study/NCT06298396) | Investigating Stimulation Parameter and Electrode Mode Changes on Speech Perception in Experienced Adult Cochlear Implant Recipients | no phase | COMPLETED | Cochlear | 2025-12-17 |
+| [NCT07283562](https://clinicaltrials.gov/study/NCT07283562) | Gastrodin Acupoint Injection for Sensorineural Hearing Loss With Vertigo | no phase | COMPLETED | The First Hospital of Hebei Medical University | 2025-12-16 |
 | [NCT06173687](https://clinicaltrials.gov/study/NCT06173687) | Multi-center Study to Examine Changes to the Environment Surrounding the Electrodes in the Cochlea and to Capture the Most Challenging Listening Environments Experienced by Persons With a Cochlear Implant | no phase | COMPLETED | Cochlear | 2025-12-03 |
 | [NCT06543953](https://clinicaltrials.gov/study/NCT06543953) | Remote Support for Cochlear Implant Recipients: Evaluation of the HearCare MED-EL App | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2025-12-01 |
 | [NCT00481130](https://clinicaltrials.gov/study/NCT00481130) | Alport Syndrome Treatments and Outcomes Registry | no phase | COMPLETED | University of Minnesota | 2025-11-25 |
@@ -306,8 +321,10 @@ No changes yet.
 | [NCT04906135](https://clinicaltrials.gov/study/NCT04906135) | Auditory Neural Function in Implanted Patients With Usher Syndrome | no phase | COMPLETED | Ohio State University | 2025-07-29 |
 | [NCT07024524](https://clinicaltrials.gov/study/NCT07024524) | Perceptual Evaluation and Rehabilitation System Development for Congenital Hearing Loss | no phase | RECRUITING | Eye & ENT Hospital of Fudan University | 2025-07-28 |
 | [NCT06722170](https://clinicaltrials.gov/study/NCT06722170) | A Study of EH002 Gene Therapy for Otoferlin Gene Mutation-mediated Hearing Loss | no phase | RECRUITING | Yilai Shu | 2025-07-25 |
+| [NCT07067801](https://clinicaltrials.gov/study/NCT07067801) | Evaluation of Oral Corticosteroid Therapy in Idiopathic Sudden Unilateral Hearing Loss. | phase 3 | NOT_YET_RECRUITING | Centre Hospitalier Universitaire de Besancon | 2025-07-24 |
 | [NCT06486285](https://clinicaltrials.gov/study/NCT06486285) | Auditory-Cognitive Dual-Task Intervention for Older Adults With Hearing Loss | no phase | COMPLETED | The Hong Kong Polytechnic University | 2025-07-18 |
 | [NCT07068373](https://clinicaltrials.gov/study/NCT07068373) | Development of Evidence-based Therapeutic Guidelines for Early SLA in Urdu-speaking Children With Cochlear Implants | no phase | ACTIVE_NOT_RECRUITING | Superior University | 2025-07-16 |
+| [NCT07045883](https://clinicaltrials.gov/study/NCT07045883) | Mechanism and Application of Vitamin D in Idiopathic Sudden Sensorineural Hearing Loss | no phase | ACTIVE_NOT_RECRUITING | Zhongshan Hospital Xiamen University | 2025-07-04 |
 | [NCT04708717](https://clinicaltrials.gov/study/NCT04708717) | Encoding Temporal Fine Structure for Cochlear Implants | no phase | RECRUITING | University of Southern California | 2025-07-02 |
 | [NCT03713554](https://clinicaltrials.gov/study/NCT03713554) | Use of Functional Near-infrared Spectroscopy to Investigate Role of Human Auditory Cortex Plasticity and Multi-sensory Integration on Cochlear Implant Performance After Single-sided Deafness | no phase | WITHDRAWN | University of Michigan | 2025-06-26 |
 | [NCT03236909](https://clinicaltrials.gov/study/NCT03236909) | Expanded Indications in the Adult Cochlear Implant Population | no phase | COMPLETED | Med-El Corporation | 2025-06-24 |
@@ -337,8 +354,11 @@ No changes yet.
 | [NCT05754918](https://clinicaltrials.gov/study/NCT05754918) | Comparison in New Cochlear Implanted Subjects of a Tonotopy-based Fitting With or Without Fine Structure Coding | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2025-04-08 |
 | [NCT06914531](https://clinicaltrials.gov/study/NCT06914531) | Assessment of the Development of Social Cognition in a Deaf Child With a Cochlear Implant : A Study Using a Standardized Questionnaire | no phase | NOT_YET_RECRUITING | University Hospital, Toulouse | 2025-04-06 |
 | [NCT03604185](https://clinicaltrials.gov/study/NCT03604185) | Effects of Short-term Choir Participation on Auditory Perception in Hearing-aided Older Adults. | no phase | TERMINATED | Toronto Metropolitan University | 2025-04-06 |
+| [NCT04462198](https://clinicaltrials.gov/study/NCT04462198) | Phase I/IIa Study Evaluating Safety and Efficacy of an Intratympanic Dose of PIPE-505 in Subjects With Hearing Loss | phase 1/2 | COMPLETED | Contineum Therapeutics | 2025-04-01 |
 | [NCT06305039](https://clinicaltrials.gov/study/NCT06305039) | Optimizing Bilateral and Single-sided-deafness Cochlear Implants for Functioning in Complex Auditory Environments | no phase | ENROLLING_BY_INVITATION | University of Maryland, College Park | 2025-03-28 |
 | [NCT05554692](https://clinicaltrials.gov/study/NCT05554692) | Peripheral and Central Influences on Auditory Temporal Processing & Speech Perception in Older Cochlear Implantees | no phase | ENROLLING_BY_INVITATION | University of Maryland, College Park | 2025-03-25 |
+| [NCT06885723](https://clinicaltrials.gov/study/NCT06885723) | Use of Vibration Anesthesia Device in Intratympanic Injections | no phase | COMPLETED | Yuzuncu Yil University | 2025-03-20 |
+| [NCT06878599](https://clinicaltrials.gov/study/NCT06878599) | Intratympanic Injection of Dexamethasone With Hyaluronic Acid in Treatment of Sudden Sensorineural Hearing Loss | phase 4 | NOT_YET_RECRUITING | Assiut University | 2025-03-17 |
 | [NCT05270876](https://clinicaltrials.gov/study/NCT05270876) | Innovations in Clinical Care of CE Approved Nucleus Cochlear Implant Recipients | no phase | COMPLETED | Cochlear | 2025-03-10 |
 | [NCT06420921](https://clinicaltrials.gov/study/NCT06420921) | MeasurIng and Restoring Auditory Awareness for Cochlear Implant Listeners in noisE | no phase | NOT_YET_RECRUITING | Institut Pasteur | 2025-03-03 |
 | [NCT05312983](https://clinicaltrials.gov/study/NCT05312983) | Development of a Battery of Audiological Tests for the Precision Diagnosis of Age-related Hearing Loss | no phase | RECRUITING | Institut Pasteur | 2025-03-03 |
@@ -352,6 +372,7 @@ No changes yet.
 | [NCT04733950](https://clinicaltrials.gov/study/NCT04733950) | Cochlear Implanted Listening Effort and Hearing Attention | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2025-01-13 |
 | [NCT05693610](https://clinicaltrials.gov/study/NCT05693610) | Open-source Hearing Aid Platform Comparisons | no phase | TERMINATED | Northwestern University | 2025-01-10 |
 | [NCT03156465](https://clinicaltrials.gov/study/NCT03156465) | Iowa Cochlear Implant Clinical Research Center Hybrid L24 and Standard Cochlear Implants in Profoundly Deaf Infants | no phase | COMPLETED | University of Iowa | 2025-01-08 |
+| [NCT06707389](https://clinicaltrials.gov/study/NCT06707389) | Autologous Blood Monocyte Vesicles for the Treatment of Sudden Deafness | early phase 1 | NOT_YET_RECRUITING | Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University | 2024-12-27 |
 | [NCT05837728](https://clinicaltrials.gov/study/NCT05837728) | Health Determinants in Older Adults Living At Home | no phase | COMPLETED | University of Stavanger | 2024-12-12 |
 | [NCT03878875](https://clinicaltrials.gov/study/NCT03878875) | Does Sound Conditioning Protect Against Temporary Hearing Damage | no phase | COMPLETED | Imperial College Healthcare NHS Trust | 2024-12-12 |
 | [NCT03988764](https://clinicaltrials.gov/study/NCT03988764) | Monogenic Diabetes Misdiagnosed as Type 1 | no phase | RECRUITING | McGill University Health Centre/Research Institute of the McGill University Health Centre | 2024-12-10 |
@@ -362,10 +383,13 @@ No changes yet.
 | [NCT03866460](https://clinicaltrials.gov/study/NCT03866460) | Determining Whether Intra-Arterial Carboplatin Causes Hearing Loss in Children | no phase | COMPLETED | Memorial Sloan Kettering Cancer Center | 2024-11-07 |
 | [NCT06673836](https://clinicaltrials.gov/study/NCT06673836) | Comparative Study of Inclined Treadmill and Dynamic Cycling on Balace in Hearing Impaired Children. | no phase | UNKNOWN | Riphah International University | 2024-11-05 |
 | [NCT06664697](https://clinicaltrials.gov/study/NCT06664697) | Post-Market Clinical Investigation of the IotaSOFT Insertion System | no phase | UNKNOWN | iotaMotion, Inc. | 2024-10-31 |
+| [NCT04766853](https://clinicaltrials.gov/study/NCT04766853) | Verification of the Efficacy/safety of the Intratympanic Drug Delivery for Hearing Loss | phase 1/2 | COMPLETED | Seoul National University Hospital | 2024-10-24 |
 | [NCT01649869](https://clinicaltrials.gov/study/NCT01649869) | Valganciclovir Therapy in Infants and Children With Congenital CMV Infection and Hearing Loss | phase 2 | COMPLETED | National Institute of Allergy and Infectious Diseases (NIAID) | 2024-10-16 |
 | [NCT03900897](https://clinicaltrials.gov/study/NCT03900897) | Expanded Indications in the MED-EL Pediatric Cochlear Implant Population | no phase | COMPLETED | Med-El Corporation | 2024-10-15 |
 | [NCT03379870](https://clinicaltrials.gov/study/NCT03379870) | Outcomes in Children With Pre-operative Residual Hearing | no phase | COMPLETED | University of North Carolina, Chapel Hill | 2024-10-15 |
+| [NCT03255473](https://clinicaltrials.gov/study/NCT03255473) | High Dose Oral Steroids in Sudden Sensorineural Hearing Loss | phase 2 | WITHDRAWN | University of Colorado, Denver | 2024-10-15 |
 | [NCT04571333](https://clinicaltrials.gov/study/NCT04571333) | Feasibility of the Mi2000 Totally Implantable Cochlear Implant in Severely to Profoundly Deaf Adults. | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2024-10-08 |
+| [NCT03101722](https://clinicaltrials.gov/study/NCT03101722) | Effects of Huperzine a on Presbycusis(Δ,kHz, DB,MMSE, AD) | no phase | ENROLLING_BY_INVITATION | Zhijun Bao | 2024-10-01 |
 | [NCT06592131](https://clinicaltrials.gov/study/NCT06592131) | BF844 Safety and Pharmacokinetic Study in Healthy Volunteers | phase 1 | UNKNOWN | EyeXCel Pty. Ltd. | 2024-09-19 |
 | [NCT06521190](https://clinicaltrials.gov/study/NCT06521190) | ACOU085 for Hearing Loss Prevention in Testicular Cancer Patients Receiving Cisplatin | phase 2 | UNKNOWN | Acousia Therapeutics GmbH | 2024-09-19 |
 | [NCT03996824](https://clinicaltrials.gov/study/NCT03996824) | Study of Viral Transduction of Human Auditory Sensory Cells for the Development of Gene Therapy | no phase | RECRUITING | Institut Pasteur | 2024-09-19 |
@@ -398,9 +422,11 @@ No changes yet.
 | [NCT02829268](https://clinicaltrials.gov/study/NCT02829268) | A Clinical Trial of Dantrolene Sodium in Pediatric and Adult Patients With Wolfram Syndrome | phase 1/2 | COMPLETED | Washington University School of Medicine | 2024-03-13 |
 | [NCT04604548](https://clinicaltrials.gov/study/NCT04604548) | The KHENEREXT Study | phase 2 | COMPLETED | Khondrion BV | 2024-03-06 |
 | [NCT04822142](https://clinicaltrials.gov/study/NCT04822142) | Congenital CYtoMEgalovirus Infection in VIEtnam (CYMEVIE) | no phase | UNKNOWN | Hanoi Obstetrics and Gynecology Hospital | 2024-03-01 |
+| [NCT06025097](https://clinicaltrials.gov/study/NCT06025097) | Intra-Tympanic Steroid With PRP Combination in Sensorineural Hearing Loss and Tinnitus. | early phase 1 | COMPLETED | Combined Military Hospital Rawalpindi | 2024-02-22 |
 | [NCT05659368](https://clinicaltrials.gov/study/NCT05659368) | Tirzepatide Monotherapy in Patients With Wolfram Syndrome Type 1 | phase 2 | UNKNOWN | Ospedale San Raffaele | 2024-02-22 |
 | [NCT04987021](https://clinicaltrials.gov/study/NCT04987021) | An Actual Use, Open-label Study Assessing Usability of Remote Assist to Program Cochlear Implant Recipients | no phase | COMPLETED | Cochlear | 2024-02-21 |
 | [NCT03661970](https://clinicaltrials.gov/study/NCT03661970) | Cochlear Implant Speech and Non-speech Sound Recognition | no phase | TERMINATED | Pacific Northwest University of Health Sciences | 2024-02-20 |
+| [NCT05403229](https://clinicaltrials.gov/study/NCT05403229) | The Role of Migraine Prophylaxis Agent Topiramate in Treating Patients With Sudden Sensorineural Hearing Loss | phase 2 | UNKNOWN | Chang Gung Memorial Hospital | 2024-02-16 |
 | [NCT06161857](https://clinicaltrials.gov/study/NCT06161857) | High Frequency ABR | no phase | UNKNOWN | Cardiff and Vale University Health Board | 2024-02-15 |
 | [NCT05795530](https://clinicaltrials.gov/study/NCT05795530) | Vestibular Function in Cochlear Implants | no phase | COMPLETED | Charles University, Czech Republic | 2024-02-09 |
 | [NCT04588870](https://clinicaltrials.gov/study/NCT04588870) | Pilot Clinical Study Using Pre-operative Simulation for Patients Undergoing Cochlear Implant | no phase | WITHDRAWN | Nationwide Children's Hospital | 2024-02-07 |
@@ -418,12 +444,15 @@ No changes yet.
 | [NCT06133946](https://clinicaltrials.gov/study/NCT06133946) | Cohort Of DEafness-gene Screening | no phase | ACTIVE_NOT_RECRUITING | Affiliated Hospital of Nantong University | 2023-11-18 |
 | [NCT05488535](https://clinicaltrials.gov/study/NCT05488535) | Non-significant Risk Study of a Cochlear Implant Headpiece | no phase | COMPLETED | Advanced Bionics | 2023-11-14 |
 | [NCT06128161](https://clinicaltrials.gov/study/NCT06128161) | Comparison of Unilateral CI vs. Bimodal Stimulation in Prosodic Perception | no phase | COMPLETED | Guy's and St Thomas' NHS Foundation Trust | 2023-11-13 |
+| [NCT06124703](https://clinicaltrials.gov/study/NCT06124703) | Different Dosing Regimens of STOP-AST | no phase | UNKNOWN | Eye & ENT Hospital of Fudan University | 2023-11-13 |
 | [NCT05052944](https://clinicaltrials.gov/study/NCT05052944) | Single-sided Deafness and Cochlear Implantation | no phase | COMPLETED | Johns Hopkins University | 2023-11-13 |
+| [NCT04794842](https://clinicaltrials.gov/study/NCT04794842) | Comparing Topical Tetracaine Drops to Topical Focal Phenol for Local Anesthesia During Intratympanic Steroid Injection | early phase 1 | UNKNOWN | Our Lady of the Lake Hospital | 2023-10-31 |
 | [NCT06086041](https://clinicaltrials.gov/study/NCT06086041) | Predictive Study on Hearing Rehabilitation After Cochlear Implant | no phase | UNKNOWN | University Hospital, Grenoble | 2023-10-17 |
 | [NCT06065852](https://clinicaltrials.gov/study/NCT06065852) | National Registry of Rare Kidney Diseases | no phase | RECRUITING | UK Kidney Association | 2023-10-04 |
 | [NCT06061458](https://clinicaltrials.gov/study/NCT06061458) | Assessment of Children by Speech ABR | no phase | UNKNOWN | Assiut University | 2023-10-03 |
 | [NCT03613909](https://clinicaltrials.gov/study/NCT03613909) | Acceptance of the CP950 Sound Processor | no phase | COMPLETED | Cochlear | 2023-09-28 |
 | [NCT02680743](https://clinicaltrials.gov/study/NCT02680743) | Cytomegalovirus Testing and Intervention Protocol for Newborn Nursery and Newborn Intensive Care Unit | no phase | COMPLETED | University of Nebraska | 2023-09-15 |
+| [NCT02561091](https://clinicaltrials.gov/study/NCT02561091) | AM-111 in the Treatment of Acute Inner Ear Hearing Loss | phase 3 | COMPLETED | Auris Medical AG | 2023-09-14 |
 | [NCT05284903](https://clinicaltrials.gov/study/NCT05284903) | Hearing Aid Performance Study for Different Spatial Configurations | no phase | COMPLETED | Sonova AG | 2023-09-06 |
 | [NCT04463316](https://clinicaltrials.gov/study/NCT04463316) | GROWing Up With Rare GENEtic Syndromes | no phase | RECRUITING | dr. Laura C. G. de Graaff-Herder | 2023-09-06 |
 | [NCT04291209](https://clinicaltrials.gov/study/NCT04291209) | Intratympanic N-Acetylcysteine for Prevention of Cisplatin-induced Ototoxicity. | phase 1/2 | UNKNOWN | Sunnybrook Health Sciences Centre | 2023-09-06 |
@@ -441,9 +470,15 @@ No changes yet.
 | [NCT05030961](https://clinicaltrials.gov/study/NCT05030961) | Team-based Virtual Pediatric Cochlear Implant Clinic | no phase | COMPLETED | University of Miami | 2023-06-02 |
 | [NCT05696171](https://clinicaltrials.gov/study/NCT05696171) | Clinical Evaluation of Robot-assisted Cochlear Implant Insertion in Adults Using RobOtol® Compared to Manual Insertion | no phase | UNKNOWN | Nantes University Hospital | 2023-05-31 |
 | [NCT05855889](https://clinicaltrials.gov/study/NCT05855889) | Observational Study of the Management of Infants With Congenital CMV | no phase | RECRUITING | St George's, University of London | 2023-05-23 |
+| [NCT05849519](https://clinicaltrials.gov/study/NCT05849519) | Small Sample，Unicentric，Randomized, Controlled Clinical Study of Coenzyme I for Injection in the Treatment of Sudden Sensorineural Hearing Loss | early phase 1 | UNKNOWN | Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University | 2023-05-09 |
+| [NCT05664100](https://clinicaltrials.gov/study/NCT05664100) | First in Human Safety Study of FX-345 in Adults With Sensorineural Hearing Loss | phase 1 | TERMINATED | Frequency Therapeutics | 2023-04-27 |
+| [NCT04120116](https://clinicaltrials.gov/study/NCT04120116) | FX-322 in Adults With Stable Sensorineural Hearing Loss | phase 2 | COMPLETED | Frequency Therapeutics | 2023-04-27 |
 | [NCT03243097](https://clinicaltrials.gov/study/NCT03243097) | CROS Application in CI | no phase | COMPLETED | University of Miami | 2023-04-27 |
 | [NCT05246904](https://clinicaltrials.gov/study/NCT05246904) | Validating a Self-fitting Hearing Aid | no phase | COMPLETED | University of Minnesota | 2023-04-25 |
 | [NCT04611698](https://clinicaltrials.gov/study/NCT04611698) | Immediate Loading of Bone Anchored Hearing Devices | no phase | COMPLETED | Manchester University NHS Foundation Trust | 2023-04-25 |
+| [NCT05086276](https://clinicaltrials.gov/study/NCT05086276) | FX-322 in Adults With Acquired Sensorineural Hearing Loss | phase 2 | COMPLETED | Frequency Therapeutics | 2023-04-21 |
+| [NCT05786378](https://clinicaltrials.gov/study/NCT05786378) | Assessment of The Efficacy of Intratympanic Platelet Rich Plasma for Treatment of Sensorineural Hearing Loss. | phase 2/3 | UNKNOWN | Assiut University | 2023-04-19 |
+| [NCT05129748](https://clinicaltrials.gov/study/NCT05129748) | Efficacy of Sodium Thiosulfate and Mannitol in Reducing Ototoxicity in Adult Patients Receiving Cisplatin Chemotherapy | phase 2 | RECRUITING | Sunnybrook Health Sciences Centre | 2023-04-14 |
 | [NCT03867032](https://clinicaltrials.gov/study/NCT03867032) | Auditory Training With Speech Related Acoustic Cues Using Psychophysical Testing | no phase | WITHDRAWN | East Carolina University | 2023-04-07 |
 | [NCT03866850](https://clinicaltrials.gov/study/NCT03866850) | Degenerative Consequences of Congenital Deafness | no phase | TERMINATED | East Carolina University | 2023-04-07 |
 | [NCT04651660](https://clinicaltrials.gov/study/NCT04651660) | Using Electrocochleography During Cochlear Implantation of the Neuro Zti. | no phase | WITHDRAWN | Oticon Medical | 2023-03-31 |
@@ -452,6 +487,7 @@ No changes yet.
 | [NCT04839289](https://clinicaltrials.gov/study/NCT04839289) | Hearing Aid Signal Processing Comparative Study | no phase | COMPLETED | Sonova AG | 2023-03-22 |
 | [NCT05764980](https://clinicaltrials.gov/study/NCT05764980) | Neurovisual Function in CHARGE Syndrome | no phase | UNKNOWN | Fondazione Policlinico Universitario Agostino Gemelli IRCCS | 2023-03-13 |
 | [NCT05754879](https://clinicaltrials.gov/study/NCT05754879) | Diagnosis of Congenital Cytomegalovirus Infection in Newborn With Particular Risk | no phase | COMPLETED | Central Hospital, Nancy, France | 2023-03-06 |
+| [NCT03603314](https://clinicaltrials.gov/study/NCT03603314) | Efficacy of SENS 401 in Subjects With Severe or Profound Sudden Sensorineural Hearing Loss | phase 2/3 | COMPLETED | Sensorion | 2023-03-01 |
 | [NCT04777565](https://clinicaltrials.gov/study/NCT04777565) | Study of a Minimally Invasive Cochlear Access for Cochlear Implantation Via a Robotic Procedure | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2023-02-21 |
 | [NCT01530659](https://clinicaltrials.gov/study/NCT01530659) | Retinal Imaging in CNTF -Releasing Encapsulated Cell Implant Treated Patients for Early-stage Retinitis Pigmentosa | phase 2 | COMPLETED | Neurotech Pharmaceuticals | 2023-02-14 |
 | [NCT02778295](https://clinicaltrials.gov/study/NCT02778295) | Biomarker for Patients With Fabry Disease (BioFabry) | no phase | WITHDRAWN | CENTOGENE GmbH Rostock | 2023-02-13 |
@@ -468,6 +504,7 @@ No changes yet.
 | [NCT05582408](https://clinicaltrials.gov/study/NCT05582408) | Evaluation of Novel Noise Reduction Principles in Hearing Instruments | no phase | COMPLETED | Sonova AG | 2022-11-17 |
 | [NCT04832230](https://clinicaltrials.gov/study/NCT04832230) | Study of Diagnostic Biomarkers of Acute Acoustic Trauma | no phase | UNKNOWN | Direction Centrale du Service de Santé des Armées | 2022-11-17 |
 | [NCT04775810](https://clinicaltrials.gov/study/NCT04775810) | Study of a Signal-processing Algorithm Aiming at Improving Speech-in-noise Intelligibility in Normal-hearing and Hearing-impaired Persons | no phase | UNKNOWN | Archean Technologies | 2022-11-17 |
+| [NCT03616223](https://clinicaltrials.gov/study/NCT03616223) | FX-322 in Sensorineural Hearing Loss | phase 1/2 | COMPLETED | Frequency Therapeutics | 2022-11-14 |
 | [NCT04129775](https://clinicaltrials.gov/study/NCT04129775) | OTO-413 in Subjects With Speech-in-Noise Hearing Impairment | phase 1/2 | COMPLETED | Otonomy, Inc. | 2022-10-27 |
 | [NCT04988061](https://clinicaltrials.gov/study/NCT04988061) | Proactive Counselling Towards Follow-ups in Newborn Hearing Screening | no phase | WITHDRAWN | Prince of Songkla University | 2022-09-29 |
 | [NCT02638883](https://clinicaltrials.gov/study/NCT02638883) | Implantation of the Cochlear™ Nucleus® Hybrid S Round Window (S-RW) in Adults | no phase | COMPLETED | Cochlear | 2022-09-27 |
@@ -475,16 +512,19 @@ No changes yet.
 | [NCT01670006](https://clinicaltrials.gov/study/NCT01670006) | Implantation of the Cochlear® Nucleus® System in Adults With Single-Sided Deafness | no phase | COMPLETED | Cochlear | 2022-09-22 |
 | [NCT05330585](https://clinicaltrials.gov/study/NCT05330585) | fNIRs, Listening Effort, and Speech Intelligibility | no phase | UNKNOWN | Sonova AG | 2022-09-13 |
 | [NCT05525221](https://clinicaltrials.gov/study/NCT05525221) | Societal Merit of Intervention on Hearing Loss Evaluation | no phase | UNKNOWN | Radboud University Medical Center | 2022-09-01 |
+| [NCT05061758](https://clinicaltrials.gov/study/NCT05061758) | A Trial of LY3056480 in Patients With SNLH | phase 2 | WITHDRAWN | Audion Therapeutics BV | 2022-08-25 |
 | [NCT04663022](https://clinicaltrials.gov/study/NCT04663022) | Influence of the Sensory Profile of Deaf Children With Autism Spectrum Disorders on the Outcome of Cochlear Implantation | no phase | COMPLETED | University Hospital, Toulouse | 2022-08-19 |
 | [NCT00960102](https://clinicaltrials.gov/study/NCT00960102) | Children's Bilateral Cochlear Implantation in Finland | no phase | UNKNOWN | Kuopio University Hospital | 2022-08-17 |
 | [NCT04322747](https://clinicaltrials.gov/study/NCT04322747) | Hearing Changes After Surgery | no phase | WITHDRAWN | Gateway Biotechnology, Inc. | 2022-08-09 |
 | [NCT04131439](https://clinicaltrials.gov/study/NCT04131439) | CT and MRI for Pre-Operative Cochlear Imaging | no phase | UNKNOWN | Assiut University | 2022-07-26 |
 | [NCT02203305](https://clinicaltrials.gov/study/NCT02203305) | Cochlear Implantation in Cases of Single-Sided Deafness | no phase | COMPLETED | University of North Carolina, Chapel Hill | 2022-07-25 |
 | [NCT04777669](https://clinicaltrials.gov/study/NCT04777669) | Removing Background Talker Noise for Cochlear Implant Users | early phase 1 | UNKNOWN | York Sound Inc | 2022-07-12 |
+| [NCT02903355](https://clinicaltrials.gov/study/NCT02903355) | Phase 3 Clinical Trial: D-methionine to Reduce Noise-Induced Hearing Loss (NIHL) | phase 3 | TERMINATED | Southern Illinois University | 2022-06-28 |
 | [NCT03651245](https://clinicaltrials.gov/study/NCT03651245) | European Alpha-Mannosidosis Participant | no phase | TERMINATED | CENTOGENE GmbH Rostock | 2022-06-13 |
 | [NCT01975571](https://clinicaltrials.gov/study/NCT01975571) | Hybrid Cochlear Implants in Severe to Profound Adults, Children, and Adolescents | no phase | COMPLETED | Bruce J Gantz | 2022-06-08 |
 | [NCT05399264](https://clinicaltrials.gov/study/NCT05399264) | Efficacy of Auditory Training and Combined Auditory-working-memory Training in Improving Communication in Older Adults | no phase | NOT_YET_RECRUITING | Education University of Hong Kong | 2022-06-01 |
 | [NCT04450290](https://clinicaltrials.gov/study/NCT04450290) | Dexamethasone-Eluting Cochlear Implant Electrode | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2022-06-01 |
+| [NCT04601909](https://clinicaltrials.gov/study/NCT04601909) | FX-322 in Adults With Age-Related Sensorineural Hearing Loss | phase 1 | COMPLETED | Frequency Therapeutics | 2022-05-25 |
 | [NCT04431622](https://clinicaltrials.gov/study/NCT04431622) | Objective Measurement of Hearing Aid Benefit | no phase | WITHDRAWN | University of Maryland, College Park | 2022-05-23 |
 | [NCT03901391](https://clinicaltrials.gov/study/NCT03901391) | Prospective Open Clinical and Genetic Study of Patients With Retinitis Pigmentosa | no phase | COMPLETED | Sensor Technology for Deafblind | 2022-05-20 |
 | [NCT03867396](https://clinicaltrials.gov/study/NCT03867396) | Evaluation of Speech-in-noise Performance in Cochlear Implant Recipients With a CROS Device on the Contralateral Ear | no phase | COMPLETED | University of Colorado, Denver | 2022-05-16 |
@@ -501,10 +541,12 @@ No changes yet.
 | [NCT02616172](https://clinicaltrials.gov/study/NCT02616172) | Autologous Bone Marrow Harvest and Transplant for Sensorineural Hearing Loss | phase 1/2 | SUSPENDED | James Baumgartner, MD | 2022-03-18 |
 | [NCT04723173](https://clinicaltrials.gov/study/NCT04723173) | Quality Control of CE-Certified Phonak Hearing Aids - 2020_43 | no phase | COMPLETED | Sonova AG | 2022-03-11 |
 | [NCT03858647](https://clinicaltrials.gov/study/NCT03858647) | Electrode Placement and Audiologic Outcomes With the Advanced Bionics HiFocus L23 Electrode | no phase | TERMINATED | Vanderbilt University Medical Center | 2022-02-02 |
+| [NCT04629664](https://clinicaltrials.gov/study/NCT04629664) | FX-322 in Adults With Severe Sensorineural Hearing Loss | phase 1 | COMPLETED | Frequency Therapeutics | 2022-02-01 |
 | [NCT05152589](https://clinicaltrials.gov/study/NCT05152589) | Maternal Diabetes in Newborns With Hearing Loss | no phase | UNKNOWN | Ankara City Hospital Bilkent | 2021-12-10 |
 | [NCT04815343](https://clinicaltrials.gov/study/NCT04815343) | Investigation of the Naída CI M90 Sound Processor in Various Acoustic Scenarios | no phase | COMPLETED | Advanced Bionics AG | 2021-11-24 |
 | [NCT05122364](https://clinicaltrials.gov/study/NCT05122364) | Telerehabilitation & Telecoaching of Parents of Cochlear Implanted Children at Sohag University Hospital | no phase | UNKNOWN | Sohag University | 2021-11-16 |
 | [NCT02941627](https://clinicaltrials.gov/study/NCT02941627) | The Neuro Zti Cochlear Implant System Efficacy and Safety in Adults | no phase | COMPLETED | Oticon Medical | 2021-11-10 |
+| [NCT05112354](https://clinicaltrials.gov/study/NCT05112354) | Predictive Factors for Recovery in Idiopathic Sensory Neural Hearing Loss | phase 2 | COMPLETED | Assiut University | 2021-11-08 |
 | [NCT02004353](https://clinicaltrials.gov/study/NCT02004353) | Observation of Benefits for Patients Implanted With a Hearing Implant of the Company Cochlear | no phase | TERMINATED | Cochlear | 2021-11-08 |
 | [NCT04922619](https://clinicaltrials.gov/study/NCT04922619) | Study of Music and Speech Perception in New Cochlear Implanted Subjects Using or Not a Tonotopy Based Fitting | no phase | COMPLETED | MED-EL Elektromedizinische Geräte GmbH | 2021-10-20 |
 | [NCT04010721](https://clinicaltrials.gov/study/NCT04010721) | Effects of Pulses on Loudness | no phase | COMPLETED | Oticon Medical | 2021-10-20 |
@@ -520,6 +562,7 @@ No changes yet.
 | [NCT04578457](https://clinicaltrials.gov/study/NCT04578457) | Assessment of Novel Sound Changing Principles in Hearing Instruments to Determine Their Application - 2020_09 | no phase | COMPLETED | Sonova AG | 2021-10-05 |
 | [NCT03929809](https://clinicaltrials.gov/study/NCT03929809) | Iowa Cochlear Implant Clinical Research Center Study of SSD Using Med-El Cochlear Implants | no phase | COMPLETED | University of Iowa | 2021-09-29 |
 | [NCT04795986](https://clinicaltrials.gov/study/NCT04795986) | First Clinical Evaluation of HEARO Robotic Cochlear Implantation Surgery in Austria | no phase | UNKNOWN | Medical University of Vienna | 2021-09-28 |
+| [NCT03248856](https://clinicaltrials.gov/study/NCT03248856) | Triamcinolone Levels in Cochlear Perilymph | phase 1 | COMPLETED | Christoph Arnoldner | 2021-09-28 |
 | [NCT03134989](https://clinicaltrials.gov/study/NCT03134989) | Cochlear Response Telemetry and Hearing Preservation | no phase | TERMINATED | Cochlear | 2021-09-24 |
 | [NCT04291274](https://clinicaltrials.gov/study/NCT04291274) | The Neurobehavioral Effects of Anesthetics on Infants With Hearing Impairment（Retrospective Research） | no phase | COMPLETED | Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University | 2021-09-20 |
 | [NCT03143296](https://clinicaltrials.gov/study/NCT03143296) | Reverberation Effects on MED-EL Recipients | no phase | COMPLETED | University of Miami | 2021-08-26 |
@@ -531,6 +574,7 @@ No changes yet.
 | [NCT02782988](https://clinicaltrials.gov/study/NCT02782988) | Assesment of Olfactory Disorders and Performance of a New Olfactory Test in Children With Congenital CMV | no phase | COMPLETED | Institut Pasteur | 2021-07-27 |
 | [NCT02075229](https://clinicaltrials.gov/study/NCT02075229) | Evaluation of Revised Indicatons (ERID) for Cochlear Implant Candidacy for the Adult CMS Population | no phase | COMPLETED | American Cochlear Implant Alliance | 2021-07-27 |
 | [NCT04271761](https://clinicaltrials.gov/study/NCT04271761) | Evaluation of Carina Microphone Sensitivity and Maximum Stable Gain in Adult Recipients | no phase | COMPLETED | Cochlear | 2021-07-16 |
+| [NCT04961099](https://clinicaltrials.gov/study/NCT04961099) | Phase I Clinical Study of HY01 in Patients | phase 1 | UNKNOWN | Heyu (Suzhou) Pharmaceutical Technology Co., Ltd | 2021-07-14 |
 | [NCT02746172](https://clinicaltrials.gov/study/NCT02746172) | Clinical Metrics for Assessing Cochlear Implant Recipient MAPs | no phase | COMPLETED | The Hearing Cooperative Research Centre | 2021-07-07 |
 | [NCT02984748](https://clinicaltrials.gov/study/NCT02984748) | Outcome Prediction in Cochlear Implant Recipients | no phase | COMPLETED | The Hearing Cooperative Research Centre | 2021-07-06 |
 | [NCT02905305](https://clinicaltrials.gov/study/NCT02905305) | Cochlear Implant With Anti-Inflammatory Agent | no phase | COMPLETED | The Hearing Cooperative Research Centre | 2021-07-06 |
@@ -559,6 +603,7 @@ No changes yet.
 | [NCT03771287](https://clinicaltrials.gov/study/NCT03771287) | Hearing Aid Noise Reduction in Pediatric Users (Oticon Study) | no phase | COMPLETED | Children's Hospital Medical Center, Cincinnati | 2020-12-22 |
 | [NCT04665726](https://clinicaltrials.gov/study/NCT04665726) | Natural History Study of Usher Syndrome ( Light4Deaf ) | no phase | RECRUITING | Centre Hospitalier National d'Ophtalmologie des Quinze-Vingts | 2020-12-14 |
 | [NCT03694340](https://clinicaltrials.gov/study/NCT03694340) | Optimization of Cochlear Implant MAP-parameters in Children | no phase | COMPLETED | Göteborg University | 2020-12-04 |
+| [NCT02257983](https://clinicaltrials.gov/study/NCT02257983) | Protective Effects of EPI-743 on Noise-Induced Hearing Loss | phase 2 | COMPLETED | Edison Pharmaceuticals Inc | 2020-11-18 |
 | [NCT03726684](https://clinicaltrials.gov/study/NCT03726684) | Evaluation of a Bio-inspired Coding Strategy for Cochlear Implant Users | no phase | COMPLETED | University of Zurich | 2020-11-04 |
 | [NCT03304106](https://clinicaltrials.gov/study/NCT03304106) | Clinical Investigation of New CI Delivery Models in an Adult Nucleus CI Population | no phase | COMPLETED | Cochlear | 2020-10-29 |
 | [NCT04602780](https://clinicaltrials.gov/study/NCT04602780) | Evaluating the Revised WORQ in CI Users | no phase | COMPLETED | University Hospital, Antwerp | 2020-10-28 |
@@ -566,6 +611,7 @@ No changes yet.
 | [NCT02082431](https://clinicaltrials.gov/study/NCT02082431) | Determine the Incidence of Long QT Amongst a Large Cohort of Subjects Diagnosed With Unilateral or Bilateral Sensorineural Hearing Loss. | no phase | COMPLETED | Pediatrix | 2020-10-05 |
 | [NCT03031678](https://clinicaltrials.gov/study/NCT03031678) | Electric-Acoustic Stimulation Extended Follow-up Post Approval Study | no phase | COMPLETED | Med-El Corporation | 2020-09-10 |
 | [NCT01749592](https://clinicaltrials.gov/study/NCT01749592) | Single-sided Deafness and Cochlear Implants | no phase | COMPLETED | University of Zurich | 2020-09-09 |
+| [NCT02809118](https://clinicaltrials.gov/study/NCT02809118) | Efficacy and Safety of AM-111 as Acute Sudden Sensorineural Hearing Loss Treatment | phase 3 | TERMINATED | Auris Medical, Inc. | 2020-08-07 |
 | [NCT01616576](https://clinicaltrials.gov/study/NCT01616576) | Evaluation of a HiRes™ Optima Sound Processing Strategy for the HiResolution™ Bionic Ear | no phase | COMPLETED | Advanced Bionics | 2020-07-22 |
 | [NCT04469946](https://clinicaltrials.gov/study/NCT04469946) | Hearing Aid Noise Reduction in Pediatric Users Pilot Study (Oticon Pilot Study) | no phase | COMPLETED | Children's Hospital Medical Center, Cincinnati | 2020-07-14 |
 | [NCT02826694](https://clinicaltrials.gov/study/NCT02826694) | North Carolina Newborn Exome Sequencing for Universal Screening | no phase | COMPLETED | University of North Carolina, Chapel Hill | 2020-07-08 |
@@ -581,6 +627,7 @@ No changes yet.
 | [NCT03352154](https://clinicaltrials.gov/study/NCT03352154) | Long Latency Auditory Evoked Potentials (P300) Outcomes in Patients With Unilateral Cochlear Implants | no phase | UNKNOWN | University of Sao Paulo | 2020-03-31 |
 | [NCT01917747](https://clinicaltrials.gov/study/NCT01917747) | Promoting Early Diagnosis of Congenital Hearing Loss With Patient Navigators | no phase | COMPLETED | Matthew Bush, MD | 2020-03-31 |
 | [NCT00106977](https://clinicaltrials.gov/study/NCT00106977) | Clinical Study of Muenke Syndrome (FGFR3-Related Craniosynostosis) | no phase | COMPLETED | National Human Genome Research Institute (NHGRI) | 2020-03-26 |
+| [NCT03331627](https://clinicaltrials.gov/study/NCT03331627) | Safety and Efficacy of STR001-IT and STR001-ER in Patients With SSHL | phase 3 | COMPLETED | Strekin AG | 2020-03-25 |
 | [NCT04255485](https://clinicaltrials.gov/study/NCT04255485) | The Neurobehavioral Effects of Anesthetics on Infants With Hearing Impairment | no phase | UNKNOWN | Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University | 2020-03-06 |
 | [NCT04092231](https://clinicaltrials.gov/study/NCT04092231) | Outcomes of Cochlear Implantation in Pediatrics | no phase | UNKNOWN | Amira Mohmed Ahmed Bakr | 2020-02-25 |
 | [NCT03500718](https://clinicaltrials.gov/study/NCT03500718) | Changes in the Threshold of Electrically Evoked Compound Action Potential in Children Following Cochlear Implantation | no phase | COMPLETED | Jawaharlal Institute of Postgraduate Medical Education & Research | 2020-02-24 |
@@ -592,14 +639,17 @@ No changes yet.
 | [NCT00001606](https://clinicaltrials.gov/study/NCT00001606) | Genetic Analysis of Human Hereditary Hearing Impairment | no phase | TERMINATED | National Institute on Deafness and Other Communication Disorders (NIDCD) | 2019-12-17 |
 | [NCT04167735](https://clinicaltrials.gov/study/NCT04167735) | Assessment of Novel Sound Changing Principles in Hearing Instruments to Determine Their Application - 2019_33 | no phase | COMPLETED | Sonova AG | 2019-12-16 |
 | [NCT00106743](https://clinicaltrials.gov/study/NCT00106743) | Natural History and Genetic Studies of Usher Syndrome | no phase | COMPLETED | National Eye Institute (NEI) | 2019-12-12 |
+| [NCT04192656](https://clinicaltrials.gov/study/NCT04192656) | The Effect of PAP on ISSHL Comorbided With OSA | phase 4 | RECRUITING | Beijing Tsinghua Chang Gung Hospital | 2019-12-10 |
 | [NCT02589912](https://clinicaltrials.gov/study/NCT02589912) | Compassionate Use Arm - ABI541 ABI for 10 NF2 Patients | no phase | NO_LONGER_AVAILABLE | Massachusetts Eye and Ear Infirmary | 2019-12-06 |
 | [NCT04183361](https://clinicaltrials.gov/study/NCT04183361) | ABR Characteristics and Salivary Cortisone Concentration in Noise-exposed Workers | no phase | UNKNOWN | University Hospital Sestre Milosrdnice | 2019-12-05 |
+| [NCT01518920](https://clinicaltrials.gov/study/NCT01518920) | A Study Of The Effects Of PF-04958242 In Subjects With Age-Related Hearing Loss | phase 1 | COMPLETED | Biogen | 2019-11-21 |
 | [NCT04162405](https://clinicaltrials.gov/study/NCT04162405) | Tinnitus in Patients With and Without Sensorineural Hearing Loss | no phase | UNKNOWN | University Hospital Sestre Milosrdnice | 2019-11-20 |
 | [NCT02606266](https://clinicaltrials.gov/study/NCT02606266) | Evaluation of the Benefit of Antiviral Treatment With Valganciclovir on Congenital CMV Infection-related Deafness on Hearing and Balance | phase 2/3 | TERMINATED | Assistance Publique - Hôpitaux de Paris | 2019-11-18 |
 | [NCT03430024](https://clinicaltrials.gov/study/NCT03430024) | Nuclear Myosin VI - a Therapeutic Target in Breast Cancer | no phase | UNKNOWN | Maidstone & Tunbridge Wells NHS Trust | 2019-11-13 |
 | [NCT03872882](https://clinicaltrials.gov/study/NCT03872882) | Accuscreen Equipment Evaluation For Newborn Hearing Screening | no phase | COMPLETED | Julie Dawson | 2019-11-08 |
 | [NCT04155138](https://clinicaltrials.gov/study/NCT04155138) | Recipients With Limited Bimodal Benefit: HA or CROS | no phase | UNKNOWN | Ottawa Hospital Research Institute | 2019-11-07 |
 | [NCT03039283](https://clinicaltrials.gov/study/NCT03039283) | Retrospective CI532 Hearing Performance | no phase | COMPLETED | Cochlear | 2019-10-30 |
+| [NCT01186185](https://clinicaltrials.gov/study/NCT01186185) | Fludrocortisone for Sudden Hearing Loss | early phase 1 | TERMINATED | Oregon Health and Science University | 2019-10-18 |
 | [NCT04018911](https://clinicaltrials.gov/study/NCT04018911) | Assessment of Novel Sound Changing Principles in Hearing Instruments to Determine Their Application - 2019_20 | no phase | COMPLETED | Sonova AG | 2019-10-11 |
 | [NCT04120181](https://clinicaltrials.gov/study/NCT04120181) | A New Predictor Marker for Cochlear Implants Infection | no phase | COMPLETED | Selcuk University | 2019-10-10 |
 | [NCT04055987](https://clinicaltrials.gov/study/NCT04055987) | Use of Electropalatography to Improve Speech Sound Production | no phase | WITHDRAWN | Molloy College | 2019-09-30 |
@@ -607,6 +657,7 @@ No changes yet.
 | [NCT00748540](https://clinicaltrials.gov/study/NCT00748540) | Safety and Efficacy of the Vibrant Soundbridge (VSB) for Mixed and Conductive Hearing Losses | no phase | COMPLETED | Med-El Corporation | 2019-09-25 |
 | [NCT03722615](https://clinicaltrials.gov/study/NCT03722615) | Epidemiology of Congenital Cytomegalovirus in a High HIV Prevalence Setting, South Africa | no phase | COMPLETED | University of Witwatersrand, South Africa | 2019-08-06 |
 | [NCT04040517](https://clinicaltrials.gov/study/NCT04040517) | Auditory Steady State Response vsAuditory Brainstem Response | no phase | UNKNOWN | Assiut University | 2019-07-31 |
+| [NCT03974867](https://clinicaltrials.gov/study/NCT03974867) | Vestibular Prognosis Assessment of ISSNHL With Vestibular Dysfunction Treated With Oral or Intratympanic Glucocorticoids | no phase | UNKNOWN | Eye & ENT Hospital of Fudan University | 2019-07-24 |
 | [NCT03746613](https://clinicaltrials.gov/study/NCT03746613) | Clinal Evaluation of Navigation Based Functional Ear Surgery Using Image Guided and Robotically Assisted Techniques | no phase | COMPLETED | Prof. Vedat Topsakal | 2019-07-24 |
 | [NCT02890576](https://clinicaltrials.gov/study/NCT02890576) | Ambulatory Telemonitoring of People With Hearing Loss and Having a Cochlear Implant COCHLESURV | no phase | WITHDRAWN | University Hospital, Toulouse | 2019-07-17 |
 | [NCT04014504](https://clinicaltrials.gov/study/NCT04014504) | Pethidine Analgesia and Neonatal Hearing Screening Test | no phase | COMPLETED | Kanuni Sultan Suleyman Training and Research Hospital | 2019-07-12 |
@@ -626,6 +677,7 @@ No changes yet.
 | [NCT03026829](https://clinicaltrials.gov/study/NCT03026829) | Sound Therapy for Tinnitus Relief in Cochlear Implant Users | no phase | TERMINATED | Cochlear | 2019-02-15 |
 | [NCT02423746](https://clinicaltrials.gov/study/NCT02423746) | Assessing and Addressing Behaviors in Children With Hearing Loss | no phase | COMPLETED | University of Kentucky | 2019-02-12 |
 | [NCT02407587](https://clinicaltrials.gov/study/NCT02407587) | Neuroplastic Changes Seen in Cochlear Implants With Preserved Hearing | no phase | WITHDRAWN | Manchester University NHS Foundation Trust | 2019-01-18 |
+| [NCT01621256](https://clinicaltrials.gov/study/NCT01621256) | Efficacy, Safety, and Tolerability of Ancrod in Patients With Sudden Hearing Loss | phase 1/2 | COMPLETED | Nordmark Arzneimittel GmbH & Co. KG | 2018-12-21 |
 | [NCT03512951](https://clinicaltrials.gov/study/NCT03512951) | Subjective Evaluation of a Sound Processing Method for Hearing Aids on Auditory Distance Perception | no phase | COMPLETED | Sonova AG | 2018-12-20 |
 | [NCT03554577](https://clinicaltrials.gov/study/NCT03554577) | Assessment of Novel Sound Changing Principles in Hearing Instruments to Determine Their Application - 2018_12 | no phase | COMPLETED | Sonova AG | 2018-11-16 |
 | [NCT02392403](https://clinicaltrials.gov/study/NCT02392403) | Clinical Investigation of the Nucleus® CI532 Cochlear Implant | no phase | COMPLETED | Cochlear | 2018-11-01 |
@@ -637,6 +689,7 @@ No changes yet.
 | [NCT02727842](https://clinicaltrials.gov/study/NCT02727842) | Usability of the CP950 Sound Processor | no phase | COMPLETED | Cochlear | 2018-09-12 |
 | [NCT03212924](https://clinicaltrials.gov/study/NCT03212924) | Listening Effort in Cochlear Implant Users | no phase | COMPLETED | Oticon Medical | 2018-08-22 |
 | [NCT02966366](https://clinicaltrials.gov/study/NCT02966366) | Tinnitus Treatment With Cochlear Implant in Single Sided Deafness | no phase | COMPLETED | Oticon Medical | 2018-08-22 |
+| [NCT02345031](https://clinicaltrials.gov/study/NCT02345031) | Efficacy and Safety of AUT00063 Versus Placebo in Age-Related Hearing Loss | phase 2 | COMPLETED | Autifony Therapeutics Limited | 2018-08-09 |
 | [NCT03599804](https://clinicaltrials.gov/study/NCT03599804) | Vestibular Cochlear Implant Hearing Impaired Child | no phase | UNKNOWN | Assiut University | 2018-07-26 |
 | [NCT03595163](https://clinicaltrials.gov/study/NCT03595163) | Effects of Propofol and Sevoflurane on Blood Folic Acid and Homocysteine Concentrations in Children | no phase | UNKNOWN | Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University | 2018-07-23 |
 | [NCT02455414](https://clinicaltrials.gov/study/NCT02455414) | Tracking Neurodegeneration in Early Wolfram Syndrome | no phase | COMPLETED | Washington University School of Medicine | 2018-07-11 |
@@ -653,6 +706,7 @@ No changes yet.
 | [NCT02755935](https://clinicaltrials.gov/study/NCT02755935) | CI532 - Early Experience Study | no phase | COMPLETED | Cochlear | 2018-03-20 |
 | [NCT03467399](https://clinicaltrials.gov/study/NCT03467399) | Clinical Evaluation of a Cochlear Implant System | no phase | COMPLETED | Cochlear | 2018-03-16 |
 | [NCT03126825](https://clinicaltrials.gov/study/NCT03126825) | CLEAR Clinical Study | no phase | COMPLETED | Cochlear | 2018-01-17 |
+| [NCT01267994](https://clinicaltrials.gov/study/NCT01267994) | A Clinical Trial of Anakinra for Steroid-Resistant Autoimmune Inner Ear Disease | phase 1/2 | COMPLETED | Andrea Vambutas | 2018-01-10 |
 | [NCT03118102](https://clinicaltrials.gov/study/NCT03118102) | Audiological Evaluation of Anesthetists | no phase | COMPLETED | Assiut University | 2018-01-09 |
 | [NCT02129465](https://clinicaltrials.gov/study/NCT02129465) | Immunological Characteristics of Maternal-fetal Transmission of Cytomegalovirus in Pregnancy | no phase | UNKNOWN | Shaare Zedek Medical Center | 2018-01-03 |
 | [NCT03374514](https://clinicaltrials.gov/study/NCT03374514) | Cochlear Electrical Impedance and the Effect of Topical Dexamethasone on Cochlear Implant Surgery | phase 3 | UNKNOWN | Hospital Italiano de Buenos Aires | 2017-12-29 |
@@ -674,6 +728,8 @@ No changes yet.
 | [NCT03142100](https://clinicaltrials.gov/study/NCT03142100) | Combined Acoustic and Electric Hearing (CI/HA) in Adult Bimodal Users Using a HA With a Bimodal Fitting Formula | no phase | UNKNOWN | Bnai Zion Medical Center | 2017-05-05 |
 | [NCT01969370](https://clinicaltrials.gov/study/NCT01969370) | NCGENES: North Carolina Clinical Genomic Evaluation by NextGen Exome Sequencing | no phase | COMPLETED | University of North Carolina, Chapel Hill | 2017-05-03 |
 | [NCT02259192](https://clinicaltrials.gov/study/NCT02259192) | Cochlear Implants for Adults With Single-sided Deafness | no phase | UNKNOWN | Robert Shannon | 2017-04-20 |
+| [NCT00097448](https://clinicaltrials.gov/study/NCT00097448) | Sudden Deafness Treatment Trial | phase 3 | COMPLETED | Massachusetts Eye and Ear Infirmary | 2017-04-04 |
+| [NCT02414152](https://clinicaltrials.gov/study/NCT02414152) | Study of the Effects of Anakinra in Corticosteroid-resistant Subjects With Sudden Sensorineural Hearing Loss | phase 1/2 | TERMINATED | Andrea Vambutas | 2017-03-13 |
 | [NCT01732887](https://clinicaltrials.gov/study/NCT01732887) | Evaluating Short-term Effects of Computerized Brain Fitness Exercises in Adult Cochlear Implant and/or Hearing Aid Users | no phase | TERMINATED | Aaron Newman | 2017-02-01 |
 | [NCT01256229](https://clinicaltrials.gov/study/NCT01256229) | Outcomes In Children With Developmental Delay And Deafness | phase 1 | COMPLETED | Stanford University | 2016-11-15 |
 | [NCT02951715](https://clinicaltrials.gov/study/NCT02951715) | Improvement of Tinnitus After Oral Zinc on Patients With Noise-induced Hearing Loss | no phase | COMPLETED | Chang Gung Memorial Hospital | 2016-11-01 |
@@ -683,6 +739,7 @@ No changes yet.
 | [NCT01191307](https://clinicaltrials.gov/study/NCT01191307) | Assess Specific Kinds of Children Challenges for Neurologic Devices Study | no phase | TERMINATED | Carlos Pena, PhD, MS | 2016-10-25 |
 | [NCT02925208](https://clinicaltrials.gov/study/NCT02925208) | Radiological Classification of the Facial Nerve | no phase | COMPLETED | Imam Abdulrahman Bin Faisal University | 2016-10-06 |
 | [NCT02693704](https://clinicaltrials.gov/study/NCT02693704) | Evaluation of a Binaural Spatialization Method for Hearing Aids | phase 2/3 | COMPLETED | Sonova AG | 2016-10-04 |
+| [NCT02882477](https://clinicaltrials.gov/study/NCT02882477) | Treatment of Wolfram Syndrome Type 2 With the Chelator Deferiprone and Incretin Based Therapy | phase 2/3 | UNKNOWN | Hadassah Medical Organization | 2016-08-29 |
 | [NCT02156167](https://clinicaltrials.gov/study/NCT02156167) | Clinical Assessment of the External Sound Processor Worn by Patients Implanted With Codacs | no phase | COMPLETED | Cochlear | 2016-07-21 |
 | [NCT02794350](https://clinicaltrials.gov/study/NCT02794350) | RBANS-H in Older Patients Before and After Cochlear Implantation: A Protocol for a Prospective Study | no phase | UNKNOWN | University Hospital, Antwerp | 2016-06-10 |
 | [NCT02252601](https://clinicaltrials.gov/study/NCT02252601) | Evaluation of the High Frequency Digit Triplet Test in Cystic Fibrosis | no phase | UNKNOWN | University of Nottingham | 2016-04-12 |
@@ -690,6 +747,7 @@ No changes yet.
 | [NCT01715948](https://clinicaltrials.gov/study/NCT01715948) | A Comparison Between Wireless CROS and Bone-anchored Hearing Devices for Single-Sided Deafness: A Pilot Study | no phase | COMPLETED | Manohar Bance | 2016-04-05 |
 | [NCT02723695](https://clinicaltrials.gov/study/NCT02723695) | Perception and Equilibrium After Cochlear Implantation | no phase | UNKNOWN | Central Hospital, Nancy, France | 2016-03-30 |
 | [NCT02092610](https://clinicaltrials.gov/study/NCT02092610) | Long Term Stability, Survival and Tolerability of a (Novel) Baha® Implant System | no phase | COMPLETED | Cochlear Bone Anchored Solutions | 2016-02-15 |
+| [NCT01950312](https://clinicaltrials.gov/study/NCT01950312) | The Effects of Gevokizumab in Corticosteroid-resistant Subjects With Autoimmune Inner Ear Disease | phase 2 | COMPLETED | XOMA (US) LLC | 2016-02-03 |
 | [NCT02042404](https://clinicaltrials.gov/study/NCT02042404) | The EarLens System Long Term Safety and Efficacy Definitive Multi-Center Study | no phase | COMPLETED | EarLens Corporation | 2016-02-02 |
 | [NCT00587262](https://clinicaltrials.gov/study/NCT00587262) | Scalar Localization Cochlear Electrode Array Using 64 Slice CT | no phase | COMPLETED | Mayo Clinic | 2016-01-01 |
 | [NCT01022710](https://clinicaltrials.gov/study/NCT01022710) | Early Detection of Noise-Induced Hearing Loss | no phase | WITHDRAWN | VA Office of Research and Development | 2015-12-24 |
@@ -700,11 +758,13 @@ No changes yet.
 | [NCT01109576](https://clinicaltrials.gov/study/NCT01109576) | Workshops for Veterans With Vision and Hearing Loss | early phase 1 | COMPLETED | US Department of Veterans Affairs | 2015-09-29 |
 | [NCT02539901](https://clinicaltrials.gov/study/NCT02539901) | Development of a Deaf Child With a Cochlear Implant. | no phase | COMPLETED | University Hospital, Toulouse | 2015-09-03 |
 | [NCT00466817](https://clinicaltrials.gov/study/NCT00466817) | Short-Term vs. Long-Term Valganciclovir Therapy for Symptomatic Congenital CMV Infections | phase 3 | COMPLETED | National Institute of Allergy and Infectious Diseases (NIAID) | 2015-08-26 |
+| [NCT01174979](https://clinicaltrials.gov/study/NCT01174979) | Caroverin and Inner Ear Diseases | phase 3 | SUSPENDED | Phafag AG | 2015-08-07 |
 | [NCT01802190](https://clinicaltrials.gov/study/NCT01802190) | Prevalence of POU4F3 and SLC17A8 Mutations | no phase | TERMINATED | University Hospital, Montpellier | 2015-07-21 |
 | [NCT00678899](https://clinicaltrials.gov/study/NCT00678899) | Evaluation of the Nucleus Hybrid™ L24 Cochlear Implant System | no phase | COMPLETED | Cochlear | 2015-07-15 |
 | [NCT01223638](https://clinicaltrials.gov/study/NCT01223638) | The Prevalence of Hearing Loss Among Children With Congenital Hypothyroidism | no phase | WITHDRAWN | HaEmek Medical Center, Israel | 2015-07-08 |
 | [NCT01655212](https://clinicaltrials.gov/study/NCT01655212) | Congenital Cytomegalovirus: Efficacy of Antiviral Treatment in a Randomized Controlled Trial | phase 3 | TERMINATED | Dr. Ann C.T.M. Vossen | 2015-06-18 |
 | [NCT01959152](https://clinicaltrials.gov/study/NCT01959152) | Evaluation of Hearing Preservation in Adults With Partial Low-Frequency Hearing Implanted With the HiFocus™ Mid-Scala Electrode | no phase | TERMINATED | Advanced Bionics | 2015-05-21 |
+| [NCT02259595](https://clinicaltrials.gov/study/NCT02259595) | Study to Determine the Safety, Tolerability, and Pharmacokinetic Profile of HPN-07 and HPN-07 Plus NAC | phase 1 | COMPLETED | Otologic Pharmaceutics, Inc. | 2015-05-01 |
 | [NCT02418936](https://clinicaltrials.gov/study/NCT02418936) | Development and Clinical Application of Two New Genetic Deafness Gene Diagnostic Kit | no phase | UNKNOWN | Xiangya Hospital of Central South University | 2015-04-17 |
 | [NCT00030043](https://clinicaltrials.gov/study/NCT00030043) | An Implant for Hearing Loss Due to Removal of Neurofibromatosis 2 Tumors | phase 1 | COMPLETED | FDA Office of Orphan Products Development | 2015-03-25 |
 | [NCT00004437](https://clinicaltrials.gov/study/NCT00004437) | Phase II Study of the Multichannel Auditory Brain Stem Implant for Deafness Following Surgery for Neurofibromatosis 2 | phase 2 | COMPLETED | FDA Office of Orphan Products Development | 2015-03-25 |
@@ -718,6 +778,7 @@ No changes yet.
 | [NCT01588925](https://clinicaltrials.gov/study/NCT01588925) | Hearing Preservation Using Dexamethasone and Hyaluronic Acid for Cochlear Implantation | phase 2 | COMPLETED | University of Sao Paulo General Hospital | 2014-10-03 |
 | [NCT00589511](https://clinicaltrials.gov/study/NCT00589511) | Nucleus Freedom Cochlear Implant System Pediatric Post-approval Study | no phase | COMPLETED | Cochlear | 2014-08-11 |
 | [NCT01372904](https://clinicaltrials.gov/study/NCT01372904) | Prevention of Cisplatin-Induced Hearing Loss by Intratympanic Dexamethasone Treatment | phase 4 | COMPLETED | Meir Medical Center | 2014-07-17 |
+| [NCT00802425](https://clinicaltrials.gov/study/NCT00802425) | Efficacy of AM-111 in Patients With Acute Sensorineural Hearing Loss | phase 2 | COMPLETED | Auris Medical AG | 2014-06-26 |
 | [NCT02114554](https://clinicaltrials.gov/study/NCT02114554) | Mitochondrial nt3243 A>G Mutation in Taiwan | no phase | UNKNOWN | National Taiwan University Hospital | 2014-04-15 |
 | [NCT02092337](https://clinicaltrials.gov/study/NCT02092337) | Computer-Assisted Speech Training for Hearing Aid Users | no phase | COMPLETED | National Taiwan University Hospital | 2014-03-20 |
 | [NCT01225978](https://clinicaltrials.gov/study/NCT01225978) | Refining Information Technology Support for Genetics in Medicine | no phase | UNKNOWN | Brigham and Women's Hospital | 2014-01-24 |
@@ -742,7 +803,12 @@ No changes yet.
 | [NCT00753194](https://clinicaltrials.gov/study/NCT00753194) | False Positive Results in Newborn Hearing Screening | no phase | COMPLETED | Federal University of São Paulo | 2008-09-16 |
 | [NCT00001668](https://clinicaltrials.gov/study/NCT00001668) | Endolymphatic Sac Tumors in a Population of Patients With Von Hippel-Lindau Disease:The Natural History and Pathobiology, and a Prospective Non-Randomized Clinical Trial of Hearing Preservation Surgery in Patients With Early Stage Endolymphatic Sac Tumors | no phase | COMPLETED | National Institute of Neurological Disorders and Stroke (NINDS) | 2008-03-04 |
 | [NCT00001347](https://clinicaltrials.gov/study/NCT00001347) | Study of Usher Syndromes, Type 1 and Type 2 | no phase | COMPLETED | National Eye Institute (NEI) | 2008-03-04 |
+| [NCT00335920](https://clinicaltrials.gov/study/NCT00335920) | Safety and Efficacy of Intratympanic Application of Dexamethasone Via Catheter in Patients With Sudden Hearing Loss | phase 3 | COMPLETED | University Hospital Tuebingen | 2008-02-05 |
+| [NCT00416143](https://clinicaltrials.gov/study/NCT00416143) | Bed Rest for Idiopathic Sudden Sensorineural Hearing Loss | phase 2/3 | UNKNOWN | Sheba Medical Center | 2006-12-27 |
 | [NCT00331539](https://clinicaltrials.gov/study/NCT00331539) | Relationship Between Auto NRT and Behavioural T & C Levels With the Nucleus Freedom Cochlear Implant | phase 4 | UNKNOWN | Bnai Zion Medical Center | 2006-10-09 |
+| [NCT00000361](https://clinicaltrials.gov/study/NCT00000361) | Autoimmunity in Inner Ear Disease | phase 3 | TERMINATED | National Institute on Deafness and Other Communication Disorders (NIDCD) | 2006-04-24 |
+| [NCT00264407](https://clinicaltrials.gov/study/NCT00264407) | Neural Changes in the Aging Auditory System | no phase | COMPLETED | University of Rochester | 2005-12-12 |
+| [NCT00257270](https://clinicaltrials.gov/study/NCT00257270) | The Effect of Gabapentin on the Sensation and Impact of Tinnitus | phase 2 | COMPLETED | Tinnitus Research Consortium | 2005-11-22 |
 | [NCT00016471](https://clinicaltrials.gov/study/NCT00016471) | A Genetic Analysis of Usher Syndrome in Ashkenazi Jews | no phase | COMPLETED | National Center for Research Resources (NCRR) | 2005-06-24 |
 | [NCT00004345](https://clinicaltrials.gov/study/NCT00004345) | Study of Dietary N-3 Fatty Acids in Patients With Retinitis Pigmentosa and Usher Syndrome | no phase | TERMINATED | National Center for Research Resources (NCRR) | 2005-06-24 |
 <!-- auto:end -->

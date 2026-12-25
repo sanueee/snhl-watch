@@ -1,4 +1,22 @@
 {
+ "NCT00000361": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Corticosteroids",
+   "Methotrexate"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "National Institute on Deafness and Other Communication Disorders (NIDCD)",
+  "stage": "phase 3",
+  "status": "TERMINATED",
+  "title": "Autoimmunity in Inner Ear Disease",
+  "type": "INTERVENTIONAL",
+  "updated": "2006-04-24",
+  "why_stopped": ""
+ },
  "NCT00001347": {
   "has_results": false,
   "in_results": true,
@@ -159,6 +177,24 @@
   "updated": "2015-03-25",
   "why_stopped": ""
  },
+ "NCT00097448": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "methylprednisolone sodium succinate",
+   "prednisone"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Massachusetts Eye and Ear Infirmary",
+  "stage": "phase 3",
+  "status": "COMPLETED",
+  "title": "Sudden Deafness Treatment Trial",
+  "type": "INTERVENTIONAL",
+  "updated": "2017-04-04",
+  "why_stopped": ""
+ },
  "NCT00106743": {
   "has_results": false,
   "in_results": true,
@@ -242,6 +278,23 @@
   "updated": "2018-04-05",
   "why_stopped": ""
  },
+ "NCT00257270": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "gabapentin"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Tinnitus Research Consortium",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "The Effect of Gabapentin on the Sensation and Impact of Tinnitus",
+  "type": "INTERVENTIONAL",
+  "updated": "2005-11-22",
+  "why_stopped": ""
+ },
  "NCT00261768": {
   "has_results": false,
   "in_results": true,
@@ -259,6 +312,23 @@
   "updated": "2010-03-23",
   "why_stopped": ""
  },
+ "NCT00264407": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Hormone Replacement Therapy - HRT"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "University of Rochester",
+  "stage": "no phase",
+  "status": "COMPLETED",
+  "title": "Neural Changes in the Aging Auditory System",
+  "type": "OBSERVATIONAL",
+  "updated": "2005-12-12",
+  "why_stopped": ""
+ },
  "NCT00331539": {
   "has_results": false,
   "in_results": true,
@@ -274,6 +344,23 @@
   "title": "Relationship Between Auto NRT and Behavioural T & C Levels With the Nucleus Freedom Cochlear Implant",
   "type": "INTERVENTIONAL",
   "updated": "2006-10-09",
+  "why_stopped": ""
+ },
+ "NCT00335920": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone-dihydrogenphosphate (4mg/ml)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "University Hospital Tuebingen",
+  "stage": "phase 3",
+  "status": "COMPLETED",
+  "title": "Safety and Efficacy of Intratympanic Application of Dexamethasone Via Catheter in Patients With Sudden Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2008-02-05",
   "why_stopped": ""
  },
  "NCT00341874": {
@@ -307,6 +394,24 @@
   "title": "Neuroanatomy of Reading in Congenital Deafness.",
   "type": "INTERVENTIONAL",
   "updated": "2025-12-22",
+  "why_stopped": ""
+ },
+ "NCT00416143": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "bed rest",
+   "prednisone - oral corticosteroid 1mg/kg/D for 1 week"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sheba Medical Center",
+  "stage": "phase 2/3",
+  "status": "UNKNOWN",
+  "title": "Bed Rest for Idiopathic Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2006-12-27",
   "why_stopped": ""
  },
  "NCT00424307": {
@@ -609,6 +714,24 @@
   "updated": "2017-06-26",
   "why_stopped": ""
  },
+ "NCT00802425": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "AM-111",
+   "placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Auris Medical AG",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "Efficacy of AM-111 in Patients With Acute Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2014-06-26",
+  "why_stopped": ""
+ },
  "NCT00808470": {
   "has_results": true,
   "in_results": true,
@@ -617,7 +740,8 @@
    "beta-carotene, vitamins C and E, magnesium"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "University of Michigan",
   "stage": "phase 2",
@@ -798,6 +922,23 @@
   "updated": "2015-10-12",
   "why_stopped": ""
  },
+ "NCT01174979": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Caroverin"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Phafag AG",
+  "stage": "phase 3",
+  "status": "SUSPENDED",
+  "title": "Caroverin and Inner Ear Diseases",
+  "type": "INTERVENTIONAL",
+  "updated": "2015-08-07",
+  "why_stopped": "due to less patient the study was suspended"
+ },
  "NCT01184248": {
   "has_results": false,
   "in_results": true,
@@ -814,6 +955,23 @@
   "type": "INTERVENTIONAL",
   "updated": "2011-09-08",
   "why_stopped": ""
+ },
+ "NCT01186185": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Fludrocortisone"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Oregon Health and Science University",
+  "stage": "early phase 1",
+  "status": "TERMINATED",
+  "title": "Fludrocortisone for Sudden Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2019-10-18",
+  "why_stopped": "PI moved to new institution, unable to complete study"
  },
  "NCT01187251": {
   "has_results": false,
@@ -895,6 +1053,23 @@
   "title": "Outcomes In Children With Developmental Delay And Deafness",
   "type": "INTERVENTIONAL",
   "updated": "2016-11-15",
+  "why_stopped": ""
+ },
+ "NCT01267994": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "Anakinra"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Andrea Vambutas",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "A Clinical Trial of Anakinra for Steroid-Resistant Autoimmune Inner Ear Disease",
+  "type": "INTERVENTIONAL",
+  "updated": "2018-01-10",
   "why_stopped": ""
  },
  "NCT01302327": {
@@ -1061,7 +1236,8 @@
    "SAR421869"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Sanofi",
   "stage": "phase 1/2",
@@ -1071,6 +1247,24 @@
   "updated": "2022-04-28",
   "why_stopped": "Study stopped not for safety reasons. Due to review of clinical development plans and priorities, Sponsor decided to stop development of the product."
  },
+ "NCT01518920": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "PF-04958242",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Biogen",
+  "stage": "phase 1",
+  "status": "COMPLETED",
+  "title": "A Study Of The Effects Of PF-04958242 In Subjects With Age-Related Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2019-11-21",
+  "why_stopped": ""
+ },
  "NCT01530659": {
   "has_results": true,
   "in_results": true,
@@ -1079,7 +1273,8 @@
    "Sham"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Neurotech Pharmaceuticals",
   "stage": "phase 2",
@@ -1143,6 +1338,24 @@
   "updated": "2012-06-15",
   "why_stopped": ""
  },
+ "NCT01621256": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Ancrod",
+   "Saline solution"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Nordmark Arzneimittel GmbH & Co. KG",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "Efficacy, Safety, and Tolerability of Ancrod in Patients With Sudden Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2018-12-21",
+  "why_stopped": ""
+ },
  "NCT01649869": {
   "has_results": true,
   "in_results": true,
@@ -1170,7 +1383,8 @@
   ],
   "queries": [
    "ct-cmv",
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Dr. Ann C.T.M. Vossen",
   "stage": "phase 3",
@@ -1255,7 +1469,8 @@
    "Antioxidantia"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "University Hospital, Antwerp",
   "stage": "no phase",
@@ -1272,7 +1487,8 @@
    "genes"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "National Taiwan University Hospital",
   "stage": "early phase 1",
@@ -1542,6 +1758,23 @@
   "updated": "2020-03-31",
   "why_stopped": ""
  },
+ "NCT01950312": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "gevokizumab"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "XOMA (US) LLC",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "The Effects of Gevokizumab in Corticosteroid-resistant Subjects With Autoimmune Inner Ear Disease",
+  "type": "INTERVENTIONAL",
+  "updated": "2016-02-03",
+  "why_stopped": ""
+ },
  "NCT01954953": {
   "has_results": false,
   "in_results": true,
@@ -1670,7 +1903,8 @@
   ],
   "queries": [
    "ct-cmv",
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Dr. Ann C.T.M. Vossen",
   "stage": "phase 3",
@@ -1719,7 +1953,8 @@
    "Autologous Stem Cells"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "James Baumgartner, MD",
   "stage": "phase 1",
@@ -1754,7 +1989,8 @@
    "Zonisamide"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Washington University School of Medicine",
   "stage": "phase 1/2",
@@ -1771,7 +2007,8 @@
    "Blood draw for the laboratory assessment"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Sanofi",
   "stage": "phase 2",
@@ -2092,6 +2329,24 @@
   "updated": "2016-04-12",
   "why_stopped": ""
  },
+ "NCT02257983": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "EPI-743",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Edison Pharmaceuticals Inc",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "Protective Effects of EPI-743 on Noise-Induced Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2020-11-18",
+  "why_stopped": ""
+ },
  "NCT02259192": {
   "has_results": false,
   "in_results": true,
@@ -2107,6 +2362,25 @@
   "title": "Cochlear Implants for Adults With Single-sided Deafness",
   "type": "INTERVENTIONAL",
   "updated": "2017-04-20",
+  "why_stopped": ""
+ },
+ "NCT02259595": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "HPN-07",
+   "NAC",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Otologic Pharmaceutics, Inc.",
+  "stage": "phase 1",
+  "status": "COMPLETED",
+  "title": "Study to Determine the Safety, Tolerability, and Pharmacokinetic Profile of HPN-07 and HPN-07 Plus NAC",
+  "type": "INTERVENTIONAL",
+  "updated": "2015-05-01",
   "why_stopped": ""
  },
  "NCT02267265": {
@@ -2179,6 +2453,24 @@
   "title": "Assessment of Bimodal Contribution in Adult Cochlear Implant Users",
   "type": "INTERVENTIONAL",
   "updated": "2015-01-05",
+  "why_stopped": ""
+ },
+ "NCT02345031": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "AUT00063",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Autifony Therapeutics Limited",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "Efficacy and Safety of AUT00063 Versus Placebo in Age-Related Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2018-08-09",
   "why_stopped": ""
  },
  "NCT02369718": {
@@ -2268,6 +2560,23 @@
   "type": "INTERVENTIONAL",
   "updated": "2019-01-18",
   "why_stopped": "unresolved issues with a collaborator."
+ },
+ "NCT02414152": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "anakinra"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Andrea Vambutas",
+  "stage": "phase 1/2",
+  "status": "TERMINATED",
+  "title": "Study of the Effects of Anakinra in Corticosteroid-resistant Subjects With Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2017-03-13",
+  "why_stopped": "Early study termination occurred due to inability to secure funding"
  },
  "NCT02418936": {
   "has_results": false,
@@ -2428,6 +2737,25 @@
   "updated": "2015-09-03",
   "why_stopped": ""
  },
+ "NCT02561091": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "AM-111 0.4 mg/ml",
+   "AM-111 0.8 mg/ml",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Auris Medical AG",
+  "stage": "phase 3",
+  "status": "COMPLETED",
+  "title": "AM-111 in the Treatment of Acute Inner Ear Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-09-14",
+  "why_stopped": ""
+ },
  "NCT02574299": {
   "has_results": false,
   "in_results": true,
@@ -2507,7 +2835,8 @@
    "Autologous Bone Marrow Infusion"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "James Baumgartner, MD",
   "stage": "phase 1/2",
@@ -2840,6 +3169,25 @@
   "updated": "2023-02-13",
   "why_stopped": "Transition into BioMetabol"
  },
+ "NCT02779192": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Placebo",
+   "SPI-1005 200mg",
+   "SPI-1005 400mg"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sound Pharmaceuticals, Incorporated",
+  "stage": "phase 2",
+  "status": "WITHDRAWN",
+  "title": "A Phase 2b Study of SPI-1005 to Prevent Acute Noise Induced Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-06-03",
+  "why_stopped": "Study did not start"
+ },
  "NCT02782988": {
   "has_results": false,
   "in_results": true,
@@ -2905,6 +3253,25 @@
   "type": "OBSERVATIONAL",
   "updated": "2023-12-06",
   "why_stopped": ""
+ },
+ "NCT02809118": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "AM-111 0.4 mg/ml",
+   "AM-111 0.8 mg/ml",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Auris Medical, Inc.",
+  "stage": "phase 3",
+  "status": "TERMINATED",
+  "title": "Efficacy and Safety of AM-111 as Acute Sudden Sensorineural Hearing Loss Treatment",
+  "type": "INTERVENTIONAL",
+  "updated": "2020-08-07",
+  "why_stopped": "Availability of relevant new efficacy data from another study"
  },
  "NCT02811549": {
   "has_results": true,
@@ -3049,6 +3416,25 @@
   "updated": "2021-07-06",
   "why_stopped": ""
  },
+ "NCT02882477": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Acetylcysteine",
+   "Deferiprone",
+   "Sitagliptin and Metformin"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Hadassah Medical Organization",
+  "stage": "phase 2/3",
+  "status": "UNKNOWN",
+  "title": "Treatment of Wolfram Syndrome Type 2 With the Chelator Deferiprone and Incretin Based Therapy",
+  "type": "INTERVENTIONAL",
+  "updated": "2016-08-29",
+  "why_stopped": ""
+ },
  "NCT02890576": {
   "has_results": false,
   "in_results": true,
@@ -3065,6 +3451,24 @@
   "type": "OBSERVATIONAL",
   "updated": "2019-07-17",
   "why_stopped": "study was stopped du to of patient lack"
+ },
+ "NCT02903355": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "D-methionine",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Southern Illinois University",
+  "stage": "phase 3",
+  "status": "TERMINATED",
+  "title": "Phase 3 Clinical Trial: D-methionine to Reduce Noise-Induced Hearing Loss (NIHL)",
+  "type": "INTERVENTIONAL",
+  "updated": "2022-06-28",
+  "why_stopped": ""
  },
  "NCT02904187": {
   "has_results": false,
@@ -3162,7 +3566,8 @@
    "zinc gluconate"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Chang Gung Memorial Hospital",
   "stage": "no phase",
@@ -3456,6 +3861,24 @@
   "updated": "2025-09-10",
   "why_stopped": ""
  },
+ "NCT03101722": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "BETH",
+   "BTHE and Huperzine A"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Zhijun Bao",
+  "stage": "no phase",
+  "status": "ENROLLING_BY_INVITATION",
+  "title": "Effects of Huperzine a on Presbycusis(Δ,kHz, DB,MMSE, AD)",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-10-01",
+  "why_stopped": ""
+ },
  "NCT03101917": {
   "has_results": false,
   "in_results": true,
@@ -3482,7 +3905,8 @@
   ],
   "queries": [
    "ct-cmv",
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Albert Park",
   "stage": "phase 2",
@@ -3704,6 +4128,23 @@
   "updated": "2023-04-27",
   "why_stopped": ""
  },
+ "NCT03248856": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Triamcinolone Acetonide"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Christoph Arnoldner",
+  "stage": "phase 1",
+  "status": "COMPLETED",
+  "title": "Triamcinolone Levels in Cochlear Perilymph",
+  "type": "INTERVENTIONAL",
+  "updated": "2021-09-28",
+  "why_stopped": ""
+ },
  "NCT03251638": {
   "has_results": false,
   "in_results": true,
@@ -3718,6 +4159,24 @@
   "type": "OBSERVATIONAL",
   "updated": "2017-08-22",
   "why_stopped": ""
+ },
+ "NCT03255473": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone",
+   "Prednisone"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "University of Colorado, Denver",
+  "stage": "phase 2",
+  "status": "WITHDRAWN",
+  "title": "High Dose Oral Steroids in Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-10-15",
+  "why_stopped": "On hold due to COVID-19 outbreak"
  },
  "NCT03260062": {
   "has_results": false,
@@ -3930,6 +4389,23 @@
   "updated": "2019-04-03",
   "why_stopped": ""
  },
+ "NCT03331627": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "STR001-IT and STR001-ER"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Strekin AG",
+  "stage": "phase 3",
+  "status": "COMPLETED",
+  "title": "Safety and Efficacy of STR001-IT and STR001-ER in Patients With SSHL",
+  "type": "INTERVENTIONAL",
+  "updated": "2020-03-25",
+  "why_stopped": ""
+ },
  "NCT03345654": {
   "has_results": false,
   "in_results": true,
@@ -3972,7 +4448,8 @@
    "Sterile isotonic saline solution"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Hospital Italiano de Buenos Aires",
   "stage": "phase 3",
@@ -4207,7 +4684,8 @@
    "Sevoflurane"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University",
   "stage": "no phase",
@@ -4230,6 +4708,24 @@
   "title": "Vestibular Cochlear Implant Hearing Impaired Child",
   "type": "OBSERVATIONAL",
   "updated": "2018-07-26",
+  "why_stopped": ""
+ },
+ "NCT03603314": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "Placebo Oral Tablet",
+   "SENS-401"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sensorion",
+  "stage": "phase 2/3",
+  "status": "COMPLETED",
+  "title": "Efficacy of SENS 401 in Subjects With Severe or Profound Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-03-01",
   "why_stopped": ""
  },
  "NCT03604185": {
@@ -4265,6 +4761,24 @@
   "title": "Acceptance of the CP950 Sound Processor",
   "type": "INTERVENTIONAL",
   "updated": "2023-09-28",
+  "why_stopped": ""
+ },
+ "NCT03616223": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "FX-322",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "FX-322 in Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2022-11-14",
   "why_stopped": ""
  },
  "NCT03620500": {
@@ -4693,6 +5207,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "ProQR Therapeutics",
@@ -5103,6 +5618,24 @@
   "updated": "2019-06-04",
   "why_stopped": ""
  },
+ "NCT03974867": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Methylprednisolone 40 mg",
+   "Prednisone 5Mg Tab"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Eye & ENT Hospital of Fudan University",
+  "stage": "no phase",
+  "status": "UNKNOWN",
+  "title": "Vestibular Prognosis Assessment of ISSNHL With Vestibular Dysfunction Treated With Oral or Intratympanic Glucocorticoids",
+  "type": "INTERVENTIONAL",
+  "updated": "2019-07-24",
+  "why_stopped": ""
+ },
  "NCT03988764": {
   "has_results": false,
   "in_results": true,
@@ -5347,7 +5880,8 @@
    "vestibular test 2"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Jessa Hospital",
   "stage": "no phase",
@@ -5441,6 +5975,26 @@
   "updated": "2022-04-22",
   "why_stopped": ""
  },
+ "NCT04120116": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "FX-322 (Four Doses)",
+   "FX-322 (One Dose)",
+   "FX-322 (Two Doses)",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "FX-322 in Adults With Stable Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-04-27",
+  "why_stopped": ""
+ },
  "NCT04120181": {
   "has_results": false,
   "in_results": true,
@@ -5466,7 +6020,8 @@
    "Placebo"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Otonomy, Inc.",
   "stage": "phase 1/2",
@@ -5613,6 +6168,25 @@
   "updated": "2019-12-05",
   "why_stopped": ""
  },
+ "NCT04192656": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Ginaton",
+   "Methylprednisolone Hemisuccinate",
+   "non-invasive positive airway pressure"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Beijing Tsinghua Chang Gung Hospital",
+  "stage": "phase 4",
+  "status": "RECRUITING",
+  "title": "The Effect of PAP on ISSHL Comorbided With OSA",
+  "type": "INTERVENTIONAL",
+  "updated": "2019-12-10",
+  "why_stopped": ""
+ },
  "NCT04198909": {
   "has_results": false,
   "in_results": true,
@@ -5641,7 +6215,8 @@
    "Vestibular/balance assessment"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "University College, London",
   "stage": "no phase",
@@ -5799,7 +6374,8 @@
    "N-Acetyl Cysteine"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Sunnybrook Health Sciences Centre",
   "stage": "phase 1/2",
@@ -5902,7 +6478,8 @@
    "Placebo"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Nacuity Pharmaceuticals, Inc.",
   "stage": "phase 1/2",
@@ -5960,7 +6537,8 @@
    "No additional drugs(control Group)"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Pamukkale University",
   "stage": "no phase",
@@ -6038,6 +6616,24 @@
   "title": "Benefits of Tablet-based Serious Games to Promote Speech Production in Young Children With Hearing Disabilities",
   "type": "INTERVENTIONAL",
   "updated": "2023-06-22",
+  "why_stopped": ""
+ },
+ "NCT04462198": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "PIPE-505",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Contineum Therapeutics",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "Phase I/IIa Study Evaluating Safety and Efficacy of an Intratympanic Dose of PIPE-505 in Subjects With Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-04-01",
   "why_stopped": ""
  },
  "NCT04463316": {
@@ -6235,6 +6831,24 @@
   "updated": "2025-11-19",
   "why_stopped": ""
  },
+ "NCT04601909": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "FX-322",
+   "placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 1",
+  "status": "COMPLETED",
+  "title": "FX-322 in Adults With Age-Related Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2022-05-25",
+  "why_stopped": ""
+ },
  "NCT04602780": {
   "has_results": false,
   "in_results": true,
@@ -6350,6 +6964,24 @@
   "title": "AUditive Direct In-utero Observation (AUDIO): Prenatal Testing of Congenital Hypoacusis",
   "type": "INTERVENTIONAL",
   "updated": "2021-03-18",
+  "why_stopped": ""
+ },
+ "NCT04629664": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "FX-322",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 1",
+  "status": "COMPLETED",
+  "title": "FX-322 in Adults With Severe Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2022-02-01",
   "why_stopped": ""
  },
  "NCT04651660": {
@@ -6533,7 +7165,8 @@
   "queries": [
    "ct-cmv",
    "ct-cochlear-implant",
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "Assistance Publique - Hôpitaux de Paris",
   "stage": "no phase",
@@ -6680,6 +7313,24 @@
   "updated": "2026-02-04",
   "why_stopped": ""
  },
+ "NCT04766853": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone",
+   "Hyaluronic acid"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Seoul National University Hospital",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "Verification of the Efficacy/safety of the Intratympanic Drug Delivery for Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-10-24",
+  "why_stopped": ""
+ },
  "NCT04768569": {
   "has_results": true,
   "in_results": true,
@@ -6688,7 +7339,8 @@
    "Zonisamide 100Mg Cap"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Washington University School of Medicine",
   "stage": "phase 2",
@@ -6706,7 +7358,8 @@
    "Zonisamide 100Mg Cap"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Washington University School of Medicine",
   "stage": "phase 2",
@@ -6802,6 +7455,24 @@
   "updated": "2026-04-17",
   "why_stopped": ""
  },
+ "NCT04794842": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Phenol 90% concentration",
+   "Tetracaine 5% drops"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Our Lady of the Lake Hospital",
+  "stage": "early phase 1",
+  "status": "UNKNOWN",
+  "title": "Comparing Topical Tetracaine Drops to Topical Focal Phenol for Local Anesthesia During Intratympanic Steroid Injection",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-10-31",
+  "why_stopped": ""
+ },
  "NCT04795986": {
   "has_results": false,
   "in_results": true,
@@ -6851,6 +7522,26 @@
   "updated": "2024-03-01",
   "why_stopped": ""
  },
+ "NCT04826237": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "Placebo",
+   "Statin",
+   "dexamethasone",
+   "methylprednisolone"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Northwestern University",
+  "stage": "phase 4",
+  "status": "TERMINATED",
+  "title": "Oral Statins and Protection From Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-10-29",
+  "why_stopped": "Insufficient funding"
+ },
  "NCT04832230": {
   "has_results": false,
   "in_results": true,
@@ -6865,7 +7556,8 @@
    "Speech audiometry in noise"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Direction Centrale du Service de Santé des Armées",
   "stage": "no phase",
@@ -7085,6 +7777,23 @@
   "updated": "2023-11-28",
   "why_stopped": ""
  },
+ "NCT04961099": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "HY01"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Heyu (Suzhou) Pharmaceutical Technology Co., Ltd",
+  "stage": "phase 1",
+  "status": "UNKNOWN",
+  "title": "Phase I Clinical Study of HY01 in Patients",
+  "type": "INTERVENTIONAL",
+  "updated": "2021-07-14",
+  "why_stopped": ""
+ },
  "NCT04987021": {
   "has_results": true,
   "in_results": true,
@@ -7224,6 +7933,23 @@
   "updated": "2025-11-18",
   "why_stopped": ""
  },
+ "NCT05061758": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "LY3056480"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Audion Therapeutics BV",
+  "stage": "phase 2",
+  "status": "WITHDRAWN",
+  "title": "A Trial of LY3056480 in Patients With SNLH",
+  "type": "INTERVENTIONAL",
+  "updated": "2022-08-25",
+  "why_stopped": "Study put on hold"
+ },
  "NCT05067751": {
   "has_results": false,
   "in_results": true,
@@ -7284,6 +8010,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Laboratoires Thea",
@@ -7293,6 +8020,24 @@
   "type": "INTERVENTIONAL",
   "updated": "2024-08-07",
   "why_stopped": "The sponsor decided to terminate the study early"
+ },
+ "NCT05086276": {
+  "has_results": true,
+  "in_results": true,
+  "interventions": [
+   "FX-322",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "FX-322 in Adults With Acquired Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-04-21",
+  "why_stopped": ""
  },
  "NCT05107466": {
   "has_results": false,
@@ -7330,6 +8075,23 @@
   "updated": "2026-05-06",
   "why_stopped": ""
  },
+ "NCT05112354": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "systemic and intratympanic injection of steoid"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Assiut University",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "Predictive Factors for Recovery in Idiopathic Sensory Neural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2021-11-08",
+  "why_stopped": ""
+ },
  "NCT05122364": {
   "has_results": false,
   "in_results": true,
@@ -7356,7 +8118,8 @@
    "Liuwei Dihuang Pill（placebo ）"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Shanghai Jiao Tong University School of Medicine",
   "stage": "phase 2",
@@ -7381,6 +8144,23 @@
   "title": "PEACH Questionnaire Study",
   "type": "OBSERVATIONAL",
   "updated": "2025-09-12",
+  "why_stopped": ""
+ },
+ "NCT05129748": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Sodium Thiosulfate + Mannitol"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sunnybrook Health Sciences Centre",
+  "stage": "phase 2",
+  "status": "RECRUITING",
+  "title": "Efficacy of Sodium Thiosulfate and Mannitol in Reducing Ototoxicity in Adult Patients Receiving Cisplatin Chemotherapy",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-04-14",
   "why_stopped": ""
  },
  "NCT05152589": {
@@ -7426,6 +8206,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Laboratoires Thea",
@@ -7463,6 +8244,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Laboratoires Thea",
@@ -7517,7 +8299,8 @@
    "intracochlear platelet rich fibrin administration"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Pamukkale University",
   "stage": "no phase",
@@ -8040,6 +8823,24 @@
   "updated": "2026-07-09",
   "why_stopped": ""
  },
+ "NCT05403229": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Systemic Steroids",
+   "Topiramate"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Chang Gung Memorial Hospital",
+  "stage": "phase 2",
+  "status": "UNKNOWN",
+  "title": "The Role of Migraine Prophylaxis Agent Topiramate in Treating Patients With Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-02-16",
+  "why_stopped": ""
+ },
  "NCT05419960": {
   "has_results": false,
   "in_results": true,
@@ -8101,7 +8902,8 @@
    "Placebo"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Vanderbilt University Medical Center",
   "stage": "early phase 1",
@@ -8208,7 +9010,8 @@
   ],
   "queries": [
    "ct-congenital",
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Johns Hopkins University",
   "stage": "phase 3",
@@ -8467,6 +9270,24 @@
   "updated": "2024-02-22",
   "why_stopped": ""
  },
+ "NCT05664100": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "FX-345",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Frequency Therapeutics",
+  "stage": "phase 1",
+  "status": "TERMINATED",
+  "title": "First in Human Safety Study of FX-345 in Adults With Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-04-27",
+  "why_stopped": "Business reasons"
+ },
  "NCT05670158": {
   "has_results": false,
   "in_results": true,
@@ -8475,7 +9296,8 @@
    "Perilymph sampling"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "University Hospital, Montpellier",
   "stage": "no phase",
@@ -8677,6 +9499,45 @@
   "updated": "2026-06-26",
   "why_stopped": ""
  },
+ "NCT05776459": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "AC102 gel",
+   "Placebo Tablets",
+   "Placebo gel",
+   "Prednisolone"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "AudioCure Pharma GmbH",
+  "stage": "phase 2",
+  "status": "COMPLETED",
+  "title": "Efficacy and Safety of AC102 Compared to Steroids in Adults With Idiopathic Sudden Sensorineural Hearing Loss (ISSNHL)",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-11-04",
+  "why_stopped": ""
+ },
+ "NCT05786378": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Intratympanic Injection",
+   "Platelet Rich Plasma",
+   "local anesthesia in external auditory canal"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Assiut University",
+  "stage": "phase 2/3",
+  "status": "UNKNOWN",
+  "title": "Assessment of The Efficacy of Intratympanic Platelet Rich Plasma for Treatment of Sensorineural Hearing Loss.",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-04-19",
+  "why_stopped": ""
+ },
  "NCT05788536": {
   "has_results": false,
   "in_results": true,
@@ -8687,6 +9548,7 @@
    "ct-cochlear-implant",
    "ct-congenital",
    "ct-diagnostics",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Regeneron Pharmaceuticals",
@@ -8824,6 +9686,24 @@
   "title": "Improving Early Intervention in Hearing Impaired Children Using Functional Near-Infrared Spectroscopy (fNIRS)",
   "type": "INTERVENTIONAL",
   "updated": "2025-08-19",
+  "why_stopped": ""
+ },
+ "NCT05849519": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Coenzyme I for Injection + conventional treatment",
+   "Conventional treatment"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+  "stage": "early phase 1",
+  "status": "UNKNOWN",
+  "title": "Small Sample，Unicentric，Randomized, Controlled Clinical Study of Coenzyme I for Injection in the Treatment of Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-05-09",
   "why_stopped": ""
  },
  "NCT05855889": {
@@ -9261,6 +10141,23 @@
   "updated": "2025-04-10",
   "why_stopped": "Huidagene stopped this program as lack of patients in China"
  },
+ "NCT06025097": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Combination Solution"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Combined Military Hospital Rawalpindi",
+  "stage": "early phase 1",
+  "status": "COMPLETED",
+  "title": "Intra-Tympanic Steroid With PRP Combination in Sensorineural Hearing Loss and Tinnitus.",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-02-22",
+  "why_stopped": ""
+ },
  "NCT06040892": {
   "has_results": false,
   "in_results": true,
@@ -9463,6 +10360,24 @@
   "title": "A Safety Assessment of Oral Letermovir in Infants With Symptomatic Congenital Cytomegalovirus",
   "type": "INTERVENTIONAL",
   "updated": "2026-08-03",
+  "why_stopped": ""
+ },
+ "NCT06124703": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Ginkgo Biloba Extract",
+   "Prednisone tablet"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Eye & ENT Hospital of Fudan University",
+  "stage": "no phase",
+  "status": "UNKNOWN",
+  "title": "Different Dosing Regimens of STOP-AST",
+  "type": "INTERVENTIONAL",
+  "updated": "2023-11-13",
   "why_stopped": ""
  },
  "NCT06128161": {
@@ -9672,6 +10587,24 @@
   "title": "Impact of Robotic Cochlear Implantation on Hearing Performance in Noise",
   "type": "INTERVENTIONAL",
   "updated": "2025-02-17",
+  "why_stopped": ""
+ },
+ "NCT06249919": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "NS101",
+   "Placebo"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Neuracle Science Co., LTD.",
+  "stage": "phase 1/2",
+  "status": "COMPLETED",
+  "title": "A Phase 1b/2a, Study Evaluating the Safety, PK/PD and Efficacy of NS101 in Healthy Volunteers and SSNHL Patients",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-11-02",
   "why_stopped": ""
  },
  "NCT06268340": {
@@ -9887,6 +10820,7 @@
    "Genotyping"
   ],
   "queries": [
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Sensorion",
@@ -10066,6 +11000,25 @@
   "updated": "2026-10-08",
   "why_stopped": ""
  },
+ "NCT06437054": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone",
+   "Hyaluronic acid",
+   "Indocyanine green(ICG)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Seoul National University Hospital",
+  "stage": "phase 1/2",
+  "status": "WITHDRAWN",
+  "title": "Verification of the Efficacy/Safety of the Mixed Drug Injectable Delivery Vehicle for Treating Intractable Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-05-22",
+  "why_stopped": "This study was withdrawn before enrollment due to challenges in participant recruitment. A revised study protocol will be initiated under a new research project."
+ },
  "NCT06451757": {
   "has_results": false,
   "in_results": true,
@@ -10134,6 +11087,24 @@
   "title": "Perception of Speech in Context by Listeners With Healthy and Impaired Hearing",
   "type": "INTERVENTIONAL",
   "updated": "2026-06-03",
+  "why_stopped": ""
+ },
+ "NCT06467526": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Hydroxychloroquine",
+   "Steroid"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Chang Gung Memorial Hospital",
+  "stage": "phase 2",
+  "status": "RECRUITING",
+  "title": "Efficacy and Safety of Hydroxychloroquine in the Treatment of Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-10-22",
   "why_stopped": ""
  },
  "NCT06475651": {
@@ -10332,7 +11303,8 @@
    "AAVB-081"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "AAVantgarde Bio Srl",
   "stage": "phase 1/2",
@@ -10350,7 +11322,8 @@
   ],
   "queries": [
    "ct-congenital",
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "EyeXCel Pty. Ltd.",
   "stage": "phase 1",
@@ -10422,6 +11395,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Laboratoires Thea",
@@ -10623,6 +11597,25 @@
   "updated": "2026-03-16",
   "why_stopped": ""
  },
+ "NCT06707389": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Methylprednisolone",
+   "autologous blood monocyte vesicles (higher dose)",
+   "autologous blood monocyte vesicles (lower dose)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+  "stage": "early phase 1",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Autologous Blood Monocyte Vesicles for the Treatment of Sudden Deafness",
+  "type": "INTERVENTIONAL",
+  "updated": "2024-12-27",
+  "why_stopped": ""
+ },
  "NCT06722170": {
   "has_results": false,
   "in_results": true,
@@ -10631,6 +11624,7 @@
   ],
   "queries": [
    "ct-congenital",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Yilai Shu",
@@ -10734,7 +11728,8 @@
    "OpCT-001"
   ],
   "queries": [
-   "ct-congenital"
+   "ct-congenital",
+   "ct-drugs"
   ],
   "sponsor": "BlueRock Therapeutics",
   "stage": "phase 1/2",
@@ -10832,6 +11827,44 @@
   "title": "An Investigation to Evaluate Sound Coding Enhancements in Adult Cochlear Implant Recipients",
   "type": "INTERVENTIONAL",
   "updated": "2026-10-23",
+  "why_stopped": ""
+ },
+ "NCT06878599": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone",
+   "Hyaluronic Acid (HA)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Assiut University",
+  "stage": "phase 4",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Intratympanic Injection of Dexamethasone With Hyaluronic Acid in Treatment of Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-03-17",
+  "why_stopped": ""
+ },
+ "NCT06885723": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Vibration Anesthesia Device (VAD)",
+   "lidocaine spray",
+   "local anesthetic cream",
+   "saline drops"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Yuzuncu Yil University",
+  "stage": "no phase",
+  "status": "COMPLETED",
+  "title": "Use of Vibration Anesthesia Device in Intratympanic Injections",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-03-20",
   "why_stopped": ""
  },
  "NCT06894303": {
@@ -10979,6 +12012,24 @@
   "updated": "2026-12-14",
   "why_stopped": ""
  },
+ "NCT06968507": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Dexamethasone",
+   "Methylprednisolone (drug)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Dr. Lutfi Kirdar Kartal Training and Research Hospital",
+  "stage": "phase 4",
+  "status": "RECRUITING",
+  "title": "Comparison of the Effectiveness of Oral and Intratympanic Corticosteroid Treatments in Patients Diagnosed With Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-09-01",
+  "why_stopped": ""
+ },
  "NCT06982716": {
   "has_results": false,
   "in_results": true,
@@ -11042,7 +12093,8 @@
    "TJ0113 capsules"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Yilai Shu",
   "stage": "no phase",
@@ -11113,7 +12165,8 @@
    "cochlear implantation"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Rinri Therapeutics",
   "stage": "phase 1/2",
@@ -11157,6 +12210,42 @@
   "title": "Perceptual Adaptation Following Cochlear Implantation (Aim 3a)",
   "type": "INTERVENTIONAL",
   "updated": "2026-07-07",
+  "why_stopped": ""
+ },
+ "NCT07045883": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Vitamin D Supplementation+ standard treatment",
+   "standard treatment"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Zhongshan Hospital Xiamen University",
+  "stage": "no phase",
+  "status": "ACTIVE_NOT_RECRUITING",
+  "title": "Mechanism and Application of Vitamin D in Idiopathic Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-07-04",
+  "why_stopped": ""
+ },
+ "NCT07067801": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Placebo",
+   "prednisone - oral corticosteroid 1mg/kg/D for 1 week"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Centre Hospitalier Universitaire de Besancon",
+  "stage": "phase 3",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Evaluation of Oral Corticosteroid Therapy in Idiopathic Sudden Unilateral Hearing Loss.",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-07-24",
   "why_stopped": ""
  },
  "NCT07068373": {
@@ -11229,6 +12318,24 @@
   "updated": "2026-02-10",
   "why_stopped": ""
  },
+ "NCT07113158": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Aspirin + Acid folic",
+   "Placebo Aspirin + Placebo Acid folic"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Assistance Publique - Hôpitaux de Paris",
+  "stage": "phase 3",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Effect of Aspirin and Folic Acid for Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-01-14",
+  "why_stopped": ""
+ },
  "NCT07117968": {
   "has_results": false,
   "in_results": true,
@@ -11275,7 +12382,8 @@
    "intratympanic dexamethasone injection"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Eye & ENT Hospital of Fudan University",
   "stage": "phase 2",
@@ -11428,6 +12536,24 @@
   "updated": "2026-03-17",
   "why_stopped": ""
  },
+ "NCT07283562": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Conventional Therapy",
+   "Gastrodin Injection"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "The First Hospital of Hebei Medical University",
+  "stage": "no phase",
+  "status": "COMPLETED",
+  "title": "Gastrodin Acupoint Injection for Sensorineural Hearing Loss With Vertigo",
+  "type": "INTERVENTIONAL",
+  "updated": "2025-12-16",
+  "why_stopped": ""
+ },
  "NCT07287124": {
   "has_results": false,
   "in_results": true,
@@ -11495,7 +12621,8 @@
   ],
   "queries": [
    "ct-congenital",
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Nacuity Pharmaceuticals, Inc.",
   "stage": "phase 3",
@@ -11532,7 +12659,8 @@
    "Placebo Drug With Engineered Sound"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "University of Colorado, Denver",
   "stage": "phase 1/2",
@@ -11674,7 +12802,8 @@
    "Normal Saline"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Siriraj Hospital",
   "stage": "phase 2",
@@ -11718,6 +12847,27 @@
   "title": "Cochlear Implant Recipients: Comprehensive Longitudinal Evaluation",
   "type": "OBSERVATIONAL",
   "updated": "2026-02-02",
+  "why_stopped": ""
+ },
+ "NCT07404709": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Standard treatment for sudden deafness+dexamethasone",
+   "Standard treatment for sudden deafness+hUC-MSC-sEV-003 at an appropriate dose as determined by stage I trial",
+   "Tympanic injection of hUC-MSC-sEV-003 (small extracellular vesicles) at high doses",
+   "Tympanic injection of hUC-MSC-sEV-003 (small extracellular vesicles) at low doses",
+   "Tympanic injection of hUC-MSC-sEV-003 (small extracellular vesicles) at moderate doses"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "The Affiliated Hospital of Qingdao University",
+  "stage": "phase 1/2",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Study on the Safety and Efficacy of Intratympanic Injection of Small Extracellular Vesicles Derived From Mesenchymal Stem Cells in Severe and Profound Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-03-25",
   "why_stopped": ""
  },
  "NCT07417956": {
@@ -11817,7 +12967,8 @@
    "Stem Cell Regenerative Therapy"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Truway Health, Inc.",
   "stage": "early phase 1",
@@ -11858,6 +13009,24 @@
   "title": "Long Term Follow-up Study of AAVAnc80-antiVEGF Gene Therapy",
   "type": "OBSERVATIONAL",
   "updated": "2026-11-04",
+  "why_stopped": ""
+ },
+ "NCT07505667": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Standard treatment",
+   "Standard treatment combined with Yiyuancong"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Guangdong Provincial People's Hospital",
+  "stage": "no phase",
+  "status": "RECRUITING",
+  "title": "Yiyuancong for the Treatment of Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-04-01",
   "why_stopped": ""
  },
  "NCT07509788": {
@@ -11902,7 +13071,8 @@
    "intratympanic dexamethasone injection"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Eye & ENT Hospital of Fudan University",
   "stage": "phase 2",
@@ -11954,7 +13124,8 @@
    "exosomes derived from human umbilical cord mesenchymal stem cells"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Kafrelsheikh University",
   "stage": "no phase",
@@ -12075,7 +13246,8 @@
    "Placebo"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Dendrogenix",
   "stage": "phase 2",
@@ -12098,6 +13270,26 @@
   "title": "Hidden Hearing Loss in Older Adults",
   "type": "OBSERVATIONAL",
   "updated": "2026-06-12",
+  "why_stopped": ""
+ },
+ "NCT07652528": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "CareLevo Patch-type Insulin Pump",
+   "CareSens Air Continuous Glucose Monitor",
+   "Fast-acting Insulin Aspart (Fiasp)",
+   "Insulin Glargine U-100 (Lantus)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Hallym University",
+  "stage": "no phase",
+  "status": "NOT_YET_RECRUITING",
+  "title": "CGM-guided Patch Pump vs Basal-Bolus Injection for Steroid-Induced Hyperglycemia in Sudden Sensorineural Hearing Loss: SHIP Trial",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-07-22",
   "why_stopped": ""
  },
  "NCT07681830": {
@@ -12237,7 +13429,8 @@
   ],
   "queries": [
    "ct-congenital",
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Nacuity Pharmaceuticals, Inc.",
   "stage": "phase 3",
@@ -12416,6 +13609,7 @@
   "queries": [
    "ct-congenital",
    "ct-diagnostics",
+   "ct-drugs",
    "ct-gene-therapy"
   ],
   "sponsor": "Laboratoires Thea",
@@ -12434,7 +13628,8 @@
    "intratympanic dexamethasone injection through the tympanic membrane"
   ],
   "queries": [
-   "ct-diagnostics"
+   "ct-diagnostics",
+   "ct-drugs"
   ],
   "sponsor": "Eye & ENT Hospital of Fudan University",
   "stage": "phase 2",
@@ -12530,6 +13725,41 @@
   "title": "Alpha-Tectorin, Interleukin-10 and Thiol-Disulfide Homeostasis in Children With Congenital Hearing Loss",
   "type": "OBSERVATIONAL",
   "updated": "2026-10-06",
+  "why_stopped": ""
+ },
+ "NCT07873281": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Ebselen"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sound Pharmaceuticals, Incorporated",
+  "stage": "no phase",
+  "status": "TEMPORARILY_NOT_AVAILABLE",
+  "title": "Expanded Access Protocol for SPI-1005",
+  "type": "EXPANDED_ACCESS",
+  "updated": "2026-10-14",
+  "why_stopped": ""
+ },
+ "NCT07878559": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Glucocorticoids",
+   "autologous circulating extracellular vesicles"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+  "stage": "phase 3",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Autologous Circulating Extracellular Vesicles for Total-Type Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-10-16",
   "why_stopped": ""
  },
  "NCT07879326": {
@@ -12708,6 +13938,24 @@
   "updated": "2026-11-24",
   "why_stopped": ""
  },
+ "NCT07967843": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Placebo Topical Emulsion",
+   "Topical Menthol Emulsion (8% Menthol)"
+  ],
+  "queries": [
+   "ct-drugs"
+  ],
+  "sponsor": "China Medical University Hospital",
+  "stage": "early phase 1",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Safety, Feasibility, and Preliminary Efficacy of a Topical Chinese Herbal Medicine as an Adjunctive Therapy for Sudden Sensorineural Hearing Loss",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-12-01",
+  "why_stopped": ""
+ },
  "NCT07970690": {
   "has_results": false,
   "in_results": true,
@@ -12755,7 +14003,8 @@
    "Intracochlear Triamcinolone"
   ],
   "queries": [
-   "ct-cochlear-implant"
+   "ct-cochlear-implant",
+   "ct-drugs"
   ],
   "sponsor": "Sunnybrook Health Sciences Centre",
   "stage": "phase 1",

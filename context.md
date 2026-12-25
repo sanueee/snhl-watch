@@ -7,6 +7,11 @@ Congenital sensorineural hearing loss (SNHL) at every age, from newborns to adul
 
 This repository collects information about research. It is not medical advice.
 
+## Three layers
+- `knowledge/`: what is known, in plain language. Each statement has one source and a verbatim quote in `data/claims.json`. Prefer reviews, guidelines and controlled trials; include failed trials.
+- `data/library.json`: works of all years that reviews rely on. It is an index, not a set of recommendations.
+- `digests/`: what is new this month.
+
 ## Included
 - Congenital or hereditary SNHL: therapy, genetics, screening, diagnostics, hearing aids and cochlear implants, in children and adults.
 - Hearing device studies in mixed groups, if people with congenital or prelingual loss are included or the cause is not reported.
