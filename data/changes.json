@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-28",
+  "field": "new",
+  "id": "NCT08012069",
+  "new": "RECRUITING",
+  "old": null
+ },
+ {
+  "date": "2026-12-28",
+  "field": "new",
+  "id": "NCT08010093",
+  "new": "NOT_YET_RECRUITING",
+  "old": null
+ }
+]

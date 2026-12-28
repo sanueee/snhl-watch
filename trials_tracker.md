@@ -3,16 +3,21 @@
 Source: ClinicalTrials.gov. `scripts/collect.py` generates everything between the markers; do not edit it by hand.
 
 <!-- auto:begin -->
-Updated: 2026-12-25. Studies: 798.
+Updated: 2026-12-28. Studies: 800.
 
 ### Recent changes
 
-No changes yet.
+- 2026-12-28 [NCT08010093](https://clinicaltrials.gov/study/NCT08010093): `new`: None -> NOT_YET_RECRUITING
+- 2026-12-28 [NCT08012069](https://clinicaltrials.gov/study/NCT08012069): `new`: None -> RECRUITING
 
 ### All studies
 
 | NCT | Title | Stage | Status | Sponsor | Updated |
 |---|---|---|---|---|---|
+| [NCT08012069](https://clinicaltrials.gov/study/NCT08012069) | Intratympanic vs Oral Steroid With Hyperbaric Oxygen in Sudden Hearing Loss by BERA Lesion Site | phase 4 | RECRUITING | Sultan Abdulhamid Han Training and Research Hospital, Istanbul, Turkey | 2026-12-28 |
+| [NCT08010093](https://clinicaltrials.gov/study/NCT08010093) | A Study to Evaluate a New Sound Processor and Different Fitting Approaches for Adults Using a Totally Implantable Cochlear Implant System | no phase | NOT_YET_RECRUITING | Cochlear | 2026-12-28 |
+| [NCT06696456](https://clinicaltrials.gov/study/NCT06696456) | Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-12-28 |
+| [NCT00023049](https://clinicaltrials.gov/study/NCT00023049) | Genetic Analysis of Hereditary Disorders of Hearing and Balance | no phase | COMPLETED | National Institute on Deafness and Other Communication Disorders (NIDCD) | 2026-12-28 |
 | [NCT08007948](https://clinicaltrials.gov/study/NCT08007948) | Otolin-1, Interleukin-1 Beta and Oxidative Stress Markers in Children With Congenital Hearing Loss | no phase | RECRUITING | Harran University | 2026-12-22 |
 | [NCT08005712](https://clinicaltrials.gov/study/NCT08005712) | Production of Human Inner Ear Organoids From Patient-derived Stem Cells to Accelerate Gene Therapy for Genetic Hearing Loss. | no phase | NOT_YET_RECRUITING | Institut Pasteur | 2026-12-21 |
 | [NCT07990164](https://clinicaltrials.gov/study/NCT07990164) | Early Activation in MED-EL Cochlear Implant Recipients | no phase | NOT_YET_RECRUITING | MED-EL Elektromedizinische Geräte GmbH | 2026-12-21 |
@@ -31,7 +36,6 @@ No changes yet.
 | [NCT07977957](https://clinicaltrials.gov/study/NCT07977957) | Usability of the Intracochlear Catheter INCAT | phase 1 | RECRUITING | Sunnybrook Health Sciences Centre | 2026-12-07 |
 | [NCT07130136](https://clinicaltrials.gov/study/NCT07130136) | Post-market Evaluation of the Transition From the Baha Connect System to the Osia System in Adult Bone Conduction Implant Recipients | no phase | RECRUITING | Cochlear | 2026-12-07 |
 | [NCT06545175](https://clinicaltrials.gov/study/NCT06545175) | Intracochlear Application of VSF1.01 for the Reduction of Cochlear Implant Surgery Related Trauma | phase 1/2 | TERMINATED | Hannover Medical School | 2026-12-07 |
-| [NCT00023049](https://clinicaltrials.gov/study/NCT00023049) | Genetic Analysis of Hereditary Disorders of Hearing and Balance | no phase | COMPLETED | National Institute on Deafness and Other Communication Disorders (NIDCD) | 2026-12-07 |
 | [NCT07977034](https://clinicaltrials.gov/study/NCT07977034) | Speech Understanding in Noise With a Cochlear Implant and GN ReSound Sensia Hearing Aid | no phase | NOT_YET_RECRUITING | Cochlear | 2026-12-04 |
 | [NCT06641999](https://clinicaltrials.gov/study/NCT06641999) | Evaluating How a Tinnitus Implant Affects Tinnitus Loudness in Adults With Chronic Tinnitus and Varying Levels of Hearing Loss | no phase | ACTIVE_NOT_RECRUITING | Cochlear | 2026-12-04 |
 | [NCT06475651](https://clinicaltrials.gov/study/NCT06475651) | Characterization and Contribution of Genome-wide DNA Methylation (DNA Methylation Episignatures) in Rare Diseases With Prenatal Onset | no phase | RECRUITING | Assistance Publique - Hôpitaux de Paris | 2026-12-04 |
@@ -70,7 +74,6 @@ No changes yet.
 | [NCT06301581](https://clinicaltrials.gov/study/NCT06301581) | Retrospective Analysis of Speech Performance Using the HiRes Ultra and HiRes Ultra 3D Cochlear Implant | no phase | RECRUITING | Advanced Bionics AG | 2026-11-05 |
 | [NCT05007886](https://clinicaltrials.gov/study/NCT05007886) | Remote Evaluation of the Naída CI M90 (Marvel) Sound Processor | no phase | COMPLETED | Cambridge University Hospitals NHS Foundation Trust | 2026-11-05 |
 | [NCT07503613](https://clinicaltrials.gov/study/NCT07503613) | Long Term Follow-up Study of AAVAnc80-antiVEGF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-11-04 |
-| [NCT06696456](https://clinicaltrials.gov/study/NCT06696456) | Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-11-04 |
 | [NCT06517888](https://clinicaltrials.gov/study/NCT06517888) | Anti-VEGF Gene Therapy Trial for Vestibular Schwannoma | phase 1/2 | RECRUITING | Eli Lilly and Company | 2026-11-04 |
 | [NCT05776459](https://clinicaltrials.gov/study/NCT05776459) | Efficacy and Safety of AC102 Compared to Steroids in Adults With Idiopathic Sudden Sensorineural Hearing Loss (ISSNHL) | phase 2 | COMPLETED | AudioCure Pharma GmbH | 2026-11-04 |
 | [NCT06249919](https://clinicaltrials.gov/study/NCT06249919) | A Phase 1b/2a, Study Evaluating the Safety, PK/PD and Efficacy of NS101 in Healthy Volunteers and SSNHL Patients | phase 1/2 | COMPLETED | Neuracle Science Co., LTD. | 2026-11-02 |

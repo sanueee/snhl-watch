@@ -157,7 +157,7 @@
   "status": "COMPLETED",
   "title": "Genetic Analysis of Hereditary Disorders of Hearing and Balance",
   "type": "OBSERVATIONAL",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "why_stopped": ""
  },
  "NCT00030043": {
@@ -11577,7 +11577,7 @@
   "status": "ENROLLING_BY_INVITATION",
   "title": "Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy",
   "type": "OBSERVATIONAL",
-  "updated": "2026-11-04",
+  "updated": "2026-12-28",
   "why_stopped": ""
  },
  "NCT06699797": {
@@ -14097,6 +14097,45 @@
   "title": "Otolin-1, Interleukin-1 Beta and Oxidative Stress Markers in Children With Congenital Hearing Loss",
   "type": "OBSERVATIONAL",
   "updated": "2026-12-22",
+  "why_stopped": ""
+ },
+ "NCT08010093": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "TICI G2 Clinical Investigation System Microphone Calibration Condition 1",
+   "TICI G2 Clinical Investigation System Microphone Calibration Condition 2",
+   "TICI G2 Clinical Investigation System Microphone Calibration Condition 3"
+  ],
+  "queries": [
+   "ct-cochlear-implant"
+  ],
+  "sponsor": "Cochlear",
+  "stage": "no phase",
+  "status": "NOT_YET_RECRUITING",
+  "title": "A Study to Evaluate a New Sound Processor and Different Fitting Approaches for Adults Using a Totally Implantable Cochlear Implant System",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-12-28",
+  "why_stopped": ""
+ },
+ "NCT08012069": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "Hyperbaric oxygen therapy",
+   "Intratympanic Dexamethasone",
+   "Oral Methylprednisolone Tablets"
+  ],
+  "queries": [
+   "ct-diagnostics",
+   "ct-drugs"
+  ],
+  "sponsor": "Sultan Abdulhamid Han Training and Research Hospital, Istanbul, Turkey",
+  "stage": "phase 4",
+  "status": "RECRUITING",
+  "title": "Intratympanic vs Oral Steroid With Hyperbaric Oxygen in Sudden Hearing Loss by BERA Lesion Site",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-12-28",
   "why_stopped": ""
  }
 }
