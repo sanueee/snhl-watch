@@ -305,10 +305,10 @@
  },
  {
   "page": "hearing-aids",
-  "claim": "In adults with mild to moderate loss, hearing aids improve listening and quality of life. This evidence comes from older adults (average age 69 to 83), not people deaf from birth.",
-  "source": "28944461",
-  "url": "https://doi.org/10.1002/14651858.cd012023.pub2",
-  "quote": "hearing aids are effective at improving hearing-specific health-related quality of life, general health-related quality of life and listening ability",
+  "claim": "In adults with mild to moderate loss, hearing aids probably make listening and everyday participation much easier. They were not shown to reduce loneliness or improve memory. This evidence comes from older adults (average age 58 to 83), not people deaf from birth.",
+  "source": "42644645",
+  "url": "https://doi.org/10.1002/14651858.cd012023.pub3",
+  "quote": "hearing aids likely improve hearing-specific health-related quality of life and listening ability in adults with mild to moderate hearing loss",
   "evidence": "review or guideline"
  },
  {
@@ -629,6 +629,310 @@
   "source": "28826043",
   "url": "https://doi.org/10.1016/j.heares.2017.08.002",
   "quote": "None of the 20 subjects with congenital SSD perceived tinnitus on the affected side",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Deafness from birth is not only about the ear.** Without sound, the brain develops differently, including areas that do not process sound. This may explain part of why results with cochlear implants vary so much.",
+  "source": "26976647",
+  "url": "https://doi.org/10.1016/s1474-4422(16)00034-x",
+  "quote": "auditory deprivation has widespread effects on brain development, affecting the capacity to process information beyond the auditory system",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "Brain scans of deaf people differ on average from those of hearing people, but reviews disagree on how. One found mainly less gray matter (nerve cell bodies) around the hearing areas.",
+  "source": "35418829",
+  "url": "https://doi.org/10.3389/fnins.2022.850245",
+  "quote": "The most consistent finding is a volumetric decrease in gray matter around bilateral auditory cortex",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "Another found changes mainly in white matter (the connections between areas) and only rarely in gray matter.",
+  "source": "32534128",
+  "url": "https://doi.org/10.1016/j.neuroimage.2020.117042",
+  "quote": "Only a few studies observed alterations in the auditory grey matter",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Language does not depend on sound.** The brain's core language network works in much the same way for sign and for speech.",
+  "source": "38971484",
+  "url": "https://doi.org/10.1016/j.neuroimage.2024.120720",
+  "quote": "the core language network functions in a modality-independent manner",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Vision.** Deaf people shift visual attention to new events better than hearing people. This was seen mostly in people who have signed from birth and have no cochlear implant.",
+  "source": "38800679",
+  "url": "https://doi.org/10.3389/fpsyg.2024.1369941",
+  "quote": "The function of the orienting network is found to be enhanced in deaf adults and children, primarily observed in native signers without cochlear implants",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "In cats deaf from birth, better vision came from hearing areas that had taken on visual work.",
+  "source": "20935644",
+  "url": "https://doi.org/10.1038/nn.2653",
+  "quote": "enhanced visual performance in the deaf is caused by cross-modal reorganization of deaf auditory cortex",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Does this visual takeover spoil the result of an implant?** The evidence is mixed. In 10 people deaf since before they learned to speak, a stronger visual response in one hearing-related area went with poorer understanding of speech.",
+  "source": "20829699",
+  "url": "https://doi.org/10.1097/aud.0b013e3181e8534c",
+  "quote": "speech perception scores in individuals with prelingual onset of severe to profound hearing loss decreased",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "In cats deaf from birth, the reorganized area still responded well to an implant.",
+  "source": "27277796",
+  "url": "https://doi.org/10.1523/jneurosci.0046-16.2016",
+  "quote": "the presence of cross-modal plasticity in a higher-order auditory area does not reduce auditory responsiveness of that area",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "In a small study, one visual brain response went with poorer speech understanding when measured before surgery, but with better understanding in people who already used an implant. Another response went with poorer understanding in both groups.",
+  "source": "40008325",
+  "url": "https://doi.org/10.1093/braincomms/fcaf071",
+  "quote": "positively correlated to speech outcomes in cochlear implant users tested after surgery but were negatively correlated in those tested prior to cochlear implant surgery",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Hearing with one ear.** In cats that heard with only one ear from early life, the brain came to favor that ear. The effect was weaker when one-sided hearing began later.",
+  "source": "23233722",
+  "url": "https://doi.org/10.1093/brain/aws305",
+  "quote": "A massive reorganization of aural preference in favour of the hearing ear was found",
+  "evidence": "animals or cells"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "Children deaf in one ear since before they learned to speak, who got an implant before age 2.5, understood speech in noise better than similar children without one, and matched hearing children on thinking tests. The study was small (37 children), and the summary does not mention assigning treatment by chance.",
+  "source": "41128504",
+  "url": "https://doi.org/10.1097/aud.0000000000001724",
+  "quote": "Children with SSD with a CI performed on par with the normal hearing children on the cognitive tests",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Attention and self-control** seem to depend more on early language than on hearing. This came from parents' reports; tests of the children pointed the same way but showed no clear difference.",
+  "source": "30073268",
+  "url": "https://doi.org/10.1044/2018_jslhr-l-17-0281",
+  "quote": "early access to language has a stronger impact on EF than early access to sound",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "Working memory (holding information in mind while using it) follows the same pattern. Deaf children who signed from birth did as well as hearing children on demanding tasks, and those who learned to sign later did worse. Only eight children had signed from birth.",
+  "source": "25999875",
+  "url": "https://doi.org/10.3389/fpsyg.2015.00527",
+  "quote": "the non-native signers performed less accurately than the native signer and hearing groups",
+  "evidence": "observational"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "**Balance and thinking.** The balance organs also inform the brain areas for orientation in space, and this is where the link between balance and thinking is best supported.",
+  "source": "26410672",
+  "url": "https://doi.org/10.3233/ves-150544",
+  "quote": "The strongest evidence exists in connecting vestibular function to the cognitive domain of visuospatial ability",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "hearing-and-the-brain",
+  "claim": "In children with cochlear implants, those who had also lost balance function did not score significantly lower on memory and self-control. Only 11 children had such a loss, so a difference could have been missed.",
+  "source": "35275585",
+  "url": "https://doi.org/10.3233/ves-201556",
+  "quote": "CCI with vestibular loss did not have significantly reduced working memory or executive function",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Auditory neuropathy.** The ear detects sound, but the signal reaches the brain distorted, so speech is harder to understand than a hearing test suggests. One common newborn test (otoacoustic emissions) can be normal; a test of the nerve and brainstem (ABR) is not.",
+  "source": "32290039",
+  "url": "https://doi.org/10.3390/jcm9041074",
+  "quote": "Affected individuals usually present with abnormal auditory brainstem responses (ABRs), but normal otoacoustic emissions (OAEs)",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "Children with auditory neuropathy who received cochlear implants did about as well as other children with implants.",
+  "source": "35499129",
+  "url": "https://doi.org/10.1177/00034894221092201",
+  "quote": "children with ANSD who underwent cochlear implants achieved comparable effects in auditory and speech performance",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "That conclusion is less certain than it sounds: an overview of eight such reviews rated all but one as very low in quality.",
+  "source": "37647160",
+  "url": "https://doi.org/10.1044/2023_jslhr-23-00128",
+  "quote": "the overall quality of the included SRs was critically low",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Missing or thin hearing nerve.** Cochlear implants can still help, but results vary when the nerve is very thin or absent.",
+  "source": "40580763",
+  "url": "https://doi.org/10.1016/j.amjoto.2025.104694",
+  "quote": "outcomes are variable in those with more profound nerve hypoplasia or aplasia",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "An implant placed on the brainstem is an alternative. Children with one detected sounds and recognized some common words; language grew in most, but not in all.",
+  "source": "36088255",
+  "url": "https://doi.org/10.1016/j.bjorl.2022.07.004",
+  "quote": "in some of the children, such skills remained stable",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Severe newborn jaundice.** The hearing pathway is the part of the nervous system most sensitive to bilirubin, the substance that causes jaundice. The damage shows up as auditory neuropathy. Most jaundice is mild and leaves no trace.",
+  "source": "25575899",
+  "url": "https://doi.org/10.1016/j.siny.2014.12.006",
+  "quote": "The auditory pathway is the most sensitive part of the central nervous system to bilirubin-induced toxicity",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Lack of oxygen at birth.** Among babies whose brain was affected and who were treated with cooling, about 5% had hearing loss.",
+  "source": "38769399",
+  "url": "https://doi.org/10.1038/s41390-024-03261-w",
+  "quote": "Overall prevalence rate of hearing impairment in cooled infants was 5%",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Cerebral palsy.** In an Australian register, 7% of children with cerebral palsy had moderate to profound hearing loss in both ears.",
+  "source": "21895642",
+  "url": "https://doi.org/10.1111/j.1469-8749.2011.04069.x",
+  "quote": "7% of individuals with CP had bilateral hearing loss of a moderate to profound degree",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Congenital CMV** can affect the brain as well as hearing. Lasting problems of any kind, hearing loss included, were estimated in 40-58% of children with symptoms at birth and 13.5% of those without.",
+  "source": "17542052",
+  "url": "https://doi.org/10.1002/rmv.544",
+  "quote": "The percentage of symptomatic children with permanent sequelae was 40-58%",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "Children without symptoms at birth did as well as other children on tests of development, although their risk of hearing loss was higher.",
+  "source": "28876493",
+  "url": "https://doi.org/10.1002/rmv.1938",
+  "quote": "children with asymptomatic congenital CMV did not perform worse than controls in neurodevelopmental assessments",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "Autism was diagnosed about 2.5 times as often in children with a CMV diagnosis. Most of them probably had symptoms at birth, so this may not hold for milder infections.",
+  "source": "38808409",
+  "url": "https://doi.org/10.1542/peds.2023-064081",
+  "quote": "Children with cCMV were more likely to have ASD diagnoses (hazard ratio: 2.5",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Autism and hearing loss** can hide each other: having one often delays the diagnosis of the other. A hearing test is recommended whenever autism is suspected.",
+  "source": "24300947",
+  "url": "https://doi.org/10.1016/j.ijporl.2013.10.063",
+  "quote": "diagnosis of one condition often leads to a delay in diagnosing the other",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**ADHD** was diagnosed more often in children with hearing loss (12.1% against 3.6%). The difference disappeared once other conditions were taken into account. All the children had had ear tubes, and most losses were mild.",
+  "source": "37329702",
+  "url": "https://doi.org/10.1016/j.ijporl.2023.111612",
+  "quote": "After excluding patients with comorbidities and adjusting for covariates, there are similar rates of AD/HD between HL and NH patients",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Rare genetic conditions** can join deafness and epilepsy. In EAST syndrome (gene KCNJ10) they come with poor coordination and loss of salts through the kidneys.",
+  "source": "35370765",
+  "url": "https://doi.org/10.3389/fphys.2022.852674",
+  "quote": "EAST (epilepsy, ataxia, sensorineural deafness, and renal tubulopathy)",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "In DOORS syndrome, deafness and seizures come with changes in the nails and bones and intellectual disability. TBC1D24 is an important gene here.",
+  "source": "24291220",
+  "url": "https://doi.org/10.1016/s1474-4422(13)70265-5",
+  "quote": "mutations in TBC1D24 seem to be an important cause of DOORS syndrome",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "OPA1 variants mainly damage the optic nerve. Up to 20% of carriers also have other neurological problems, often hearing loss that starts in late childhood or early adulthood.",
+  "source": "20157015",
+  "url": "https://doi.org/10.1093/brain/awq007",
+  "quote": "Bilateral sensorineural deafness beginning in late childhood and early adulthood was a prominent manifestation",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "In mitochondrial disease (faulty energy supply in cells), childhood hearing loss tends to get worse and can start in the nerve or brain, not only in the ear.",
+  "source": "35188226",
+  "url": "https://doi.org/10.1002/lary.30067",
+  "quote": "Retro-cochlear hearing loss seems to be found more often than expected",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Charcot-Marie-Tooth disease** damages the nerves of the arms and legs and can slow the hearing nerve too. Most types leave the hearing test normal; type 4C brings mild loss on average.",
+  "source": "38956759",
+  "url": "https://doi.org/10.1097/mao.0000000000004243",
+  "quote": "Most subtypes have normal hearing thresholds, apart from CMT4C, which presents with mild hearing loss on average",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "A normal hearing test does not mean normal hearing: people with type 1A understood speech in noise worse than healthy people with similar test results.",
+  "source": "29985472",
+  "url": "https://doi.org/10.1038/s41598-018-28501-y",
+  "quote": "CMT1A patients had significantly (p < 0.05) decreased speech perception ability in a noisy background compared to controls",
+  "evidence": "observational"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "**Dementia.** Hearing loss that comes with age is linked to a higher risk of dementia. A link does not prove that one causes the other.",
+  "source": "29222544",
+  "url": "https://doi.org/10.1001/jamaoto.2017.2513",
+  "quote": "Age-related hearing loss is a possible biomarker and modifiable risk factor for cognitive decline, cognitive impairment, and dementia",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "In a trial of 977 people aged 70-84, hearing aids with counseling did not slow the decline of memory and thinking over three years, compared with general health education. They may help people who are already at higher risk.",
+  "source": "37478886",
+  "url": "https://doi.org/10.1016/s0140-6736(23)01406-x",
+  "quote": "The hearing intervention did not reduce 3-year cognitive decline in the primary analysis of the total cohort",
+  "evidence": "randomized trial"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "These findings cannot simply be applied to people deaf since childhood: there is very little research on dementia among them. It is also diagnosed less often than it should be, probably because of language barriers.",
+  "source": "39578948",
+  "url": "https://doi.org/10.1080/13607863.2024.2430533",
+  "quote": "Research on the relationship between profound hearing loss and dementia, and the prevalence of dementia among Deaf people, is scarce",
+  "evidence": "review or guideline"
+ },
+ {
+  "page": "related-neurology",
+  "claim": "Memory tests made for hearing people do not suit everyone. A screening test in British Sign Language was developed with 226 older deaf people.",
+  "source": "26245349",
+  "url": "https://doi.org/10.1093/arclin/acv042",
+  "quote": "a large norm-referenced sample of 226 deaf older people",
   "evidence": "observational"
  }
 ]

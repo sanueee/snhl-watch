@@ -91,7 +91,7 @@ def main():
         for topic, ids in pool.map(find_reviews, topics.items()):
             for pmid in ids:
                 reviews[pmid].add(topic)
-        for root in pool.map(fetch, batches(reviews, 80)):
+        for root in pool.map(fetch, batches(reviews, 40)):
             for art in root.iter("PubmedArticle"):
                 cited = {i.text for i in art.findall("PubmedData/ReferenceList//ArticleId[@IdType='pubmed']") if i.text}
                 if cited:
@@ -107,7 +107,7 @@ def main():
                 by_topic[pmid].update(reviews[review])
         chosen = {p for p, n in count.items() if n >= (2 if THIN & {by_topic[p].most_common(1)[0][0]} else MIN_REVIEWS)}
         test_set = {p for p, n in test.items() if n >= 2}
-        for root in pool.map(fetch, batches(chosen | test_set, 150)):
+        for root in pool.map(fetch, batches(chosen | test_set, 60)):
             xml = ET.tostring(root)
             words = {a.findtext("MedlineCitation/PMID"): " ".join(k.text or "" for k in a.iter() if k.tag in
                      ("DescriptorName", "Keyword")) for a in root.iter("PubmedArticle")}

@@ -3,7 +3,8 @@
 
 Every claim in data/claims.json has a verbatim quote. The script downloads the abstract or
 registry record (once, into cache/), looks the quote up, and checks that the pages and the
-claims match. It also reports retracted sources. Exit code 1 if there is any error.
+claims match. It also reports sources that were retracted or replaced by a newer version, and
+text that is not in English. Exit code 1 if there is any error.
 """
 import json, re, sys
 import xml.etree.ElementTree as ET
@@ -12,6 +13,8 @@ import collect
 from verify import norm
 
 ATOM = "{http://www.w3.org/2005/Atom}"
+# Cyrillic, Hebrew, Arabic, Indic, East Asian scripts. Everything published here is in English.
+NOT_ENGLISH = re.compile("[\\u0400-\\u1cff\\u3040-\\ufaff]")
 
 
 def registry_text(nct):
@@ -28,27 +31,31 @@ def registry_text(nct):
     return "\n".join(parts)
 
 
+def save(texts):
+    folder = collect.CACHE / "knowledge"
+    folder.mkdir(parents=True, exist_ok=True)
+    for key, text in texts.items():
+        (folder / f"{key.replace(':', '_')}.txt").write_text(text, "utf-8")
+
+
 def download(ids):
     pmids = [i for i in ids if i.isdigit()]
     texts = {}
     if pmids:
         pubs, texts = collect.fetch_articles(pmids)
         for pmid, pub in pubs.items():
-            if pub["flag"] == "retracted":
-                texts[pmid] = "RETRACTED\n" + texts[pmid]
+            if pub["flag"] in ("retracted", "superseded"):
+                texts[pmid] = f"{pub['flag'].upper()}\n{texts[pmid]}"
+        save(texts)
     for i in ids:
         if i.startswith("NCT"):
-            texts[i] = registry_text(i)
+            save({i: registry_text(i)})
     arxiv = [i.removeprefix("arXiv:") for i in ids if i.startswith("arXiv:")]
     if arxiv:
         feed = ET.fromstring(collect.request("https://export.arxiv.org/api/query", {"id_list": ",".join(arxiv)}))
         for e in feed.iter(ATOM + "entry"):
             key = re.search(r"abs/([\d.]+?)(v\d+)?$", e.findtext(ATOM + "id"))[1]
-            texts["arXiv:" + key] = e.findtext(ATOM + "title") + "\n\n" + e.findtext(ATOM + "summary")
-    folder = collect.CACHE / "knowledge"
-    folder.mkdir(parents=True, exist_ok=True)
-    for key, text in texts.items():
-        (folder / f"{key.replace(':', '_')}.txt").write_text(text, "utf-8")
+            save({"arXiv:" + key: e.findtext(ATOM + "title") + "\n\n" + e.findtext(ATOM + "summary")})
 
 
 def main():
@@ -65,6 +72,8 @@ def main():
             errors.append(f"{where}: source could not be downloaded")
         elif text.startswith("RETRACTED"):
             errors.append(f"{where}: source was retracted")
+        elif text.startswith("SUPERSEDED"):
+            errors.append(f"{where}: a newer version of this source exists")
         elif norm(c["quote"]) not in norm(text):
             errors.append(f"{where}: quote not found: {c['quote'][:70]}")
         if f"- {c['claim']} [" not in pages.get(c["page"], "") or c["url"] not in pages.get(c["page"], ""):
@@ -74,6 +83,10 @@ def main():
         shown = len(re.findall(r"^- .*\]\(https://(?:doi\.org|clinicaltrials\.gov)/\S+\) `", text, re.M))
         if listed != shown:
             errors.append(f"{name}: {shown} sourced statements on the page, {listed} in claims.json")
+    for p in sorted(collect.ROOT.rglob("*")):
+        if p.suffix in (".md", ".json", ".py", ".yml") and not {"cache", ".git"} & {*p.relative_to(collect.ROOT).parts}:
+            if m := NOT_ENGLISH.search(p.read_text("utf-8")):
+                errors.append(f"{p.relative_to(collect.ROOT)}: text is not in English near {m.start()}")
     print("\n".join(errors + [f"pages {len(pages)}, claims {len(claims)}, "
                               f"sources {len({c['source'] for c in claims})}, errors {len(errors)}"]))
     sys.exit(bool(errors))

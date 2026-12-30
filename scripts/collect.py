@@ -9,7 +9,7 @@
 data/ holds metadata and is committed. cache/ holds abstracts and texts and is not.
 Nothing is written unless every request succeeds.
 """
-import argparse, calendar, json, os, re, sys, time
+import argparse, calendar, http.client, json, os, re, sys, time
 import datetime as dt
 import urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -21,6 +21,7 @@ CTGOV = "https://clinicaltrials.gov/api/v2/studies"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 CT_FIELDS = ("NCTId,BriefTitle,BriefSummary,OverallStatus,WhyStopped,LastUpdatePostDate,"
              "Phase,StudyType,LeadSponsorName,InterventionName,HasResults")
+TRIES = 6
 TRACKED = ("status", "stage", "why_stopped", "has_results")
 STAGES = {"EARLY_PHASE1": "early phase 1", "PHASE1": "phase 1", "PHASE1/PHASE2": "phase 1/2",
           "PHASE2": "phase 2", "PHASE2/PHASE3": "phase 2/3", "PHASE3": "phase 3", "PHASE4": "phase 4"}
@@ -30,17 +31,19 @@ def request(url, params, post=False):
     query = urllib.parse.urlencode(params)
     req = urllib.request.Request(url if post else f"{url}?{query}", data=query.encode() if post else None,
                                  headers={"User-Agent": "snhl-watch/0.1"})
-    for attempt in range(4):
+    for attempt in range(TRIES):
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=20) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
-            if e.code != 429 and e.code < 500 or attempt == 3:
-                raise SystemExit(f"{url}: HTTP {e.code}: {e.read(300).decode(errors='replace')}")
-        except urllib.error.URLError as e:
-            if attempt == 3:
-                raise SystemExit(f"{url}: {e.reason}")
+            problem = f"HTTP {e.code}: {e.read(300).decode(errors='replace').strip()}"
+            if e.code not in (400, 429) and e.code < 500:  # NCBI sometimes sends a false 400
+                raise SystemExit(f"{url}: {problem}")
+        except (OSError, http.client.IncompleteRead) as e:  # includes a connection that stalls mid-answer
+            problem = str(e)
+        print(f"  attempt {attempt + 1}, {url}: {problem}", file=sys.stderr)
         time.sleep(2 ** attempt)
+    raise SystemExit(f"{url}: failed {TRIES} times, last problem: {problem}")
 
 
 def eutils(name, **params):
@@ -142,7 +145,8 @@ def parse_articles(xml):
         types = [text_of(t) for t in a.findall("PublicationTypeList/PublicationType")]
         notices = {c.get("RefType") for c in cit.findall("CommentsCorrectionsList/CommentsCorrections")}
         flag = ("retracted" if "Retracted Publication" in types or "RetractionIn" in notices
-                else "expression of concern" if "ExpressionOfConcernIn" in notices else "")
+                else "expression of concern" if "ExpressionOfConcernIn" in notices
+                else "superseded" if "UpdateIn" in notices else "")
         abstract = "\n".join(f"{t.get('Label')}: {text_of(t)}" if t.get("Label") else text_of(t)
                              for t in a.findall("Abstract/AbstractText"))
         title = text_of(a.find("ArticleTitle"))
@@ -154,9 +158,9 @@ def parse_articles(xml):
 
 def fetch_articles(pmids):
     pubs, texts, pmids = {}, {}, sorted(pmids)
-    for i in range(0, len(pmids), 200):
+    for i in range(0, len(pmids), 50):  # larger answers tend to stall
         for pmid, pub, text in parse_articles(eutils("efetch.fcgi", db="pubmed", retmode="xml",
-                                                     id=",".join(pmids[i:i + 200]))):
+                                                     id=",".join(pmids[i:i + 50]))):
             pubs[pmid], texts[pmid] = pub, text
     return pubs, texts
 

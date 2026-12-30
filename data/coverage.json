@@ -1,14 +1,14 @@
 {
  "cited_by_2_held_out": {
-  "found": 584,
-  "works": 978
+  "found": 640,
+  "works": 1080
  },
  "cited_by_3_held_out": {
-  "found": 301,
-  "works": 354
+  "found": 313,
+  "works": 371
  },
- "date": "2026-12-25",
- "library": 2203,
+ "date": "2026-12-30",
+ "library": 2487,
  "missing": [
   "10888620",
   "11120752",
@@ -16,8 +16,10 @@
   "12136232",
   "12810586",
   "14527306",
+  "14648818",
   "15127310",
   "15286153",
+  "15770152",
   "15843406",
   "16301217",
   "16384744",
@@ -39,6 +41,7 @@
   "21831920",
   "23029493",
   "23288698",
+  "23596328",
   "24131517",
   "24465223",
   "24596404",
@@ -50,9 +53,10 @@
   "27346874",
   "27377351",
   "27440999",
+  "27541332",
   "27683224",
+  "29049628",
   "29149633",
-  "29203800",
   "29208294",
   "29272992",
   "29373759",
@@ -60,109 +64,124 @@
   "30179592",
   "30278868",
   "32134478",
+  "33209510",
   "34642043",
   "35806868",
   "36442957"
  ],
- "reviews_held_out": 102,
- "reviews_used": 411,
+ "reviews_held_out": 120,
+ "reviews_used": 497,
  "topics": {
   "balance": {
-   "library": 230,
+   "library": 225,
    "test": {
     "found": 54,
     "works": 75
    }
   },
-  "causes": {
-   "library": 214,
+  "brain": {
+   "library": 261,
    "test": {
-    "found": 70,
-    "works": 118
+    "found": 69,
+    "works": 125
+   }
+  },
+  "causes": {
+   "library": 211,
+   "test": {
+    "found": 73,
+    "works": 127
    }
   },
   "cochlear implants, adults deaf from childhood": {
    "library": 25,
    "test": {
-    "found": 11,
-    "works": 24
+    "found": 12,
+    "works": 26
    }
   },
   "cochlear implants, children": {
-   "library": 260,
+   "library": 313,
    "test": {
-    "found": 42,
-    "works": 103
+    "found": 54,
+    "works": 117
    }
   },
   "congenital CMV": {
-   "library": 423,
+   "library": 424,
    "test": {
-    "found": 156,
-    "works": 247
+    "found": 160,
+    "works": 250
    }
   },
   "daily life": {
-   "library": 117,
+   "library": 124,
    "test": {
-    "found": 16,
-    "works": 64
+    "found": 18,
+    "works": 71
    }
   },
   "diagnostics": {
-   "library": 176,
+   "library": 195,
    "test": {
     "found": 8,
     "works": 10
    }
   },
   "gene therapy": {
-   "library": 635,
+   "library": 675,
    "test": {
-    "found": 233,
-    "works": 324
+    "found": 236,
+    "works": 326
    }
   },
   "genetics": {
-   "library": 766,
+   "library": 720,
    "test": {
-    "found": 191,
-    "works": 292
+    "found": 193,
+    "works": 296
    }
   },
   "hearing aids": {
-   "library": 46,
+   "library": 48,
    "test": {
     "found": 26,
     "works": 31
    }
   },
   "language": {
-   "library": 87,
+   "library": 101,
    "test": {
     "found": 18,
     "works": 30
    }
   },
   "regeneration": {
-   "library": 490,
+   "library": 488,
    "test": {
-    "found": 170,
-    "works": 260
+    "found": 173,
+    "works": 264
+   }
+  },
+  "related neurology": {
+   "library": 254,
+   "test": {
+    "found": 12,
+    "works": 21
    }
   },
   "screening": {
-   "library": 171,
+   "library": 159,
    "test": {
-    "found": 55,
-    "works": 82
+    "found": 61,
+    "works": 92
    }
   },
   "speech technology": {
-   "library": 95,
+   "library": 105,
    "test": {
-    "found": 12,
-    "works": 20
+    "found": 14,
+    "works": 26
    }
   }
  }

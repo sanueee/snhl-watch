@@ -26,9 +26,10 @@ You have no network access. If you need a full text, list the PMID in your repor
 - `source` is a DOI from `pubs.json` or an NCT number from `trials.json`. Copy identifiers; never type them from memory.
 - For registered studies, copy `stage` from `trials.json`. For publications, decide from the text: animals, cells and organoids are "preclinical"; reviews, genetics, diagnostics and algorithms are "not applicable".
 - "approved" describes a product in a country, not a paper. Use it only when `landscape.md` links to the regulator's decision, and fill in `regulator`.
-- `quote` is a verbatim fragment of 5-40 words in the original language that supports `summary`. A script searches for it in the source text.
+- `quote` is a verbatim fragment of 5-40 words from the English text of the source that supports `summary`. A script searches for it in the source text.
 - `limitations` lists only what the authors state. If the available text states none, write "none stated in the available text" and set `limitations source: not stated`. Put your own remarks in `comment`.
 - Keep the sample size, study design and strength of the claim. Do not turn "associated with" into "causes", or a result in mice into a result for patients.
+- Write everything in English, including names of products and institutions.
 - Mark preprints in `comment`: "preprint, not peer reviewed".
 - If `flag` is not empty, copy it into the `flag` field.
 - Give no medical advice and no predictions for patients.

@@ -9,6 +9,7 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 - Disturbance of vestibular function attributable to cochlear implantation in children (The Laryngoscope, 2009). [10.1002/lary.20121](https://doi.org/10.1002/lary.20121), cited by 9
 - Evidence of vestibular and balance dysfunction in children with profound sensorineural hearing loss using cochlear implants (The Laryngoscope, 2008). [10.1097/mlg.0b013e31817fadfa](https://doi.org/10.1097/mlg.0b013e31817fadfa), cited by 9
 - The influence of a vestibular dysfunction on the motor development of hearing-impaired children (The Laryngoscope, 2012). [10.1002/lary.23529](https://doi.org/10.1002/lary.23529), cited by 9
+- Classification and Current Management of Inner Ear Malformations (Balkan medical journal, 2017). [10.4274/balkanmedj.2017.0367](https://doi.org/10.4274/balkanmedj.2017.0367), cited by 8
 - Influence of cochlear implantation on the vestibular function (European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery, 2013). [10.1007/s00405-012-1950-6](https://doi.org/10.1007/s00405-012-1950-6), cited by 8
 - Vestibular (dys)function in children with sensorineural hearing loss: a systematic review (International journal of audiology, 2017). [10.1080/14992027.2017.1281444](https://doi.org/10.1080/14992027.2017.1281444), cited by 8
 - Vestibular impairments pre- and post-cochlear implant in children (International journal of pediatric otorhinolaryngology, 2009). [10.1016/j.ijporl.2008.10.024](https://doi.org/10.1016/j.ijporl.2008.10.024), cited by 8
@@ -18,57 +19,75 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 - Vestibular Dysfunction in Patients with Enlarged Vestibular Aqueduct (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2015). [10.1177/0194599815585098](https://doi.org/10.1177/0194599815585098), cited by 7
 - Vestibular and Balance Impairment Contributes to Cochlear Implant Failure in Children (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2015). [10.1097/mao.0000000000000751](https://doi.org/10.1097/mao.0000000000000751), cited by 7
 - Vestibular effects of cochlear implantation (The Laryngoscope, 2004). [10.1097/00005537-200410001-00001](https://doi.org/10.1097/00005537-200410001-00001), cited by 7
-- Vestibular-evoked myogenic potentials in cochlear implant children (Acta oto-laryngologica, 2006). [10.1080/00016480500312562](https://doi.org/10.1080/00016480500312562), cited by 7
+
+## Brain
+
+- Developmental neuroplasticity after cochlear implantation (Trends in neurosciences, 2012). [10.1016/j.tins.2011.09.004](https://doi.org/10.1016/j.tins.2011.09.004), cited by 16
+- A sensitive period for the development of the central auditory system in children with cochlear implants: implications for age of implantation (Ear and hearing, 2002). [10.1097/00003446-200212000-00004](https://doi.org/10.1097/00003446-200212000-00004), cited by 15
+- Cortical development, plasticity and re-organization in children with cochlear implants (Journal of communication disorders, 2009). [10.1016/j.jcomdis.2009.03.003](https://doi.org/10.1016/j.jcomdis.2009.03.003), cited by 12
+- Visual activation of auditory cortex reflects maladaptive plasticity in cochlear implant users (Brain : a journal of neurology, 2012). [10.1093/brain/awr329](https://doi.org/10.1093/brain/awr329), cited by 12
+- Cross-modal plasticity in specific auditory cortices underlies visual compensations in the deaf (Nature neuroscience, 2010). [10.1038/nn.2653](https://doi.org/10.1038/nn.2653), cited by 11
+- Cross-modal reorganization and speech perception in cochlear implant users (Brain : a journal of neurology, 2006). [10.1093/brain/awl264](https://doi.org/10.1093/brain/awl264), cited by 11
+- Hearing loss and incident dementia (Archives of neurology, 2011). [10.1001/archneurol.2010.362](https://doi.org/10.1001/archneurol.2010.362), cited by 11
+- Neurocognitive factors in sensory restoration of early deafness: a connectome model (The Lancet. Neurology, 2016). [10.1016/s1474-4422(16)00034-x](https://doi.org/10.1016/s1474-4422(16)00034-x), cited by 11
+- Auditory critical periods: a review from system's perspective (Neuroscience, 2013). [10.1016/j.neuroscience.2013.05.021](https://doi.org/10.1016/j.neuroscience.2013.05.021), cited by 10
+- Cross-modal plasticity and cochlear implants (Nature, 2001). [10.1038/35051653](https://doi.org/10.1038/35051653), cited by 10
+- Hearing loss and cognitive decline in older adults (JAMA internal medicine, 2013). [10.1001/jamainternmed.2013.1868](https://doi.org/10.1001/jamainternmed.2013.1868), cited by 10
+- Cross-modal plasticity and speech perception in pre- and postlingually deaf cochlear implant users (Ear and hearing, 2011). [10.1097/aud.0b013e3181e8534c](https://doi.org/10.1097/aud.0b013e3181e8534c), cited by 9
+- The influence of a sensitive period on central auditory development in children with unilateral and bilateral cochlear implants (Hearing research, 2005). [10.1016/j.heares.2004.12.010](https://doi.org/10.1016/j.heares.2004.12.010), cited by 9
+- Cortical activity at rest predicts cochlear implantation outcome (Cerebral cortex (New York, N.Y. : 1991), 2007). [10.1093/cercor/bhl001](https://doi.org/10.1093/cercor/bhl001), cited by 8
+- Cortical cross-modal plasticity following deafness measured using functional near-infrared spectroscopy (Hearing research, 2015). [10.1016/j.heares.2015.03.007](https://doi.org/10.1016/j.heares.2015.03.007), cited by 8
 
 ## Causes
 
-- Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2009). [10.1523/jneurosci.2845-09.2009](https://doi.org/10.1523/jneurosci.2845-09.2009), cited by 10
-- Cellular mechanisms of noise-induced hearing loss (Hearing research, 2017). [10.1016/j.heares.2016.11.013](https://doi.org/10.1016/j.heares.2016.11.013), cited by 6
+- Cellular mechanisms of noise-induced hearing loss (Hearing research, 2017). [10.1016/j.heares.2016.11.013](https://doi.org/10.1016/j.heares.2016.11.013), cited by 8
+- Acceleration of age-related hearing loss by early noise exposure: evidence of a misspent youth (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2006). [10.1523/jneurosci.4985-05.2006](https://doi.org/10.1523/jneurosci.4985-05.2006), cited by 6
 - Change in prevalence of hearing loss in US adolescents (JAMA, 2010). [10.1001/jama.2010.1124](https://doi.org/10.1001/jama.2010.1124), cited by 6
 - Estimating the global costs of hearing loss (International journal of audiology, 2021). [10.1080/14992027.2021.1883197](https://doi.org/10.1080/14992027.2021.1883197), cited by 6
+- The global burden of occupational noise-induced hearing loss (American journal of industrial medicine, 2005). [10.1002/ajim.20223](https://doi.org/10.1002/ajim.20223), cited by 6
+- Current concepts in age-related hearing loss: epidemiology and mechanistic pathways (Hearing research, 2013). [10.1016/j.heares.2013.01.021](https://doi.org/10.1016/j.heares.2013.01.021), cited by 5
 - Prevalence of hearing loss among children 6 to 19 years of age: the Third National Health and Nutrition Examination Survey (JAMA, 1998). [10.1001/jama.279.14.1071](https://doi.org/10.1001/jama.279.14.1071), cited by 5
-- The global burden of occupational noise-induced hearing loss (American journal of industrial medicine, 2005). [10.1002/ajim.20223](https://doi.org/10.1002/ajim.20223), cited by 5
-- Acceleration of age-related hearing loss by early noise exposure: evidence of a misspent youth (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2006). [10.1523/jneurosci.4985-05.2006](https://doi.org/10.1523/jneurosci.4985-05.2006), cited by 4
+- The epidemiology of hearing impairment in the United States: newborns, children, and adolescents (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2009). [10.1016/j.otohns.2008.12.022](https://doi.org/10.1016/j.otohns.2008.12.022), cited by 5
 - Biallelic p.V37I variant in GJB2 is associated with increasing incidence of hearing loss with age (Genetics in medicine : official journal of the American College of Medical Genetics, 2022). [10.1016/j.gim.2021.12.007](https://doi.org/10.1016/j.gim.2021.12.007), cited by 4
-- Current concepts in age-related hearing loss: epidemiology and mechanistic pathways (Hearing research, 2013). [10.1016/j.heares.2013.01.021](https://doi.org/10.1016/j.heares.2013.01.021), cited by 4
 - Genome-wide association meta-analysis identifies 48 risk variants and highlights the role of the stria vascularis in hearing loss (American journal of human genetics, 2022). [10.1016/j.ajhg.2022.04.010](https://doi.org/10.1016/j.ajhg.2022.04.010), cited by 4
+- Genomic analysis of inherited hearing loss in the Palestinian population (Proceedings of the National Academy of Sciences of the United States of America, 2020). [10.1073/pnas.2009628117](https://doi.org/10.1073/pnas.2009628117), cited by 4
 - Global and regional hearing impairment prevalence: an analysis of 42 studies in 29 countries (European journal of public health, 2013). [10.1093/eurpub/ckr176](https://doi.org/10.1093/eurpub/ckr176), cited by 4
 - Prevalence and risk factors of hearing loss among infants in Jordan: initial results from universal neonatal screening (International journal of audiology, 2014). [10.3109/14992027.2014.944275](https://doi.org/10.3109/14992027.2014.944275), cited by 4
-- Profound deafness in childhood (The New England journal of medicine, 2010). [10.1056/nejmra0911225](https://doi.org/10.1056/nejmra0911225), cited by 4
 - Sex-linked deafness (Clinical genetics, 2008). [10.1111/j.1399-0004.2007.00913.x](https://doi.org/10.1111/j.1399-0004.2007.00913.x), cited by 4
-- The epidemiology of hearing impairment in the United States: newborns, children, and adolescents (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2009). [10.1016/j.otohns.2008.12.022](https://doi.org/10.1016/j.otohns.2008.12.022), cited by 4
+- Transient auditory nerve demyelination as a new mechanism for hidden hearing loss (Nature communications, 2017). [10.1038/ncomms14487](https://doi.org/10.1038/ncomms14487), cited by 4
 
 ## Cochlear implants, adults deaf from childhood
 
-- Factors affecting auditory performance of postlinguistically deaf adults using cochlear implants: an update with 2251 patients (Audiology & neuro-otology, 2013). [10.1159/000343189](https://doi.org/10.1159/000343189), cited by 4
 - Differential cochlear implant outcomes in older adults (The Laryngoscope, 2013). [10.1002/lary.23676](https://doi.org/10.1002/lary.23676), cited by 3
+- Cochlear Implant Access in Six Developed Countries (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2016). [10.1097/mao.0000000000000946](https://doi.org/10.1097/mao.0000000000000946), cited by 2
 - Cochlear implant treatment of patients with single-sided deafness or asymmetric hearing loss (HNO, 2017). [10.1007/s00106-016-0297-5](https://doi.org/10.1007/s00106-016-0297-5), cited by 2
 - Cochlear implantation in older adults (Medicine, 2012). [10.1097/md.0b013e31826b145a](https://doi.org/10.1097/md.0b013e31826b145a), cited by 2
-- Cochlear implants and spoken language processing abilities: review and assessment of the literature (Restorative neurology and neuroscience, 2010). [10.3233/rnn-2010-0535](https://doi.org/10.3233/rnn-2010-0535), cited by 2
 - Cochlear implants: current designs and future possibilities (Journal of rehabilitation research and development, 2008). [10.1682/jrrd.2007.10.0173](https://doi.org/10.1682/jrrd.2007.10.0173), cited by 2
 - Complications following adult cochlear implantation: experience in Manchester (The Journal of laryngology and otology, 2004). [10.1258/002221504323219518](https://doi.org/10.1258/002221504323219518), cited by 2
+- Crossmodal interactions during non-linguistic auditory processing in cochlear-implanted deaf patients (Cortex; a journal devoted to the study of the nervous system and behavior, 2016). [10.1016/j.cortex.2016.08.005](https://doi.org/10.1016/j.cortex.2016.08.005), cited by 2
 - Development of the Hearing in Noise Test for the measurement of speech reception thresholds in quiet and in noise (The Journal of the Acoustical Society of America, 1994). [10.1121/1.408469](https://doi.org/10.1121/1.408469), cited by 2
+- Effects of Musical Training in Music Therapy Following Cochlear Implantation-A Case Report (Audiology research, 2024). [10.3390/audiolres14020020](https://doi.org/10.3390/audiolres14020020), cited by 2
 - Outcomes after cochlear implantation for patients with single-sided deafness, including those with recalcitrant Ménière's disease (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2013). [10.1097/mao.0000000000000102](https://doi.org/10.1097/mao.0000000000000102), cited by 2
 - Preservation of residual hearing with cochlear implantation: how and why (Acta oto-laryngologica, 2005). [10.1080/00016480510026197](https://doi.org/10.1080/00016480510026197), cited by 2
 - Reliability and complications of 500 consecutive cochlear implantations (Archives of otolaryngology--head & neck surgery, 2008). [10.1001/archoto.2008.504](https://doi.org/10.1001/archoto.2008.504), cited by 2
 
 ## Cochlear implants, children
 
-- Spoken language development in children following cochlear implantation (JAMA, 2010). [10.1001/jama.2010.451](https://doi.org/10.1001/jama.2010.451), cited by 13
-- A sensitive period for the development of the central auditory system in children with cochlear implants: implications for age of implantation (Ear and hearing, 2002). [10.1097/00003446-200212000-00004](https://doi.org/10.1097/00003446-200212000-00004), cited by 8
-- Early intervention and language development in children who are deaf and hard of hearing (Pediatrics, 2000). [10.1542/peds.106.3.e43](https://doi.org/10.1542/peds.106.3.e43), cited by 8
-- Speech-language and educational consequences of unilateral hearing loss in children (Archives of otolaryngology--head & neck surgery, 2004). [10.1001/archotol.130.5.524](https://doi.org/10.1001/archotol.130.5.524), cited by 8
+- Spoken language development in children following cochlear implantation (JAMA, 2010). [10.1001/jama.2010.451](https://doi.org/10.1001/jama.2010.451), cited by 17
+- Early intervention and language development in children who are deaf and hard of hearing (Pediatrics, 2000). [10.1542/peds.106.3.e43](https://doi.org/10.1542/peds.106.3.e43), cited by 9
+- Speech-language and educational consequences of unilateral hearing loss in children (Archives of otolaryngology--head & neck surgery, 2004). [10.1001/archotol.130.5.524](https://doi.org/10.1001/archotol.130.5.524), cited by 9
+- Development of language and speech perception in congenitally, profoundly deaf children as a function of age at cochlear implantation (Audiology & neuro-otology, 2004). [10.1159/000078392](https://doi.org/10.1159/000078392), cited by 8
+- Speech perception in congenitally deaf children receiving cochlear implants in the first year of life (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2010). [10.1097/mao.0b013e3181f2f475](https://doi.org/10.1097/mao.0b013e3181f2f475), cited by 8
 - Communication development in children who receive the cochlear implant younger than 12 months: risks versus benefits (Ear and hearing, 2007). [10.1097/aud.0b013e31803153f8](https://doi.org/10.1097/aud.0b013e31803153f8), cited by 7
-- Developmental neuroplasticity after cochlear implantation (Trends in neurosciences, 2012). [10.1016/j.tins.2011.09.004](https://doi.org/10.1016/j.tins.2011.09.004), cited by 7
 - Epidemiology, aetiology and diagnosis of congenital hearing loss via hearing screening of 153 913 newborns (International journal of epidemiology, 2024). [10.1093/ije/dyae052](https://doi.org/10.1093/ije/dyae052), cited by 6
 - Learning from the Longitudinal Outcomes of Children with Hearing Impairment (LOCHI) study: summary of 5-year findings and implications (International journal of audiology, 2018). [10.1080/14992027.2017.1385865](https://doi.org/10.1080/14992027.2017.1385865), cited by 6
 - Long-term Communication Outcomes for Children Receiving Cochlear Implants Younger Than 12 Months: A Multicenter Study (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2016). [10.1097/mao.0000000000000915](https://doi.org/10.1097/mao.0000000000000915), cited by 6
-- Neurocognitive factors in sensory restoration of early deafness: a connectome model (The Lancet. Neurology, 2016). [10.1016/s1474-4422(16)00034-x](https://doi.org/10.1016/s1474-4422(16)00034-x), cited by 6
-- Speech perception in congenitally deaf children receiving cochlear implants in the first year of life (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2010). [10.1097/mao.0b013e3181f2f475](https://doi.org/10.1097/mao.0b013e3181f2f475), cited by 6
-- Development of language and speech perception in congenitally, profoundly deaf children as a function of age at cochlear implantation (Audiology & neuro-otology, 2004). [10.1159/000078392](https://doi.org/10.1159/000078392), cited by 5
+- An exploratory look at pediatric cochlear implantation: is earliest always best? (Ear and hearing, 2008). [10.1097/aud.0b013e31816c409f](https://doi.org/10.1097/aud.0b013e31816c409f), cited by 5
+- Asymmetric Hearing During Development: The Aural Preference Syndrome and Treatment Options (Pediatrics, 2015). [10.1542/peds.2014-3520](https://doi.org/10.1542/peds.2014-3520), cited by 5
+- Cochlear Implantation in Children With Congenital Single-Sided Deafness (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2017). [10.1097/mao.0000000000001343](https://doi.org/10.1097/mao.0000000000001343), cited by 5
+- Developmental constraints on language development in children with cochlear implants (International journal of audiology, 2007). [10.1080/14992020701383043](https://doi.org/10.1080/14992020701383043), cited by 5
+- Factors associated with development of speech perception skills in children implanted by age five (Ear and hearing, 2003). [10.1097/01.aud.0000051687.99218.0f](https://doi.org/10.1097/01.aud.0000051687.99218.0f), cited by 5
 - Infants versus older children fitted with cochlear implants: performance over 10 years (International journal of pediatric otorhinolaryngology, 2011). [10.1016/j.ijporl.2011.01.005](https://doi.org/10.1016/j.ijporl.2011.01.005), cited by 5
-- Long-term outcomes of cochlear implantation in the preschool years: from elementary grades to high school (International journal of audiology, 2008). [10.1080/14992020802339167](https://doi.org/10.1080/14992020802339167), cited by 5
-- The Importance of Sound for Cognitive Sequencing Abilities: The Auditory Scaffolding Hypothesis (Current directions in psychological science, 2009). [10.1111/j.1467-8721.2009.01651.x](https://doi.org/10.1111/j.1467-8721.2009.01651.x), cited by 5
 
 ## Congenital CMV
 
@@ -90,55 +109,55 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 
 ## Daily life
 
-- Hearing loss and cognitive decline in older adults (JAMA internal medicine, 2013). [10.1001/jamainternmed.2013.1868](https://doi.org/10.1001/jamainternmed.2013.1868), cited by 7
+- Hearing loss prevalence in the United States (Archives of internal medicine, 2011). [10.1001/archinternmed.2011.506](https://doi.org/10.1001/archinternmed.2011.506), cited by 7
+- Hearing Loss, Loneliness, and Social Isolation: A Systematic Review (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2020). [10.1177/0194599820910377](https://doi.org/10.1177/0194599820910377), cited by 5
 - Hearing impairment associated with depression in US adults, National Health and Nutrition Examination Survey 2005-2010 (JAMA otolaryngology-- head & neck surgery, 2014). [10.1001/jamaoto.2014.42](https://doi.org/10.1001/jamaoto.2014.42), cited by 5
-- Hearing loss prevalence in the United States (Archives of internal medicine, 2011). [10.1001/archinternmed.2011.506](https://doi.org/10.1001/archinternmed.2011.506), cited by 5
+- Mental health of deaf people (Lancet (London, England), 2012). [10.1016/s0140-6736(11)61143-4](https://doi.org/10.1016/s0140-6736(11)61143-4), cited by 5
 - The Speech, Spatial and Qualities of Hearing Scale (SSQ) (International journal of audiology, 2004). [10.1080/14992020400050014](https://doi.org/10.1080/14992020400050014), cited by 5
-- Hearing Loss, Loneliness, and Social Isolation: A Systematic Review (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2020). [10.1177/0194599820910377](https://doi.org/10.1177/0194599820910377), cited by 4
+- Unilateral congenital hearing loss in children: Challenges and potentials (Hearing research, 2019). [10.1016/j.heares.2018.01.010](https://doi.org/10.1016/j.heares.2018.01.010), cited by 5
+- Auditory and language outcomes in children with unilateral hearing loss (Hearing research, 2019). [10.1016/j.heares.2018.03.015](https://doi.org/10.1016/j.heares.2018.03.015), cited by 4
+- Development and application of a health-related quality-of-life instrument for adults with cochlear implants: the Nijmegen cochlear implant questionnaire (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2000). [10.1067/mhn.2000.108203](https://doi.org/10.1067/mhn.2000.108203), cited by 4
+- Longitudinal study of children with unilateral hearing loss (The Laryngoscope, 2012). [10.1002/lary.23454](https://doi.org/10.1002/lary.23454), cited by 4
 - The hearing handicap inventory for the elderly: a new tool (Ear and hearing, 1982). [10.1097/00003446-198205000-00006](https://doi.org/10.1097/00003446-198205000-00006), cited by 4
 - A Lancet Commission to address the global burden of hearing loss (Lancet (London, England), 2019). [10.1016/s0140-6736(19)30484-2](https://doi.org/10.1016/s0140-6736(19)30484-2), cited by 3
-- Auditory and language outcomes in children with unilateral hearing loss (Hearing research, 2019). [10.1016/j.heares.2018.03.015](https://doi.org/10.1016/j.heares.2018.03.015), cited by 3
+- A cost-utility scenario analysis of bilateral cochlear implantation (Archives of otolaryngology--head & neck surgery, 2002). [10.1001/archotol.128.11.1255](https://doi.org/10.1001/archotol.128.11.1255), cited by 3
 - Auditory performance of children with unilateral sensorineural hearing loss (Ear and hearing, 1986). [10.1097/00003446-198602000-00005](https://doi.org/10.1097/00003446-198602000-00005), cited by 3
 - Children with minimal sensorineural hearing loss: prevalence, educational performance, and functional status (Ear and hearing, 1998). [10.1097/00003446-199810000-00001](https://doi.org/10.1097/00003446-199810000-00001), cited by 3
 - Cost-utility analysis of bilateral cochlear implantation in adults: a health economic assessment from the perspective of a publicly funded program (The Laryngoscope, 2014). [10.1002/lary.24537](https://doi.org/10.1002/lary.24537), cited by 3
-- Deaf Stigma: Links Between Stigma and Well-Being Among Deaf Emerging Adults (Journal of deaf studies and deaf education, 2018). [10.1093/deafed/eny018](https://doi.org/10.1093/deafed/eny018), cited by 3
-- Development and application of a health-related quality-of-life instrument for adults with cochlear implants: the Nijmegen cochlear implant questionnaire (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2000). [10.1067/mhn.2000.108203](https://doi.org/10.1067/mhn.2000.108203), cited by 3
-- Hearing Impairment and Cognitive Energy: The Framework for Understanding Effortful Listening (FUEL) (Ear and hearing, 2016). [10.1097/aud.0000000000000312](https://doi.org/10.1097/aud.0000000000000312), cited by 3
-- Hearing loss and falls among older adults in the United States (Archives of internal medicine, 2012). [10.1001/archinternmed.2011.728](https://doi.org/10.1001/archinternmed.2011.728), cited by 3
 
 ## Diagnostics
 
-- Auditory neuropathy--neural and synaptic mechanisms (Nature reviews. Neurology, 2016). [10.1038/nrneurol.2016.10](https://doi.org/10.1038/nrneurol.2016.10), cited by 9
-- Auditory neuropathy (Brain : a journal of neurology, 1996). [10.1093/brain/119.3.741](https://doi.org/10.1093/brain/119.3.741), cited by 9
 - Impairment of SLC17A8 encoding vesicular glutamate transporter-3, VGLUT3, underlies nonsyndromic deafness DFNA25 and inner hair cell dysfunction in null mice (American journal of human genetics, 2008). [10.1016/j.ajhg.2008.07.008](https://doi.org/10.1016/j.ajhg.2008.07.008), cited by 9
-- A multicenter study on the prevalence and spectrum of mutations in the otoferlin gene (OTOF) in subjects with nonsyndromic hearing impairment and auditory neuropathy (Human mutation, 2008). [10.1002/humu.20708](https://doi.org/10.1002/humu.20708), cited by 7
-- Hearing requires otoferlin-dependent efficient replenishment of synaptic vesicles in hair cells (Nature neuroscience, 2010). [10.1038/nn.2578](https://doi.org/10.1038/nn.2578), cited by 7
-- OPA1-related auditory neuropathy: site of lesion and outcome of cochlear implantation (Brain : a journal of neurology, 2015). [10.1093/brain/awu378](https://doi.org/10.1093/brain/awu378), cited by 7
+- A multicenter study on the prevalence and spectrum of mutations in the otoferlin gene (OTOF) in subjects with nonsyndromic hearing impairment and auditory neuropathy (Human mutation, 2008). [10.1002/humu.20708](https://doi.org/10.1002/humu.20708), cited by 8
+- Hearing requires otoferlin-dependent efficient replenishment of synaptic vesicles in hair cells (Nature neuroscience, 2010). [10.1038/nn.2578](https://doi.org/10.1038/nn.2578), cited by 8
+- Stimulated acoustic emissions from within the human auditory system (The Journal of the Acoustical Society of America, 1978). [10.1121/1.382104](https://doi.org/10.1121/1.382104), cited by 7
 - A mutation in CABP2, expressed in cochlear hair cells, causes autosomal-recessive hearing impairment (American journal of human genetics, 2012). [10.1016/j.ajhg.2012.08.018](https://doi.org/10.1016/j.ajhg.2012.08.018), cited by 6
-- Auditory Neuropathy Spectrum Disorders: From Diagnosis to Treatment: Literature Review and Case Reports (Journal of clinical medicine, 2020). [10.3390/jcm9041074](https://doi.org/10.3390/jcm9041074), cited by 6
-- CaV1.3 channels are essential for development and presynaptic activity of cochlear inner hair cells (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2003). [10.1523/jneurosci.23-34-10832.2003](https://doi.org/10.1523/jneurosci.23-34-10832.2003), cited by 6
-- Insertion of beta-satellite repeats identifies a transmembrane protease causing both congenital and childhood onset autosomal recessive deafness (Nature genetics, 2001). [10.1038/83768](https://doi.org/10.1038/83768), cited by 6
-- Stimulated acoustic emissions from within the human auditory system (The Journal of the Acoustical Society of America, 1978). [10.1121/1.382104](https://doi.org/10.1121/1.382104), cited by 6
+- Audibility, speech perception and processing of temporal cues in ribbon synaptic disorders due to OTOF mutations (Hearing research, 2015). [10.1016/j.heares.2015.07.007](https://doi.org/10.1016/j.heares.2015.07.007), cited by 6
+- Multi-system neurological disease is common in patients with OPA1 mutations (Brain : a journal of neurology, 2010). [10.1093/brain/awq007](https://doi.org/10.1093/brain/awq007), cited by 6
+- Mutation of OPA1 gene causes deafness by affecting function of auditory nerve terminals (Brain research, 2009). [10.1016/j.brainres.2009.08.083](https://doi.org/10.1016/j.brainres.2009.08.083), cited by 6
+- Pathophysiological mechanisms and functional hearing consequences of auditory neuropathy (Brain : a journal of neurology, 2015). [10.1093/brain/awv270](https://doi.org/10.1093/brain/awv270), cited by 6
 - The large vestibular aqueduct syndrome (The Laryngoscope, 1978). [10.1002/lary.1978.88.5.723](https://doi.org/10.1002/lary.1978.88.5.723), cited by 6
 - A prevalent founder mutation and genotype-phenotype correlations of OTOF in Japanese patients with auditory neuropathy (Clinical genetics, 2012). [10.1111/j.1399-0004.2012.01897.x](https://doi.org/10.1111/j.1399-0004.2012.01897.x), cited by 5
-- Audibility, speech perception and processing of temporal cues in ribbon synaptic disorders due to OTOF mutations (Hearing research, 2015). [10.1016/j.heares.2015.07.007](https://doi.org/10.1016/j.heares.2015.07.007), cited by 5
+- Auditory synaptopathy, auditory neuropathy, and cochlear implantation (Laryngoscope investigative otolaryngology, 2019). [10.1002/lio2.288](https://doi.org/10.1002/lio2.288), cited by 5
 - Cochlear implantation in deafness-dystonia-optic neuronopathy (DDON) syndrome (International journal of pediatric otorhinolaryngology, 2008). [10.1016/j.ijporl.2007.08.019](https://doi.org/10.1016/j.ijporl.2007.08.019), cited by 5
+- OTOF mutation analysis with massively parallel DNA sequencing in 2,265 Japanese sensorineural hearing loss patients (PloS one, 2019). [10.1371/journal.pone.0215932](https://doi.org/10.1371/journal.pone.0215932), cited by 5
+- OTOF mutations revealed by genetic analysis of hearing loss families including a potential temperature sensitive auditory neuropathy allele (Journal of medical genetics, 2006). [10.1136/jmg.2005.038612](https://doi.org/10.1136/jmg.2005.038612), cited by 5
 
 ## Gene therapy
 
 - Restoration of hearing in the VGLUT3 knockout mouse using virally mediated gene therapy (Neuron, 2012). [10.1016/j.neuron.2012.05.019](https://doi.org/10.1016/j.neuron.2012.05.019), cited by 37
 - Treatment of autosomal dominant hearing loss by in vivo delivery of genome editing agents (Nature, 2018). [10.1038/nature25164](https://doi.org/10.1038/nature25164), cited by 37
-- Dual AAV-mediated gene therapy restores hearing in a DFNB9 mouse model (Proceedings of the National Academy of Sciences of the United States of America, 2019). [10.1073/pnas.1817537116](https://doi.org/10.1073/pnas.1817537116), cited by 34
+- Dual AAV-mediated gene therapy restores hearing in a DFNB9 mouse model (Proceedings of the National Academy of Sciences of the United States of America, 2019). [10.1073/pnas.1817537116](https://doi.org/10.1073/pnas.1817537116), cited by 35
 - Gene therapy restores auditory and vestibular function in a mouse model of Usher syndrome type 1c (Nature biotechnology, 2017). [10.1038/nbt.3801](https://doi.org/10.1038/nbt.3801), cited by 34
-- Tmc gene therapy restores auditory function in deaf mice (Science translational medicine, 2015). [10.1126/scitranslmed.aab1996](https://doi.org/10.1126/scitranslmed.aab1996), cited by 29
+- Tmc gene therapy restores auditory function in deaf mice (Science translational medicine, 2015). [10.1126/scitranslmed.aab1996](https://doi.org/10.1126/scitranslmed.aab1996), cited by 30
 - A synthetic AAV vector enables safe and efficient gene transfer to the mammalian inner ear (Nature biotechnology, 2017). [10.1038/nbt.3781](https://doi.org/10.1038/nbt.3781), cited by 28
 - Allele-specific gene editing prevents deafness in a model of dominant progressive hearing loss (Nature medicine, 2019). [10.1038/s41591-019-0500-9](https://doi.org/10.1038/s41591-019-0500-9), cited by 28
 - Gene Transfer with AAV9-PHP.B Rescues Hearing in a Mouse Model of Usher Syndrome 3A and Transduces Hair Cells in a Non-human Primate (Molecular therapy. Methods & clinical development, 2019). [10.1016/j.omtm.2018.11.003](https://doi.org/10.1016/j.omtm.2018.11.003), cited by 27
 - A dual-AAV approach restores fast exocytosis and partially rescues auditory function in deaf otoferlin knock-out mice (EMBO molecular medicine, 2019). [10.15252/emmm.201809396](https://doi.org/10.15252/emmm.201809396), cited by 26
+- Clarin-1 gene transfer rescues auditory synaptopathy in model of Usher syndrome (The Journal of clinical investigation, 2018). [10.1172/jci94351](https://doi.org/10.1172/jci94351), cited by 25
 - Cochlear gene therapy with ancestral AAV in adult mice: complete transduction of inner hair cells without cochlear dysfunction (Scientific reports, 2017). [10.1038/srep45524](https://doi.org/10.1038/srep45524), cited by 25
 - Gene Therapy Restores Balance and Auditory Functions in a Mouse Model of Usher Syndrome (Molecular therapy : the journal of the American Society of Gene Therapy, 2017). [10.1016/j.ymthe.2017.01.007](https://doi.org/10.1016/j.ymthe.2017.01.007), cited by 25
 - Perinatal Gjb2 gene transfer rescues hearing in a mouse model of hereditary deafness (Human molecular genetics, 2015). [10.1093/hmg/ddv109](https://doi.org/10.1093/hmg/ddv109), cited by 25
-- Clarin-1 gene transfer rescues auditory synaptopathy in model of Usher syndrome (The Journal of clinical investigation, 2018). [10.1172/jci94351](https://doi.org/10.1172/jci94351), cited by 24
 - Improved TMC1 gene therapy restores hearing and balance in mice with genetic inner ear disorders (Nature communications, 2019). [10.1038/s41467-018-08264-w](https://doi.org/10.1038/s41467-018-08264-w), cited by 23
 - Local gene therapy durably restores vestibular function in a mouse model of Usher syndrome type 1G (Proceedings of the National Academy of Sciences of the United States of America, 2017). [10.1073/pnas.1708894114](https://doi.org/10.1073/pnas.1708894114), cited by 23
 
@@ -146,55 +165,55 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 
 - Newborn hearing screening--a silent revolution (The New England journal of medicine, 2006). [10.1056/nejmra050700](https://doi.org/10.1056/nejmra050700), cited by 37
 - Connexin 26 mutations in hereditary non-syndromic sensorineural deafness (Nature, 1997). [10.1038/387080a0](https://doi.org/10.1038/387080a0), cited by 23
-- Comprehensive genetic testing in the clinical evaluation of 1119 patients with hearing loss (Human genetics, 2016). [10.1007/s00439-016-1648-8](https://doi.org/10.1007/s00439-016-1648-8), cited by 21
+- Comprehensive genetic testing in the clinical evaluation of 1119 patients with hearing loss (Human genetics, 2016). [10.1007/s00439-016-1648-8](https://doi.org/10.1007/s00439-016-1648-8), cited by 22
 - Forty-six genes causing nonsyndromic hearing impairment: which ones should be analyzed in DNA diagnostics? (Mutation research, 2009). [10.1016/j.mrrev.2008.08.002](https://doi.org/10.1016/j.mrrev.2008.08.002), cited by 19
+- Congenital hearing loss (Nature reviews. Disease primers, 2017). [10.1038/nrdp.2016.94](https://doi.org/10.1038/nrdp.2016.94), cited by 16
 - GJB2-associated hearing loss: systematic review of worldwide prevalence, genotype, and auditory phenotype (The Laryngoscope, 2014). [10.1002/lary.24332](https://doi.org/10.1002/lary.24332), cited by 16
-- Congenital hearing loss (Nature reviews. Disease primers, 2017). [10.1038/nrdp.2016.94](https://doi.org/10.1038/nrdp.2016.94), cited by 15
+- GJB2 mutations and degree of hearing loss: a multicenter study (American journal of human genetics, 2005). [10.1086/497996](https://doi.org/10.1086/497996), cited by 11
 - Usher syndrome 1D and nonsyndromic autosomal recessive deafness DFNB12 are caused by allelic mutations of the novel cadherin-like gene CDH23 (American journal of human genetics, 2001). [10.1086/316954](https://doi.org/10.1086/316954), cited by 11
 - Frequency of Usher syndrome in two pediatric populations: Implications for genetic screening of deaf and hard of hearing children (Genetics in medicine : official journal of the American College of Medical Genetics, 2010). [10.1097/gim.0b013e3181e5afb8](https://doi.org/10.1097/gim.0b013e3181e5afb8), cited by 10
-- GJB2 mutations and degree of hearing loss: a multicenter study (American journal of human genetics, 2005). [10.1086/497996](https://doi.org/10.1086/497996), cited by 10
 - Gene therapy for hearing loss (Human molecular genetics, 2019). [10.1093/hmg/ddz129](https://doi.org/10.1093/hmg/ddz129), cited by 10
 - Genetics of Hearing Loss: Syndromic (Otolaryngologic clinics of North America, 2015). [10.1016/j.otc.2015.07.007](https://doi.org/10.1016/j.otc.2015.07.007), cited by 10
 - Genomic Landscape and Mutational Signatures of Deafness-Associated Genes (American journal of human genetics, 2018). [10.1016/j.ajhg.2018.08.006](https://doi.org/10.1016/j.ajhg.2018.08.006), cited by 10
 - Mutation of CDH23, encoding a new member of the cadherin gene family, causes Usher syndrome type 1D (Nature genetics, 2001). [10.1038/83667](https://doi.org/10.1038/83667), cited by 10
-- Mutations in the gene encoding pejvakin, a newly identified protein of the afferent auditory pathway, cause DFNB59 auditory neuropathy (Nature genetics, 2006). [10.1038/ng1829](https://doi.org/10.1038/ng1829), cited by 10
 - A novel deletion involving the connexin-30 gene, del(GJB6-d13s1854), found in trans with mutations in the GJB2 gene (connexin-26) in subjects with DFNB1 non-syndromic hearing impairment (Journal of medical genetics, 2005). [10.1136/jmg.2004.028324](https://doi.org/10.1136/jmg.2004.028324), cited by 9
+- American College of Medical Genetics and Genomics guideline for the clinical evaluation and etiologic diagnosis of hearing loss (Genetics in medicine : official journal of the American College of Medical Genetics, 2014). [10.1038/gim.2014.2](https://doi.org/10.1038/gim.2014.2), cited by 9
 
 ## Hearing aids
 
 - Effects of mild and moderate hearing impairments on language, educational, and psychosocial behavior of children (The Journal of speech and hearing disorders, 1986). [10.1044/jshd.5101.53](https://doi.org/10.1044/jshd.5101.53), cited by 4
+- Executive function in everyday life: implications for young cochlear implant users (Cochlear implants international, 2011). [10.1179/146701011x13001035752570](https://doi.org/10.1179/146701011x13001035752570), cited by 4
 - The International Outcome Inventory for Hearing Aids (IOI-HA): psychometric properties of the English version (International journal of audiology, 2002). [10.3109/14992020209101309](https://doi.org/10.3109/14992020209101309), cited by 4
-- Executive function in everyday life: implications for young cochlear implant users (Cochlear implants international, 2011). [10.1179/146701011x13001035752570](https://doi.org/10.1179/146701011x13001035752570), cited by 3
 - Measures of working memory span and verbal rehearsal speed in deaf children after cochlear implantation (Ear and hearing, 2003). [10.1097/01.aud.0000051692.05140.8e](https://doi.org/10.1097/01.aud.0000051692.05140.8e), cited by 3
+- Melodic contour identification by cochlear implant listeners (Ear and hearing, 2007). [10.1097/01.aud.0000261689.35445.20](https://doi.org/10.1097/01.aud.0000261689.35445.20), cited by 3
 - The abbreviated profile of hearing aid benefit (Ear and hearing, 1995). [10.1097/00003446-199504000-00005](https://doi.org/10.1097/00003446-199504000-00005), cited by 3
 - An articulation index based procedure for predicting the speech recognition performance of hearing-impaired individuals (The Journal of the Acoustical Society of America, 1986). [10.1121/1.394082](https://doi.org/10.1121/1.394082), cited by 2
 - An evaluation of objective measures for intelligibility prediction of time-frequency weighted noisy speech (The Journal of the Acoustical Society of America, 2011). [10.1121/1.3641373](https://doi.org/10.1121/1.3641373), cited by 2
 - An introduction to unilateral sensorineural hearing loss in children (Ear and hearing, 1986). [10.1097/00003446-198602000-00003](https://doi.org/10.1097/00003446-198602000-00003), cited by 2
 - Audibility-based predictions of speech recognition for children and adults with normal hearing (The Journal of the Acoustical Society of America, 2011). [10.1121/1.3658476](https://doi.org/10.1121/1.3658476), cited by 2
+- Auditory Training: Evidence for Neural Plasticity in Older Adults (Perspectives on hearing and hearing disorders. Research and research diagnostics, 2013). [10.1044/hhd17.1.37](https://doi.org/10.1044/hhd17.1.37), cited by 2
+- Average Speech Levels and Spectra in Various Speaking/Listening Conditions: A Summary of the Pearson, Bennett, & Fidell (1977) Report (American journal of audiology, 1998). [10.1044/1059-0889(1998/012)](https://doi.org/10.1044/1059-0889(1998/012)), cited by 2
 - Case history data on unilaterally hearing-impaired children (Ear and hearing, 1986). [10.1097/00003446-198602000-00004](https://doi.org/10.1097/00003446-198602000-00004), cited by 2
 - Children's speech recognition scores: the Speech Intelligibility Index and proficiency factors for age and hearing level (Ear and hearing, 2008). [10.1097/aud.0b013e3181734a02](https://doi.org/10.1097/aud.0b013e3181734a02), cited by 2
 - Comparison of Two Music Training Approaches on Music and Speech Perception in Cochlear Implant Users (Trends in hearing, 2018). [10.1177/2331216518765379](https://doi.org/10.1177/2331216518765379), cited by 2
-- Correlation of acoustic threshold measures and spiral ganglion cell survival in severe to profound sensorineural hearing loss: implications for cochlear implantation (The Annals of otology, rhinology, and laryngology, 1998). [10.1177/000348949810701102](https://doi.org/10.1177/000348949810701102), cited by 2
-- Development of a quick speech-in-noise test for measuring signal-to-noise ratio loss in normal-hearing and hearing-impaired listeners (The Journal of the Acoustical Society of America, 2004). [10.1121/1.1784440](https://doi.org/10.1121/1.1784440), cited by 2
-- High-frequency audibility: the effects of audiometric configuration, stimulus type, and device (Journal of the American Academy of Audiology, 2015). [10.3766/jaaa.26.2.3](https://doi.org/10.3766/jaaa.26.2.3), cited by 2
 
 ## Language
 
-- Cortical development, plasticity and re-organization in children with cochlear implants (Journal of communication disorders, 2009). [10.1016/j.jcomdis.2009.03.003](https://doi.org/10.1016/j.jcomdis.2009.03.003), cited by 5
-- Implicit sequence learning in deaf children with cochlear implants (Developmental science, 2011). [10.1111/j.1467-7687.2010.00960.x](https://doi.org/10.1111/j.1467-7687.2010.00960.x), cited by 4
+- Language Outcomes in Young Children with Mild to Severe Hearing Loss (Ear and hearing, 2015). [10.1097/aud.0000000000000219](https://doi.org/10.1097/aud.0000000000000219), cited by 5
+- Factors contributing to speech perception scores in long-term pediatric cochlear implant users (Ear and hearing, 2011). [10.1097/aud.0b013e3181ffdb8b](https://doi.org/10.1097/aud.0b013e3181ffdb8b), cited by 4
+- Language acquisition for deaf children: Reducing the harms of zero tolerance to the use of alternative approaches (Harm reduction journal, 2012). [10.1186/1477-7517-9-16](https://doi.org/10.1186/1477-7517-9-16), cited by 4
 - Spoken english language development among native signing children with cochlear implants (Journal of deaf studies and deaf education, 2014). [10.1093/deafed/ent045](https://doi.org/10.1093/deafed/ent045), cited by 4
+- The brain basis of language processing: from structure to function (Physiological reviews, 2011). [10.1152/physrev.00006.2011](https://doi.org/10.1152/physrev.00006.2011), cited by 4
+- Age constraints on first versus second language acquisition: evidence for linguistic plasticity and epigenesis (Brain and language, 2003). [10.1016/s0093-934x(03)00137-8](https://doi.org/10.1016/s0093-934x(03)00137-8), cited by 3
+- Children with unilateral sensorineural hearing loss: cognitive, academic, and social development (Ear and hearing, 1986). [10.1097/00003446-198602000-00007](https://doi.org/10.1097/00003446-198602000-00007), cited by 3
+- Epilogue: factors contributing to long-term outcomes of cochlear implantation in early childhood (Ear and hearing, 2011). [10.1097/aud.0b013e3181ffd5b5](https://doi.org/10.1097/aud.0b013e3181ffd5b5), cited by 3
 - Language development in profoundly deaf children with cochlear implants (Psychological science, 2000). [10.1111/1467-9280.00231](https://doi.org/10.1111/1467-9280.00231), cited by 3
 - Language outcomes after cochlear implantation (Otolaryngologic clinics of North America, 2012). [10.1016/j.otc.2011.08.024](https://doi.org/10.1016/j.otc.2011.08.024), cited by 3
+- Outcomes of cochlear implantation in deaf children of deaf parents: comparative study (The Journal of laryngology and otology, 2012). [10.1017/s0022215112001909](https://doi.org/10.1017/s0022215112001909), cited by 3
 - Quality of Life in Children with Sensorineural Hearing Loss (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2020). [10.1177/0194599819886122](https://doi.org/10.1177/0194599819886122), cited by 3
-- The brain basis of language processing: from structure to function (Physiological reviews, 2011). [10.1152/physrev.00006.2011](https://doi.org/10.1152/physrev.00006.2011), cited by 3
 - What You Don't Know Can Hurt You: The Risk of Language Deprivation by Impairing Sign Language Development in Deaf Children (Maternal and child health journal, 2017). [10.1007/s10995-017-2287-y](https://doi.org/10.1007/s10995-017-2287-y), cited by 3
-- Age constraints on first versus second language acquisition: evidence for linguistic plasticity and epigenesis (Brain and language, 2003). [10.1016/s0093-934x(03)00137-8](https://doi.org/10.1016/s0093-934x(03)00137-8), cited by 2
+- Assessing the Electrode-Neuron Interface with the Electrically Evoked Compound Action Potential, Electrode Position, and Behavioral Thresholds (Journal of the Association for Research in Otolaryngology : JARO, 2016). [10.1007/s10162-016-0557-9](https://doi.org/10.1007/s10162-016-0557-9), cited by 2
 - Assessment of Receptive and Expressive Language Skills Among Young Children With Prelingual Single-Sided Deafness Managed With Early Cochlear Implantation (JAMA network open, 2021). [10.1001/jamanetworkopen.2021.22591](https://doi.org/10.1001/jamanetworkopen.2021.22591), cited by 2
-- Auditory Deprivation Does Not Impair Executive Function, But Language Deprivation Might: Evidence From a Parent-Report Measure in Deaf Native Signing Children (Journal of deaf studies and deaf education, 2017). [10.1093/deafed/enw054](https://doi.org/10.1093/deafed/enw054), cited by 2
-- Children with unilateral sensorineural hearing loss: cognitive, academic, and social development (Ear and hearing, 1986). [10.1097/00003446-198602000-00007](https://doi.org/10.1097/00003446-198602000-00007), cited by 2
-- Comparing the effect of auditory-only and auditory-visual modes in two groups of Persian children using cochlear implants: a randomized clinical trial (International journal of pediatric otorhinolaryngology, 2013). [10.1016/j.ijporl.2013.06.031](https://doi.org/10.1016/j.ijporl.2013.06.031), cited by 2
-- Consensus practice parameter: audiological assessment and management of unilateral hearing loss in children (International journal of audiology, 2019). [10.1080/14992027.2019.1654620](https://doi.org/10.1080/14992027.2019.1654620), cited by 2
-- Crossmodal reorganization in the early deaf switches sensory, but not behavioral roles of auditory cortex (Proceedings of the National Academy of Sciences of the United States of America, 2011). [10.1073/pnas.1018519108](https://doi.org/10.1073/pnas.1018519108), cited by 2
 
 ## Regeneration
 
@@ -205,21 +224,39 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 - Spontaneous hair cell regeneration in the neonatal mouse cochlea in vivo (Development (Cambridge, England), 2014). [10.1242/dev.103036](https://doi.org/10.1242/dev.103036), cited by 21
 - Wnt signaling induces proliferation of sensory precursors in the postnatal mouse cochlea (Proceedings of the National Academy of Sciences of the United States of America, 2012). [10.1073/pnas.1202774109](https://doi.org/10.1073/pnas.1202774109), cited by 21
 - Wnt-responsive Lgr5-expressing stem cells are hair cell progenitors in the cochlea (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2012). [10.1523/jneurosci.1064-12.2012](https://doi.org/10.1523/jneurosci.1064-12.2012), cited by 20
+- Regeneration of sensory hair cells after acoustic trauma (Science (New York, N.Y.), 1988). [10.1126/science.3381100](https://doi.org/10.1126/science.3381100), cited by 18
 - Clonal Expansion of Lgr5-Positive Cells from Mammalian Cochlea and High-Purity Generation of Sensory Hair Cells (Cell reports, 2017). [10.1016/j.celrep.2017.01.066](https://doi.org/10.1016/j.celrep.2017.01.066), cited by 17
 - Hair cell regeneration after acoustic trauma in adult Coturnix quail (Science (New York, N.Y.), 1988). [10.1126/science.3381101](https://doi.org/10.1126/science.3381101), cited by 17
-- Regeneration of sensory hair cells after acoustic trauma (Science (New York, N.Y.), 1988). [10.1126/science.3381100](https://doi.org/10.1126/science.3381100), cited by 17
 - In Vivo Interplay between p27Kip1, GATA3, ATOH1, and POU4F3 Converts Non-sensory Cells to Hair Cells in Adult Mice (Cell reports, 2017). [10.1016/j.celrep.2017.03.044](https://doi.org/10.1016/j.celrep.2017.03.044), cited by 16
 - Lgr5-positive supporting cells generate new hair cells in the postnatal cochlea (Stem cell reports, 2014). [10.1016/j.stemcr.2014.01.008](https://doi.org/10.1016/j.stemcr.2014.01.008), cited by 16
 - Overexpression of Math1 induces robust production of extra hair cells in postnatal rat inner ears (Nature neuroscience, 2000). [10.1038/75753](https://doi.org/10.1038/75753), cited by 16
 - Generation of inner ear sensory epithelia from pluripotent stem cells in 3D culture (Nature, 2013). [10.1038/nature12298](https://doi.org/10.1038/nature12298), cited by 15
 - Age-dependent in vivo conversion of mouse cochlear pillar and Deiters' cells to immature hair cells by Atoh1 ectopic expression (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2012). [10.1523/jneurosci.0818-12.2012](https://doi.org/10.1523/jneurosci.0818-12.2012), cited by 14
 
+## Related neurology
+
+- Auditory neuropathy (Brain : a journal of neurology, 1996). [10.1093/brain/119.3.741](https://doi.org/10.1093/brain/119.3.741), cited by 17
+- Adding insult to injury: cochlear nerve degeneration after "temporary" noise-induced hearing loss (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2009). [10.1523/jneurosci.2845-09.2009](https://doi.org/10.1523/jneurosci.2845-09.2009), cited by 16
+- Auditory neuropathy--neural and synaptic mechanisms (Nature reviews. Neurology, 2016). [10.1038/nrneurol.2016.10](https://doi.org/10.1038/nrneurol.2016.10), cited by 14
+- Mutations in the gene encoding pejvakin, a newly identified protein of the afferent auditory pathway, cause DFNB59 auditory neuropathy (Nature genetics, 2006). [10.1038/ng1829](https://doi.org/10.1038/ng1829), cited by 12
+- OPA1-related auditory neuropathy: site of lesion and outcome of cochlear implantation (Brain : a journal of neurology, 2015). [10.1093/brain/awu378](https://doi.org/10.1093/brain/awu378), cited by 9
+- Otopathology in Mohr-Tranebjaerg syndrome (The Laryngoscope, 2007). [10.1097/mlg.0b013e3180581944](https://doi.org/10.1097/mlg.0b013e3180581944), cited by 8
+- Predicting cochlear implant outcomes in children with auditory neuropathy (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2008). [10.1097/mao.0b013e318164d0f6](https://doi.org/10.1097/mao.0b013e318164d0f6), cited by 8
+- Auditory Neuropathy Spectrum Disorders: From Diagnosis to Treatment: Literature Review and Case Reports (Journal of clinical medicine, 2020). [10.3390/jcm9041074](https://doi.org/10.3390/jcm9041074), cited by 7
+- CaV1.3 channels are essential for development and presynaptic activity of cochlear inner hair cells (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2003). [10.1523/jneurosci.23-34-10832.2003](https://doi.org/10.1523/jneurosci.23-34-10832.2003), cited by 7
+- Presbycusis (Lancet (London, England), 2005). [10.1016/s0140-6736(05)67423-5](https://doi.org/10.1016/s0140-6736(05)67423-5), cited by 7
+- Speech perception ability in individuals with Friedreich ataxia (Brain : a journal of neurology, 2008). [10.1093/brain/awn104](https://doi.org/10.1093/brain/awn104), cited by 7
+- Age-related cochlear synaptopathy: an early-onset contributor to auditory functional decline (The Journal of neuroscience : the official journal of the Society for Neuroscience, 2013). [10.1523/jneurosci.1783-13.2013](https://doi.org/10.1523/jneurosci.1783-13.2013), cited by 6
+- Auditory neuropathy/dys-synchrony and its perceptual consequences (Trends in amplification, 2005). [10.1177/108471380500900102](https://doi.org/10.1177/108471380500900102), cited by 6
+- Clinical findings for a group of infants and young children with auditory neuropathy (Ear and hearing, 1999). [10.1097/00003446-199906000-00006](https://doi.org/10.1097/00003446-199906000-00006), cited by 6
+- Cochlear implantation in children with auditory neuropathy spectrum disorder (Ear and hearing, 2010). [10.1097/aud.0b013e3181ce693b](https://doi.org/10.1097/aud.0b013e3181ce693b), cited by 6
+
 ## Screening
 
 - Year 2007 position statement: Principles and guidelines for early hearing detection and intervention programs (Pediatrics, 2007). [10.1542/peds.2007-2333](https://doi.org/10.1542/peds.2007-2333), cited by 23
-- Hearing Loss in Children: A Review (JAMA, 2020). [10.1001/jama.2020.17647](https://doi.org/10.1001/jama.2020.17647), cited by 16
-- Global hearing health care: new findings and perspectives (Lancet (London, England), 2017). [10.1016/s0140-6736(17)31073-5](https://doi.org/10.1016/s0140-6736(17)31073-5), cited by 14
-- Language of early- and later-identified children with hearing loss (Pediatrics, 1998). [10.1542/peds.102.5.1161](https://doi.org/10.1542/peds.102.5.1161), cited by 13
+- Hearing Loss in Children: A Review (JAMA, 2020). [10.1001/jama.2020.17647](https://doi.org/10.1001/jama.2020.17647), cited by 17
+- Global hearing health care: new findings and perspectives (Lancet (London, England), 2017). [10.1016/s0140-6736(17)31073-5](https://doi.org/10.1016/s0140-6736(17)31073-5), cited by 15
+- Language of early- and later-identified children with hearing loss (Pediatrics, 1998). [10.1542/peds.102.5.1161](https://doi.org/10.1542/peds.102.5.1161), cited by 14
 - Effectiveness of universal newborn hearing screening: A systematic review and meta-analysis (Journal of global health, 2022). [10.7189/jogh.12.12006](https://doi.org/10.7189/jogh.12.12006), cited by 8
 - Universal infant hearing screening by automated auditory brainstem response measurement (Pediatrics, 1998). [10.1542/peds.101.2.221](https://doi.org/10.1542/peds.101.2.221), cited by 8
 - Prevalence of permanent neonatal hearing impairment: systematic review and Bayesian meta-analysis (International journal of audiology, 2020). [10.1080/14992027.2020.1716087](https://doi.org/10.1080/14992027.2020.1716087), cited by 7
@@ -229,18 +266,17 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 - Newborn and infant hearing loss: detection and intervention.American Academy of Pediatrics. Task Force on Newborn and Infant Hearing, 1998- 1999 (Pediatrics, 1999). [10.1542/peds.103.2.527](https://doi.org/10.1542/peds.103.2.527), cited by 6
 - Language ability after early detection of permanent childhood hearing impairment (The New England journal of medicine, 2006). [10.1056/nejmoa054915](https://doi.org/10.1056/nejmoa054915), cited by 5
 - Prevalence of permanent childhood hearing impairment in the United Kingdom and implications for universal neonatal hearing screening: questionnaire based ascertainment study (BMJ (Clinical research ed.), 2001). [10.1136/bmj.323.7312.536](https://doi.org/10.1136/bmj.323.7312.536), cited by 5
-- The efficacy of early identification and intervention for children with hearing impairment (Pediatric clinics of North America, 1999). [10.1016/s0031-3955(05)70082-1](https://doi.org/10.1016/s0031-3955(05)70082-1), cited by 5
 - The global burden of disabling hearing impairment: a call to action (Bulletin of the World Health Organization, 2014). [10.2471/blt.13.128728](https://doi.org/10.2471/blt.13.128728), cited by 5
+- Age at Intervention for Permanent Hearing Loss and 5-Year Language Outcomes (Pediatrics, 2017). [10.1542/peds.2016-4274](https://doi.org/10.1542/peds.2016-4274), cited by 4
 
 ## Speech technology
 
 - Artificial Intelligence in Audiology: A Scoping Review of Current Applications and Future Directions (Sensors (Basel, Switzerland), 2024). [10.3390/s24227126](https://doi.org/10.3390/s24227126), cited by 6
 - Deep learning (Nature, 2015). [10.1038/nature14539](https://doi.org/10.1038/nature14539), cited by 5
-- Hearing loss and incident dementia (Archives of neurology, 2011). [10.1001/archneurol.2010.362](https://doi.org/10.1001/archneurol.2010.362), cited by 5
+- Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial (Lancet (London, England), 2023). [10.1016/s0140-6736(23)01406-x](https://doi.org/10.1016/s0140-6736(23)01406-x), cited by 5
 - Artificial Intelligence Applications in Otology: A State of the Art Review (Otolaryngology--head and neck surgery : official journal of American Academy of Otolaryngology-Head and Neck Surgery, 2020). [10.1177/0194599820931804](https://doi.org/10.1177/0194599820931804), cited by 4
 - Challenges in Improving Cochlear Implant Performance and Accessibility (IEEE transactions on bio-medical engineering, 2017). [10.1109/tbme.2017.2718939](https://doi.org/10.1109/tbme.2017.2718939), cited by 4
 - Computational Audiology: New Approaches to Advance Hearing Health Care in the Digital Age (Ear and hearing, 2021). [10.1097/aud.0000000000001041](https://doi.org/10.1097/aud.0000000000001041), cited by 4
-- Hearing intervention versus health education control to reduce cognitive decline in older adults with hearing loss in the USA (ACHIEVE): a multicentre, randomised controlled trial (Lancet (London, England), 2023). [10.1016/s0140-6736(23)01406-x](https://doi.org/10.1016/s0140-6736(23)01406-x), cited by 4
 - Machine Learning Models for the Hearing Impairment Prediction in Workers Exposed to Complex Industrial Noise: A Pilot Study (Ear and hearing, 2019). [10.1097/aud.0000000000000649](https://doi.org/10.1097/aud.0000000000000649), cited by 4
 - Perceptual Effects of Adjusting Hearing-Aid Gain by Means of a Machine-Learning Approach Based on Individual User Preference (Trends in hearing, 2019). [10.1177/2331216519847413](https://doi.org/10.1177/2331216519847413), cited by 4
 - A Review of Machine Learning Approaches for the Personalization of Amplification in Hearing Aids (Sensors (Basel, Switzerland), 2024). [10.3390/s24051546](https://doi.org/10.3390/s24051546), cited by 3
@@ -249,3 +285,4 @@ The works that reviews cite most, by topic. The number shows how many of the rev
 - Large-scale training to increase speech intelligibility for hearing-impaired listeners in novel noises (The Journal of the Acoustical Society of America, 2016). [10.1121/1.4948445](https://doi.org/10.1121/1.4948445), cited by 3
 - Machine Learning and Cochlear Implantation-A Structured Review of Opportunities and Challenges (Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology, 2020). [10.1097/mao.0000000000002440](https://doi.org/10.1097/mao.0000000000002440), cited by 3
 - Machine Learning-Based Hearing Aid Fitting Personalization Using Clinical Fitting Data (Journal of healthcare engineering, 2022). [10.1155/2022/1667672](https://doi.org/10.1155/2022/1667672), cited by 3
+- Neural preservation underlies speech improvement from auditory deprivation in young cochlear implant recipients (Proceedings of the National Academy of Sciences of the United States of America, 2018). [10.1073/pnas.1717603115](https://doi.org/10.1073/pnas.1717603115), cited by 3
