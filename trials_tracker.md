@@ -3,10 +3,11 @@
 Source: ClinicalTrials.gov. `scripts/collect.py` generates everything between the markers; do not edit it by hand.
 
 <!-- auto:begin -->
-Updated: 2026-12-28. Studies: 800.
+Updated: 2026-12-30. Studies: 801.
 
 ### Recent changes
 
+- 2026-12-30 [NCT08017815](https://clinicaltrials.gov/study/NCT08017815): `new`: None -> NOT_YET_RECRUITING
 - 2026-12-28 [NCT08010093](https://clinicaltrials.gov/study/NCT08010093): `new`: None -> NOT_YET_RECRUITING
 - 2026-12-28 [NCT08012069](https://clinicaltrials.gov/study/NCT08012069): `new`: None -> RECRUITING
 
@@ -14,6 +15,7 @@ Updated: 2026-12-28. Studies: 800.
 
 | NCT | Title | Stage | Status | Sponsor | Updated |
 |---|---|---|---|---|---|
+| [NCT08017815](https://clinicaltrials.gov/study/NCT08017815) | Integrated Program to Reduce Hearing Aid Discontinuation in Older Adults | no phase | NOT_YET_RECRUITING | Pontificia Universidad Catolica de Chile | 2026-12-29 |
 | [NCT08012069](https://clinicaltrials.gov/study/NCT08012069) | Intratympanic vs Oral Steroid With Hyperbaric Oxygen in Sudden Hearing Loss by BERA Lesion Site | phase 4 | RECRUITING | Sultan Abdulhamid Han Training and Research Hospital, Istanbul, Turkey | 2026-12-28 |
 | [NCT08010093](https://clinicaltrials.gov/study/NCT08010093) | A Study to Evaluate a New Sound Processor and Different Fitting Approaches for Adults Using a Totally Implantable Cochlear Implant System | no phase | NOT_YET_RECRUITING | Cochlear | 2026-12-28 |
 | [NCT06696456](https://clinicaltrials.gov/study/NCT06696456) | Long Term Follow-up Study of AAVAnc80-hOTOF Gene Therapy | no phase | ENROLLING_BY_INVITATION | Eli Lilly and Company | 2026-12-28 |

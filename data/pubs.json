@@ -1533,7 +1533,7 @@
   "flag": "",
   "journal": "Audiology research",
   "month": "2026-12",
-  "pmcid": "",
+  "pmcid": "PMC13901487",
   "queries": [
    "pm-reviews"
   ],
@@ -1555,6 +1555,64 @@
   "title": "Efficacy of Local Dexamethasone Administration During Stapedotomy: A Systematic Review and Meta-Analysis.",
   "types": [
    "Journal Article"
+  ]
+ },
+ "43251340": {
+  "doi": "10.1016/j.anorl.2026.12.003",
+  "flag": "",
+  "journal": "European annals of otorhinolaryngology, head and neck diseases",
+  "month": "2026-12",
+  "pmcid": "",
+  "queries": [
+   "pm-devices"
+  ],
+  "title": "Benefit of direct streaming between processor and telephone in cochlear-implanted adults.",
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "43253818": {
+  "doi": "10.1016/j.anl.2026.12.001",
+  "flag": "",
+  "journal": "Auris, nasus, larynx",
+  "month": "2026-12",
+  "pmcid": "",
+  "queries": [
+   "pm-diagnostics"
+  ],
+  "title": "Evaluation of hearing outcomes using wideband tympanometry in infants referred for newborn hearing screening.",
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "43255044": {
+  "doi": "10.3760/cma.j.cn115330-20260316-00151",
+  "flag": "",
+  "journal": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+  "month": "2026-12",
+  "pmcid": "",
+  "queries": [
+   "pm-genetics"
+  ],
+  "title": "[Analysis of the clinical phenotypes and genetic characteristics of six families with Waardenburg syndrome].",
+  "types": [
+   "English Abstract",
+   "Journal Article"
+  ]
+ },
+ "43255048": {
+  "doi": "10.3760/cma.j.cn115330-20260204-00083",
+  "flag": "",
+  "journal": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+  "month": "2026-12",
+  "pmcid": "",
+  "queries": [
+   "pm-reviews"
+  ],
+  "title": "[Assessment methods and clinical applications of gross motor development in children with congenital inner ear malformations].",
+  "types": [
+   "Journal Article",
+   "Systematic Review"
   ]
  }
 }

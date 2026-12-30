@@ -14137,5 +14137,25 @@
   "type": "INTERVENTIONAL",
   "updated": "2026-12-28",
   "why_stopped": ""
+ },
+ "NCT08017815": {
+  "has_results": false,
+  "in_results": true,
+  "interventions": [
+   "ADAPTA Risk-Guided Protocol-Directed Rehabilitation",
+   "Non-Risk-Informed Clinician-Directed Usual Hearing Aid Follow-up",
+   "Non-Risk-Informed Protocol-Directed Standard Rehabilitation",
+   "Risk-Informed ADAPTA-Supported Clinician-Directed Rehabilitation"
+  ],
+  "queries": [
+   "ct-dsp-ml"
+  ],
+  "sponsor": "Pontificia Universidad Catolica de Chile",
+  "stage": "no phase",
+  "status": "NOT_YET_RECRUITING",
+  "title": "Integrated Program to Reduce Hearing Aid Discontinuation in Older Adults",
+  "type": "INTERVENTIONAL",
+  "updated": "2026-12-29",
+  "why_stopped": ""
  }
 }
