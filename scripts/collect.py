@@ -34,7 +34,10 @@ def request(url, params, post=False):
     for attempt in range(TRIES):
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
-                return r.read()
+                body = r.read()
+            if not body.lstrip()[:15].lower().startswith((b"<html", b"<!doctype html")):
+                return body
+            problem = "an error page instead of data"
         except urllib.error.HTTPError as e:
             problem = f"HTTP {e.code}: {e.read(300).decode(errors='replace').strip()}"
             if e.code not in (400, 429) and e.code < 500:  # NCBI sometimes sends a false 400
@@ -202,18 +205,37 @@ def fulltext(pmid):
 
 # --- trials_tracker.md
 
+SECTIONS = ("Congenital, genetic and childhood hearing loss: under way or with results",
+            "Congenital, genetic and childhood hearing loss: other",
+            "Hearing aids, cochlear implants and signal processing", "Other studies found by the queries")
+CORE = re.compile(r"congenital|child|pa?ediatric|infant|newborn|neonat|toddler|genetic|gene |hereditary|usher"
+                  r"|prelingual|otoferlin|OTOF|GJB2|CABP2|cytomegalovirus|CMV", re.I)
+DEVICE = re.compile(r"cochlear|implant|hearing aid|amplif|processor|microphone|bone conduction", re.I)
+
+
+def section(t):
+    if {"ct-gene-therapy", "ct-congenital", "ct-cmv"} & set(t["queries"]) or CORE.search(t["title"]):
+        return SECTIONS[not (t["has_results"] or t["status"] in ("RECRUITING", "NOT_YET_RECRUITING",
+                             "ENROLLING_BY_INVITATION", "ACTIVE_NOT_RECRUITING"))]
+    device = {"ct-cochlear-implant", "ct-dsp-ml"} & set(t["queries"]) or DEVICE.search(t["title"])
+    return SECTIONS[2 if device else 3]
+
+
 def render_tracker(trials, log, today):
-    cell = lambda s: re.sub(r"\s+", " ", str(s)).replace("|", "\\|")
+    # Titles are written by third parties: no links, HTML or comment markers may pass through.
+    cell = lambda s: re.sub(r"([|\[\]])", r"\\\1", re.sub(r"\s+", " ", str(s)).replace("<", "&lt;"))
     link = lambda i: (f"[{i}](https://clinicaltrials.gov/study/{i})" if i.startswith("NCT")
                       else f"[PMID {i}](https://pubmed.ncbi.nlm.nih.gov/{i}/)")
     out = [f"Updated: {today}. Studies: {len(trials)}.", "", "### Recent changes", ""]
     out += [f"- {c['date']} {link(c['id'])}: `{c['field']}`: {cell(c['old'])} -> {cell(c['new'])}"
             for c in log[-30:][::-1]] or ["No changes yet."]
-    out += ["", "### All studies", "", "| NCT | Title | Stage | Status | Sponsor | Updated |",
-            "|---|---|---|---|---|---|"]
+    groups = {name: [] for name in SECTIONS}
     for nct, t in sorted(trials.items(), key=lambda kv: (kv[1]["updated"], kv[0]), reverse=True):
-        out.append(f"| {link(nct)} | {cell(t['title'])} | {t['stage']} | {t['status']} "
-                   f"| {cell(t['sponsor'])} | {t['updated']} |")
+        groups[section(t)].append(f"| {link(nct)} | {cell(t['title'])} | {t['stage']} | {t['status']} "
+                                  f"| {cell(t['sponsor'])} | {t['updated']} |")
+    for name, rows in groups.items():
+        out += ["", f"### {name} ({len(rows)})", "", "| NCT | Title | Stage | Status | Sponsor | Updated |",
+                "|---|---|---|---|---|---|", *rows]
     path = ROOT / "trials_tracker.md"
     head, rest = path.read_text("utf-8").split("<!-- auto:begin -->")
     tail = rest.split("<!-- auto:end -->")[1]

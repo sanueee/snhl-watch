@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SECTIONS = {"clinical", "technology", "genetics and diagnostics"}
 STAGES = {"preclinical", "early phase 1", "phase 1", "phase 1/2", "phase 2", "phase 2/3", "phase 3",
           "phase 4", "approved", "no phase", "not applicable"}
+REASONS = ("off topic", "no DOI", "no data", "duplicate", "suspected prompt injection")
 LIMIT_SOURCES = {"abstract", "full text", "registry", "not stated"}
 REQUIRED = ("source", "section", "stage", "summary", "quote", "limitations", "limitations source")
 
@@ -52,6 +53,8 @@ def check_quote(quote, key):
     files = [p for p in (ROOT / "cache" / f"{key}.txt", ROOT / "cache" / f"{key}.full.txt") if p.exists()]
     if not files:
         return "no text in cache/, run collect.py"
+    if quote in norm(files[0].read_text("utf-8").partition("\n")[0]):
+        return "quote is taken from the title"
     if not any(quote in norm(p.read_text("utf-8")) for p in files):
         return "quote not found in the source text"
 
@@ -110,6 +113,9 @@ def check(path, online=False):
     expected = {pmid for pmid, p in pubs.items() if p["month"] == month}
     expected |= {c["id"] for c in load("changes.json", []) if c["date"].startswith(month)}
     errors += [f"{key}: neither in the digest nor excluded" for key in sorted(expected - seen - excluded.keys())]
+    errors += [f"{key}: reason is not in context.md: {r}" for key, r in excluded.items() if not r.startswith(REASONS)]
+    errors += [f"{key}: {pubs[key]['flag']}, must not be excluded" for key in excluded
+               if key in pubs and pubs[key]["flag"] in ("retracted", "expression of concern")]
     errors += [f"{key}: both in the digest and excluded" for key in sorted(seen & excluded.keys())]
     errors += [f"{key}: excluded but was never collected" for key in sorted(excluded.keys() - trials.keys() - pubs.keys())]
     print(f"entries {len(entries)}, excluded {len(excluded)}, expected {len(expected)}, errors {len(errors)}")
