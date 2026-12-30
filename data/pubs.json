@@ -673,7 +673,7 @@
   "queries": [
    "pm-gene-therapy"
   ],
-  "title": "Persistence of Non-immune Features Despite Metabolic Detoxification in Adenosine Deaminase Deficiency.",
+  "title": "Persistence of nonimmune features despite metabolic detoxification in adenosine deaminase deficiency.",
   "types": [
    "Journal Article"
   ]
@@ -842,7 +842,8 @@
   ],
   "title": "Clinical Characteristics of Hearing Loss Caused by P2RX2 Gene Variants.",
   "types": [
-   "Journal Article"
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
   ]
  },
  "43091017": {
@@ -958,7 +959,7 @@
    "pm-cmv",
    "pm-diagnostics"
   ],
-  "title": "Cost-effectiveness of urine-based screening for congenital cytomegalovirus infection in newborns in Japan: focusing on hearing-related outcomes.",
+  "title": "Cost-Effectiveness of Urine-Based Screening for Congenital Cytomegalovirus Infection in Newborns in Japan: Focusing on Hearing-Related Outcomes.",
   "types": [
    "Journal Article"
   ]
